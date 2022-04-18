@@ -2,14 +2,16 @@
 ...
 ## 🚧 notes 🚧
 *I promise to organize these later*
-- Creating `rdf:nodeID`s
-
+## Create `rdf:nodeID`s the same way in different templates to order/connect PTs
+Use an attribute value template for the `rdf:nodeID`:
 ```
-rdf:nodeID="{concat($prop/uwmaps:prop_iri/@iri =>
-translate('/.#', '') => substring-after('http:'),
-'_suffix_here')}"
+{concat($prop_set_property_element/uwmaps:prop_iri/@iri => translate('/.#', '') => substring-after('http:'),
+'_suffix')}"
 ```
-  - suffixes include:
-    - `_define`
-    - `_order`
-    - ...
+- suffixes include:
+  - `_define`
+  - `_order`
+  - `_literal_attributes`
+  - `_uri_attributes`
+  - `_lookup_attributes`
+  - `_resource_attributes`
