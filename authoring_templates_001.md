@@ -7,7 +7,7 @@
 - creating a new implementation_set vs. reusing an existing one
 - ...
 
-## notes
+## Notes
 🚧🚧🚧
 ### Keyboard shortcuts
 Oxygen XML Developer includes [numerous shortcut keys](https://www.oxygenxml.com/doc/versions/24.0/ug-developer/topics/common-shortcut-keys.html). A few in particular are so helpful that they bear mentioning here:

@@ -3,4 +3,4 @@
 ## Resources for Sinopia RDF resource template authors
 - [authoring_templates_001](authoring_templates_001)
 ## Information about stylesheets used to output Sinopia RDF resource templates from `prop_set` instances
-- [storage_to_rdfxml_stylesheets](storage_to_rdfxml_stylesheets)
+- [propset_to_rt_001](propset_to_rt_001)
