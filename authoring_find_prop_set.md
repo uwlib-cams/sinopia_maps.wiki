@@ -6,17 +6,39 @@ In order to author a resource template, you'll need to identify a property set o
 For more on the design of property sets, see [below](#more-on-propery-sets). To request that properties from additional vocabularies or ontologies be made available for output to Sinopia resource templates, submit an issue request [here](https://github.com/uwlib-cams/map_storage/issues/new?assignees=briesenberg07&labels=add+prop+set&template=add-prop-set.md&title=Requesting+additional+prop_set%28s%29).
 
 ## Overview of prop_set instances
-- [prop_set_rdaa_p50k.xml](https://github.com/uwlib-cams/map_storage/blob/main/prop_set_rdaa_p50k.xml): Properties for use describing resources with `rdf:type <http://rdaregistry.info/Elements/c/C10002>` (properties for use describing RDA agents); source is the [RDA Registry](https://www.rdaregistry.info/)
-- [prop_set_rdae_p20k.xml](https://github.com/uwlib-cams/map_storage/blob/main/prop_set_rdae_p20k.xml): Properties for use describing resources with `rdf:type <http://rdaregistry.info/Elements/c/C10006>` (properties for use describing RDA expressions); source is the [RDA Registry](https://www.rdaregistry.info/)
-- [prop_set_rdai_p40k.xml](https://github.com/uwlib-cams/map_storage/blob/main/prop_set_rdai_p40k.xml): Properties for use describing resources with `rdf:type <http://rdaregistry.info/Elements/c/C10003>` (properties for use describing RDA items); source is the [RDA Registry](https://www.rdaregistry.info/)
-- [prop_set_rdam_p30k.xml](https://github.com/uwlib-cams/map_storage/blob/main/prop_set_rdam_p30k.xml): Properties for use describing resources with `rdf:type <http://rdaregistry.info/Elements/c/C10007>` (properties for use describing RDA manifestations); source is the [RDA Registry](https://www.rdaregistry.info/)
-- [prop_set_rdan_p80k.xml](https://github.com/uwlib-cams/map_storage/blob/main/prop_set_rdan_p80k.xml): Properties for use describing resources with `rdf:type <http://rdaregistry.info/Elements/c/C10012>` (properties for use describing RDA nomens); source is the [RDA Registry](https://www.rdaregistry.info/)
-- [prop_set_rdap_p70k.xml](https://github.com/uwlib-cams/map_storage/blob/main/prop_set_rdap_p70k.xml): Properties for use describing resources with `rdf:type <http://rdaregistry.info/Elements/c/C10009>` (properties for use describing RDA places); source is the [RDA Registry](https://www.rdaregistry.info/)
-- [prop_set_rdat_p70k.xml](https://github.com/uwlib-cams/map_storage/blob/main/prop_set_rdat_p70k.xml): Properties for use describing resources with `rdf:type <http://rdaregistry.info/Elements/c/C10010>` (properties for use describing RDA timespans); source is the [RDA Registry](https://www.rdaregistry.info/)
-- [prop_set_rdaw_p10k.xml](https://github.com/uwlib-cams/map_storage/blob/main/prop_set_rdaw_p10k.xml): Properties for use describing resources with `rdf:type <http://rdaregistry.info/Elements/c/C10001>` (properties for use describing RDA works); source is the [RDA Registry](https://www.rdaregistry.info/)
-- [prop_set_rdax_p00k.xml](https://github.com/uwlib-cams/map_storage/blob/main/prop_set_rdax_p00k.xml): Properties for use describing resources with `rdf:type <http://rdaregistry.info/Elements/c/C10013>` (properties for use describing RDA entities); source is the [RDA Registry](https://www.rdaregistry.info/)
-- [prop_set_dcterms.xml](https://github.com/uwlib-cams/map_storage/blob/main/prop_set_dcterms.xml): Properties for use describing resources with a variety of `rdf:type`s; source is the [DCMI Metadata Terms](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/)
-- [prop_set_prov.xml](https://github.com/uwlib-cams/map_storage/blob/main/prop_set_prov.xml): OWL object properties\* for use describing resources with a variety of `rdf:type`s; source is the [PROV Ontology](https://www.w3.org/TR/prov-o/)
+- [prop_set_rdaa_p50k.xml](https://github.com/uwlib-cams/map_storage/blob/main/prop_set_rdaa_p50k.xml)
+  - Properties with `rdfs:domain <http://rdaregistry.info/Elements/c/C10002>`, for use describing RDA agents
+  - Source is the [RDA Registry](https://www.rdaregistry.info/)
+- [prop_set_rdae_p20k.xml](https://github.com/uwlib-cams/map_storage/blob/main/prop_set_rdae_p20k.xml)
+  - Properties with `rdfs:domain <http://rdaregistry.info/Elements/c/C10006>`, for use describing RDA expressions
+  - Source is the [RDA Registry](https://www.rdaregistry.info/)
+- [prop_set_rdai_p40k.xml](https://github.com/uwlib-cams/map_storage/blob/main/prop_set_rdai_p40k.xml)
+  - Properties with `rdfs:domain <http://rdaregistry.info/Elements/c/C10003>`, for use describing RDA items
+  - Source is the [RDA Registry](https://www.rdaregistry.info/)
+- [prop_set_rdam_p30k.xml](https://github.com/uwlib-cams/map_storage/blob/main/prop_set_rdam_p30k.xml)
+  - Properties with `rdfs:domain <http://rdaregistry.info/Elements/c/C10007>`, for use describing RDA manifestations
+  - Source is the [RDA Registry](https://www.rdaregistry.info/)
+- [prop_set_rdan_p80k.xml](https://github.com/uwlib-cams/map_storage/blob/main/prop_set_rdan_p80k.xml)
+  - Properties with `rdfs:domain <http://rdaregistry.info/Elements/c/C10012>`, for use describing RDA nomens
+  - Source is the [RDA Registry](https://www.rdaregistry.info/)
+- [prop_set_rdap_p70k.xml](https://github.com/uwlib-cams/map_storage/blob/main/prop_set_rdap_p70k.xml)
+  - Properties with `rdfs:domain <http://rdaregistry.info/Elements/c/C10009>`, for use describing RDA places
+  - Source is the [RDA Registry](https://www.rdaregistry.info/)
+- [prop_set_rdat_p70k.xml](https://github.com/uwlib-cams/map_storage/blob/main/prop_set_rdat_p70k.xml)
+  - Properties with `rdfs:domain <http://rdaregistry.info/Elements/c/C10010>`, for use describing RDA timespans
+  - Source is the [RDA Registry](https://www.rdaregistry.info/)
+- [prop_set_rdaw_p10k.xml](https://github.com/uwlib-cams/map_storage/blob/main/prop_set_rdaw_p10k.xml)
+  - Properties with `rdfs:domain <http://rdaregistry.info/Elements/c/C10001>`, for use describing RDA works
+  - Source is the [RDA Registry](https://www.rdaregistry.info/)
+- [prop_set_rdax_p00k.xml](https://github.com/uwlib-cams/map_storage/blob/main/prop_set_rdax_p00k.xml)
+  - Properties with `rdfs:domain <http://rdaregistry.info/Elements/c/C10013>`, for use describing RDA entities
+  - Source is the [RDA Registry](https://www.rdaregistry.info/)
+- [prop_set_dcterms.xml](https://github.com/uwlib-cams/map_storage/blob/main/prop_set_dcterms.xml)
+  - Properties with varied `rdfs:domain`s, or without a domain
+  - Source is the [DCMI Metadata Terms](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/)
+- [prop_set_prov.xml](https://github.com/uwlib-cams/map_storage/blob/main/prop_set_prov.xml)
+  - OWL object properties\* for use describing a variety of resources
+  - Source is the [PROV Ontology](https://www.w3.org/TR/prov-o/)
 
 ### Note
 \* Currently only OWL object properties from the PROV Ontology are available for use
