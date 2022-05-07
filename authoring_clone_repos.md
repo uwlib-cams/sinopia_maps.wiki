@@ -1,4 +1,5 @@
 # Clone required repositories
+🚧🚧🚧 DRAFT documentation - *please provide documentation feedback [here](https://github.com/uwlib-cams/sinopia_maps/issues/new?assignees=briesenberg07&labels=documentation&template=documentation.md&title=documentation+work+needed)* 🚧🚧🚧
 
 ## Required repositories
 You'll need to clone the following repositories to author Sinopia
