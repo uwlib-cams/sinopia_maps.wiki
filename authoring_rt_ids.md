@@ -6,7 +6,7 @@ Each Sinopia resource template has an ID. Because Sinopia resource templates are
 ![Resource template IDs as shown in the Sinopia Linked Data Editor](images/rt_ids_in_sinopia.png)
 
 ...
-creating a new implementation_set vs. reusing an existing one
+creating a new implementation_set vs. reusing an existing one  
 Requesting a new option for resource, etc. RT ID components (will this be a need?)
 
 ## *NEXT*

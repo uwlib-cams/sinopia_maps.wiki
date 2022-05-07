@@ -1,3 +1,3 @@
 ...
-add localids for props - see notes for more details
-combining props from multiple sets
+add localids for props - see notes for more details  
+combining props from multiple sets  
