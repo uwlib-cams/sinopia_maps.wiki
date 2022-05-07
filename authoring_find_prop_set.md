@@ -1,14 +1,29 @@
 # Selecting a `prop_set` instance or instances
 🚧🚧🚧 DRAFT documentation - *please provide documentation feedback [here](https://github.com/uwlib-cams/sinopia_maps/issues/new?assignees=briesenberg07&labels=documentation&template=documentation.md&title=documentation+work+needed)* 🚧🚧🚧
 
-In order to author a resource template, you'll need to identify the property set or sets (`prop_set` XML instances) where the properties you wish to implement are. For more on the design of property sets, see [below](). To request that properties from additional vocabularies or ontologies be made available for output to Sinopia resource templates, submit an issue request [here]().
+In order to author a resource template, you'll need to identify a property set or sets (`prop_set` XML instances) containing the properties you wish to use in your resource template.
+
+For more on the design of property sets, see [below](#more-on-propery-sets). To request that properties from additional vocabularies or ontologies be made available for output to Sinopia resource templates, submit an issue request [here](https://github.com/uwlib-cams/map_storage/issues/new?assignees=briesenberg07&labels=add+prop+set&template=add-prop-set.md&title=Requesting+additional+prop_set%28s%29).
 
 ## Overview of prop_set instances
-- [prop_set_rdaw_p10k.xml](https://github.com/uwlib-cams/map_storage/blob/main/prop_set_rdaw_p10k.xml)
+- [prop_set_rdaa_p50k.xml](https://github.com/uwlib-cams/map_storage/blob/main/prop_set_rdaa_p50k.xml): Properties for use describing resources with `rdf:type <>` (properties for use describing RDA ); source is the [RDA Registry](https://www.rdaregistry.info/)
+- [prop_set_rdae_p20k.xml](https://github.com/uwlib-cams/map_storage/blob/main/prop_set_rdae_p20k.xml): Properties for use describing resources with `rdf:type <>` (properties for use describing RDA ); source is the [RDA Registry](https://www.rdaregistry.info/)
+- [prop_set_rdai_p40k.xml](https://github.com/uwlib-cams/map_storage/blob/main/prop_set_rdai_p40k.xml): Properties for use describing resources with `rdf:type <>` (properties for use describing RDA ); source is the [RDA Registry](https://www.rdaregistry.info/)
+- [prop_set_rdam_p30k.xml](https://github.com/uwlib-cams/map_storage/blob/main/prop_set_rdam_p30k.xml): Properties for use describing resources with `rdf:type <>` (properties for use describing RDA ); source is the [RDA Registry](https://www.rdaregistry.info/)
+- [prop_set_rdan_p80k.xml](https://github.com/uwlib-cams/map_storage/blob/main/prop_set_rdan_p80k.xml): Properties for use describing resources with `rdf:type <>` (properties for use describing RDA ); source is the [RDA Registry](https://www.rdaregistry.info/)
+- [prop_set_rdap_p70k.xml](https://github.com/uwlib-cams/map_storage/blob/main/prop_set_rdap_p70k.xml): Properties for use describing resources with `rdf:type <>` (properties for use describing RDA ); source is the [RDA Registry](https://www.rdaregistry.info/)
+- [prop_set_rdat_p70k.xml](https://github.com/uwlib-cams/map_storage/blob/main/prop_set_rdat_p70k.xml): Properties for use describing resources with `rdf:type <>` (properties for use describing RDA ); source is the [RDA Registry](https://www.rdaregistry.info/)
+- [prop_set_rdaw_p10k.xml](https://github.com/uwlib-cams/map_storage/blob/main/prop_set_rdaw_p10k.xml): Properties for use describing resources with `rdf:type <>` (properties for use describing RDA ); source is the [RDA Registry](https://www.rdaregistry.info/)
+- [prop_set_rdax_p00k.xml](https://github.com/uwlib-cams/map_storage/blob/main/prop_set_rdax_p00k.xml): Properties for use describing resources with `rdf:type <>` (properties for use describing RDA ); source is the [RDA Registry](https://www.rdaregistry.info/)
+- [prop_set_dcterms.xml](https://github.com/uwlib-cams/map_storage/blob/main/prop_set_dcterms.xml): Properties for use describing resources with a variety of `rdf:type`s; source is the [DCMI Metadata Terms](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/)
+- [prop_set_prov.xml](https://github.com/uwlib-cams/map_storage/blob/main/prop_set_prov.xml): OWL object properties\* for use describing resources with a variety of `rdf:type`s; source is the [PROV Ontology](https://www.w3.org/TR/prov-o/)
+
+### Note
+\* Currently only OWL object properties from the PROV Ontology are available for use
 
 ## More on property sets
 The `prop_set` (property set) instances provide a place to store implementation information for properties from a variety of source vocabularies. At present, property set sources include the [RDA Registry](https://www.rdaregistry.info/), the [PROV Ontology](https://www.w3.org/TR/prov-o/), and the [DCMI Metadata Terms](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/).  
 
 Property sets store minimal, essential information about each property which is available for use, such as the IRI and label, in `prop` elements within `prop_set` instances. A local identifier is also assigned to each. The grouping of RDF properties into `prop_set` instances is somewhat arbitrary, and has to do with the way in which properties are read from published sources online using XSLT stylesheets (see uwlib-cams/map_storage/xsl/[001_01_build_update.xsl](https://github.com/uwlib-cams/map_storage/blob/main/xsl/001_01_build_update.xsl) and [001_02_source_templates.xsl](https://github.com/uwlib-cams/map_storage/blob/main/xsl/001_02_source_templates.xsl) for details).
 
-Most importantly, property sets are not ontologies or vocabularies, and do not reproduce the structure of source ontologies or vocabularies. They are simply a place to store essential information about published RDF properties alongside information about how these are implemented in various metadata application profiles.
+Most importantly, property sets are not ontologies or vocabularies, and do not reproduce the structure or semantics of the source ontologies or vocabularies from which properties have been sourced. Rather, they are a place to store essential information about published RDF properties, alongside the information which is needed to implement these in various metadata application profiles (MAPs). For Sinopia MAPs (resource templates), such information includes whether the property should be required or not, what kind of value should be input (literal, IRI, etc.), and so forth. 
