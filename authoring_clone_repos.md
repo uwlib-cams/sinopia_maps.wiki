@@ -32,3 +32,6 @@ You'll need to work with files in both of these repositories as you create resou
   - To create most RDA/RDF templates, you'll most likely work in one `prop_set` instance.
   - For example, to create a resource template for describing RDA Manifestations, you'll likely do all your work in your local copy of [prop_set_rdam_p30k.xml](https://github.com/uwlib-cams/map_storage/blob/main/prop_set_rdam_p30k.xml) instance which includes the set of RDA Registry properties which have `rdfs:domain <http://rdaregistry.info/Elements/c/C10007>` (properties with domain RDA Manifestation). See [authoring_find_prop_set](authoring_find_prop_set) and [authoring_top_level_prop_details](authoring_top_level_prop_details) for more information.
   - Properties from multiple `prop_set` instances may also be combined in a single resource template. See [authoring_top_level_prop_details](authoring_top_level_prop_details) for more information.
+
+## *NEXT*
+... [create or confirm your resource template ID](authoring_rt_ids)
