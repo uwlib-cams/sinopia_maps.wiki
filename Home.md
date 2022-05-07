@@ -1,6 +1,8 @@
 # sinopia_maps
-
-## Resources for Sinopia RDF resource template authors
-- [authoring_templates_001](authoring_templates_001)
+🚧🚧🚧 DRAFT documentation - provide feedback on documentation [here](https://github.com/uwlib-cams/sinopia_maps/issues/new?assignees=briesenberg07&labels=documentation&template=documentation.md&title=documentation+work+needed) 🚧🚧🚧
+## Authoring Sinopia RDF resource templates
+- [Introduction](authoring_templates_intro)
+- ...
+- [Notes and more information](authoring_notes_more_info)
 ## Information about stylesheets used to output Sinopia RDF resource templates from `prop_set` instances
-- [propset_to_rt_001](propset_to_rt_001)
+- [managing_sinopia_maps_intro](managing_sinopia_maps_intro)
