@@ -4,5 +4,7 @@
 - [Introduction](authoring_templates_intro)
 - ...
 - [Notes and more information](authoring_notes_more_info)
-## Information about stylesheets used to output Sinopia RDF resource templates from `prop_set` instances
-- [managing_sinopia_maps_intro](managing_sinopia_maps_intro)
+## Managing sinopia_maps 
+- [Introduction](managing_sinopia_maps_intro)
+- ...
+- [Notes on `sinopia_maps` XSLT](xslt_notes)
