@@ -10,7 +10,7 @@ Before you can author Sinopia resource templates using this workflow, you'll nee
 Contact Benjamin Riesenberg (they/them) via [email](mailto:ries07@uw.edu) to inquire about becoming a contributor. Include your GitHub username.
 
 ## Before beginning - Oxygen XML editor
-[Oxygen XML editor]() is highly recommended for authoring Sinopia resource templates using this workflow (this wiki makes mention of features of this software which make editing templates much easier). For information about installing Oxygen and a license key for academic use of this software, contact 🚧🚧🚧.
+[Oxygen XML editor]() is highly recommended for authoring Sinopia resource templates using this workflow (this wiki makes mention of features of this software which make editing templates much easier). UW Libraries employees who need information about installing Oxygen and a license key for academic use of this software, please contact 🚧🚧🚧.
 
 ## Steps in authoring a resource template
 1. Clone the map_storage and sinopia_maps repositories - [details](authoring_clone_repos)
