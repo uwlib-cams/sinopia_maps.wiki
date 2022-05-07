@@ -7,7 +7,7 @@ Before you can author Sinopia resource templates using this workflow, you'll nee
 - uwlib-cams/[map_storage](https://github.com/uwlib-cams/map_storage)
 - uwlib-cams/[sinopia_maps](https://github.com/uwlib-cams/sinopia_maps/wiki)
 
-Contact Benjamin Riesenberg (they/them) via [email](mailto:ries07@uw.edu) to inquire about becoming a contributor. Include you GitHub username.
+Contact Benjamin Riesenberg (they/them) via [email](mailto:ries07@uw.edu) to inquire about becoming a contributor. Include your GitHub username.
 
 ## Steps in authoring a resource template
 1. Clone the map_storage and sinopia_maps repositories - [details](authoring_clone_repos)
@@ -15,10 +15,10 @@ Contact Benjamin Riesenberg (they/them) via [email](mailto:ries07@uw.edu) to inq
 3. Find/select properties in one or more `prop_set` instances - [details](authoring_find_prop_set)
 4. Fill out top-level information - [details](authoring_top_level_prop_details)
 5. Select a property template (PT) type and provide needed information:
-  - Literal PT [details]()
-  - URI PT [details]()
-  - Lookup PT [details]()
-  - Nested-resource PT [details]()
+    - Literal PT [details]()
+    - URI PT [details]()
+    - Lookup PT [details]()
+    - Nested-resource PT [details]()
 6. See [notes and more help]() for authoring RTs
 
 ## See also
