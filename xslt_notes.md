@@ -1,5 +1,5 @@
 # `sinopia_maps` XSLT notes
-🚧🚧🚧 DRAFT documentation - provide feedback on documentation [here](https://github.com/uwlib-cams/sinopia_maps/issues/new?assignees=briesenberg07&labels=documentation&template=documentation.md&title=documentation+work+needed) 🚧🚧🚧
+🚧🚧🚧 DRAFT documentation - *please provide documentation feedback [here](https://github.com/uwlib-cams/sinopia_maps/issues/new?assignees=briesenberg07&labels=documentation&template=documentation.md&title=documentation+work+needed)* 🚧🚧🚧
 ## Creating identifiers
 ### `@rdf:nodeID` values in output RDF/XML templates
 These identifiers are constructed the same way in different templates to create blank nodes which order/connect the property templates in a given resource template. Stylesheets use an attribute value template for the `rdf:nodeID` having the same basic pattern:

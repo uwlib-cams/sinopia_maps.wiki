@@ -1,5 +1,5 @@
 # XML authoring to create Sinopia RDF resource templates
-🚧🚧🚧 DRAFT documentation - provide feedback on documentation [here](https://github.com/uwlib-cams/sinopia_maps/issues/new?assignees=briesenberg07&labels=documentation&template=documentation.md&title=documentation+work+needed) 🚧🚧🚧
+🚧🚧🚧 DRAFT documentation - *please provide documentation feedback [here](https://github.com/uwlib-cams/sinopia_maps/issues/new?assignees=briesenberg07&labels=documentation&template=documentation.md&title=documentation+work+needed)* 🚧🚧🚧
 ## Steps in authoring a resource template
 1. Create or confirm an ID for the resource template (RT) - start [here]()
 2. Find/select properties in one or more `prop_set` instances - [details]()

@@ -1,5 +1,5 @@
 ## Notes
-🚧🚧🚧 DRAFT documentation - provide feedback on documentation [here](https://github.com/uwlib-cams/sinopia_maps/issues/new?assignees=briesenberg07&labels=documentation&template=documentation.md&title=documentation+work+needed) 🚧🚧🚧
+🚧🚧🚧 DRAFT documentation - *please provide documentation feedback [here](https://github.com/uwlib-cams/sinopia_maps/issues/new?assignees=briesenberg07&labels=documentation&template=documentation.md&title=documentation+work+needed)* 🚧🚧🚧
 ### Keyboard shortcuts
 Oxygen XML Developer includes [numerous shortcut keys](https://www.oxygenxml.com/doc/versions/24.0/ug-developer/topics/common-shortcut-keys.html). A few in particular are so helpful that they bear mentioning here:
 #### CTRL + SPACE (for Windows) - content completion

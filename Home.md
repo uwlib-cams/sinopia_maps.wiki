@@ -1,5 +1,5 @@
 # sinopia_maps
-🚧🚧🚧 DRAFT documentation - provide feedback on documentation [here](https://github.com/uwlib-cams/sinopia_maps/issues/new?assignees=briesenberg07&labels=documentation&template=documentation.md&title=documentation+work+needed) 🚧🚧🚧
+🚧🚧🚧 DRAFT documentation - *please provide documentation feedback [here](https://github.com/uwlib-cams/sinopia_maps/issues/new?assignees=briesenberg07&labels=documentation&template=documentation.md&title=documentation+work+needed)* 🚧🚧🚧
 ## Authoring Sinopia RDF resource templates
 - [Introduction](authoring_templates_intro)
 - ...
