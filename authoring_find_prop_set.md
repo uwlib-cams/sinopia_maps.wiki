@@ -7,31 +7,40 @@ For more on the design of property sets, see [below](#more-on-propery-sets). To 
 
 ## Overview of prop_set instances
 - [prop_set_rdaa_p50k.xml](https://github.com/uwlib-cams/map_storage/blob/main/prop_set_rdaa_p50k.xml)
-  - Properties with `rdfs:domain <http://rdaregistry.info/Elements/c/C10002>`, for use describing RDA agents
+  - Properties with `rdfs:domain <http://rdaregistry.info/Elements/c/C10002>`
+  - For use describing RDA agents
   - Source is the [RDA Registry](https://www.rdaregistry.info/)
 - [prop_set_rdae_p20k.xml](https://github.com/uwlib-cams/map_storage/blob/main/prop_set_rdae_p20k.xml)
-  - Properties with `rdfs:domain <http://rdaregistry.info/Elements/c/C10006>`, for use describing RDA expressions
+  - Properties with `rdfs:domain <http://rdaregistry.info/Elements/c/C10006>`
+  - For use describing RDA expressions
   - Source is the [RDA Registry](https://www.rdaregistry.info/)
 - [prop_set_rdai_p40k.xml](https://github.com/uwlib-cams/map_storage/blob/main/prop_set_rdai_p40k.xml)
-  - Properties with `rdfs:domain <http://rdaregistry.info/Elements/c/C10003>`, for use describing RDA items
+  - Properties with `rdfs:domain <http://rdaregistry.info/Elements/c/C10003>`
+  - For use describing RDA items
   - Source is the [RDA Registry](https://www.rdaregistry.info/)
 - [prop_set_rdam_p30k.xml](https://github.com/uwlib-cams/map_storage/blob/main/prop_set_rdam_p30k.xml)
-  - Properties with `rdfs:domain <http://rdaregistry.info/Elements/c/C10007>`, for use describing RDA manifestations
+  - Properties with `rdfs:domain <http://rdaregistry.info/Elements/c/C10007>`
+  - For use describing RDA manifestations
   - Source is the [RDA Registry](https://www.rdaregistry.info/)
 - [prop_set_rdan_p80k.xml](https://github.com/uwlib-cams/map_storage/blob/main/prop_set_rdan_p80k.xml)
-  - Properties with `rdfs:domain <http://rdaregistry.info/Elements/c/C10012>`, for use describing RDA nomens
+  - Properties with `rdfs:domain <http://rdaregistry.info/Elements/c/C10012>`
+  - For use describing RDA nomens
   - Source is the [RDA Registry](https://www.rdaregistry.info/)
 - [prop_set_rdap_p70k.xml](https://github.com/uwlib-cams/map_storage/blob/main/prop_set_rdap_p70k.xml)
-  - Properties with `rdfs:domain <http://rdaregistry.info/Elements/c/C10009>`, for use describing RDA places
+  - Properties with `rdfs:domain <http://rdaregistry.info/Elements/c/C10009>`
+  - For use describing RDA places
   - Source is the [RDA Registry](https://www.rdaregistry.info/)
 - [prop_set_rdat_p70k.xml](https://github.com/uwlib-cams/map_storage/blob/main/prop_set_rdat_p70k.xml)
-  - Properties with `rdfs:domain <http://rdaregistry.info/Elements/c/C10010>`, for use describing RDA timespans
+  - Properties with `rdfs:domain <http://rdaregistry.info/Elements/c/C10010>`
+  - For use describing RDA timespans
   - Source is the [RDA Registry](https://www.rdaregistry.info/)
 - [prop_set_rdaw_p10k.xml](https://github.com/uwlib-cams/map_storage/blob/main/prop_set_rdaw_p10k.xml)
-  - Properties with `rdfs:domain <http://rdaregistry.info/Elements/c/C10001>`, for use describing RDA works
+  - Properties with `rdfs:domain <http://rdaregistry.info/Elements/c/C10001>`
+  - For use describing RDA works
   - Source is the [RDA Registry](https://www.rdaregistry.info/)
 - [prop_set_rdax_p00k.xml](https://github.com/uwlib-cams/map_storage/blob/main/prop_set_rdax_p00k.xml)
-  - Properties with `rdfs:domain <http://rdaregistry.info/Elements/c/C10013>`, for use describing RDA entities
+  - Properties with `rdfs:domain <http://rdaregistry.info/Elements/c/C10013>`
+  - For use describing RDA entities
   - Source is the [RDA Registry](https://www.rdaregistry.info/)
 - [prop_set_dcterms.xml](https://github.com/uwlib-cams/map_storage/blob/main/prop_set_dcterms.xml)
   - Properties with varied `rdfs:domain`s, or without a domain
