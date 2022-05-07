@@ -1,5 +1,6 @@
 # Clone required repositories
 
+## Required repositories
 You'll need to clone the following repositories to author Sinopia
 
 - uwlib-cams/[map_storage](https://github.com/uwlib-cams/map_storage)
@@ -15,4 +16,17 @@ It's very important that both of these repository files are placed side-by-side 
   | --- [sinopia_maps repository]
   | ...
 ```
-Other files may also exist in the same folder. 
+Other files may also exist in the same folder.
+
+## GitHub details
+You'll need to know how to effectively sync your work with a remote repository in order to author RTs using this workflow. Additionally, whichever tool(s) you use to interact with GitHub will need to be configured so that you can push changes to the uwlib-cams repositories, which are secured using single-sign on / UW NetID authentication.  
+
+☝️ *MORE INFORMATION ON THE WAY*
+University of Washington Libraries RT authors will have the opportunity to participate in hands-on work sessions where everyone can get up and running with contributing to SSO-secured repositories. Contact [Benjamin Riesenberg](mailto:ries07@uw.edu) for more information. Links to more information about contributing to these repositories will be posted here as available.
+
+## Workspaces
+You'll need to work with files in both of these repositories as you create resource templates:
+- When creating a resource template (RT) ID, you'll enter the required information in the [sinopia_maps](https://github.com/uwlib-cams/sinopia_maps) repository's [sinopia_maps.xml](https://github.com/uwlib-cams/sinopia_maps/blob/main/xml/sinopia_maps.xml) file. See [authoring_rt_ids](authoring_rt_ids) for more details.
+- When authoring RTs, you'll work with files in your local copy of the [map_storage](https://github.com/uwlib-cams/map_storage) repository.
+  - To create most RDA/RDF templates, you'll most likely work in one `prop_set` instance.
+  - For example, to create a resource template for describing RDA Manifestations, you'll likely do all your work in your local copy of [prop_set_rdam_p30k.xml](https://github.com/uwlib-cams/map_storage/blob/main/prop_set_rdam_p30k.xml) instance which includes the set of RDA Registry properties which have `rdfs:domain <http://rdaregistry.info/Elements/c/C10007>` (properties with domain RDA Manifestation). See [authoring_find_prop_set](authoring_find_prop_set) and [authoring_top_level_prop_details](authoring_top_level_prop_details) for more information.

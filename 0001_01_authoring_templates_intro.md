@@ -12,8 +12,8 @@ Contact Benjamin Riesenberg (they/them) via [email](mailto:ries07@uw.edu) to inq
 ## Steps in authoring a resource template
 1. Clone the map_storage and sinopia_maps repositories - [details](authoring_clone_repos)
 2. Create or confirm an ID for the resource template (RT) - [details](authoring_rt_ids)
-3. Find/select properties in one or more `prop_set` instances - [details]()
-4. Fill out top-level information - [details]()
+3. Find/select properties in one or more `prop_set` instances - [details](authoring_find_prop_set)
+4. Fill out top-level information - [details](authoring_top_level_prop_details)
 5. Select a property template (PT) type and provide needed information:
   - Literal PT [details]()
   - URI PT [details]()
