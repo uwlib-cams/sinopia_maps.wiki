@@ -1,13 +1,16 @@
 # XML authoring to create Sinopia RDF resource templates
 🚧🚧🚧 DRAFT documentation - *please provide documentation feedback [here](https://github.com/uwlib-cams/sinopia_maps/issues/new?assignees=briesenberg07&labels=documentation&template=documentation.md&title=documentation+work+needed)* 🚧🚧🚧
 
-## Before beginning
+## Before beginning - GitHub
 Before you can author Sinopia resource templates using this workflow, you'll need to be added as a contributor to two repositories:
 
 - uwlib-cams/[map_storage](https://github.com/uwlib-cams/map_storage)
 - uwlib-cams/[sinopia_maps](https://github.com/uwlib-cams/sinopia_maps/wiki)
 
 Contact Benjamin Riesenberg (they/them) via [email](mailto:ries07@uw.edu) to inquire about becoming a contributor. Include your GitHub username.
+
+## Before beginning - Oxygen XML editor
+[Oxygen XML editor]() is highly recommended for authoring Sinopia resource templates using this workflow (this wiki makes mention of features of this software which make editing templates much easier). For information about installing Oxygen and a license key for academic use of this software, contact 🚧🚧🚧.
 
 ## Steps in authoring a resource template
 1. Clone the map_storage and sinopia_maps repositories - [details](authoring_clone_repos)
