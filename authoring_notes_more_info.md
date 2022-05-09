@@ -14,10 +14,11 @@ See [Content Completion Assistant in Text Mode](https://www.oxygenxml.com/doc/ve
 *Entering the first few letters of element content and then pressing CTRL + SPACE is another way to access content-completion prompts*
 
 \* *UW staff: Contact [Benjamin Riesenberg](mailto:ries07@uw.edu) if you need assistance using content completion while editing*
-#### CTRL + SHIFT + T (for Windows) - run transformation scenario
-The Oxygen XML Editor project file in the map_storage repository provides some needed settings for transforming `prop_set` instances. When editing a `prop_set`, using this shortcut will run [001_localid_implementation_set.xsl](https://github.com/uwlib-cams/map_storage/blob/main/xsl/002_localid_implementation_set.xsl)/* and generating `@localid_implementation_set` attribute values, which are required to validate the instances.  
 
-\* ⚠️ *IMPORTANT:* **SAVE CHANGES prior** *to running this transformation. Following the transformation, Oxygen XML Editor will notify you that the file has been changed, and ask if you want to reload the file content from disk. Select 'Yes' or hit ENTER. The* `@localid_implementation_set` *value will appear, but any unsaved changes will be lost.*
+#### CTRL + SHIFT + T (for Windows) - run transformation scenario
+The Oxygen XML Editor project file in the map_storage repository provides some needed settings for transforming `prop_set` instances. When editing a `prop_set`, using this shortcut will run [001_localid_implementation_set.xsl](https://github.com/uwlib-cams/map_storage/blob/main/xsl/002_localid_implementation_set.xsl)[⚠️] and generating `@localid_implementation_set` attribute values, which are required to validate the instances.  
+
+⚠️ *IMPORTANT:* **SAVE CHANGES prior** *to running this transformation. Following the transformation, Oxygen XML Editor will notify you that the file has been changed, and ask if you want to reload the file content from disk. Select 'Yes' or hit ENTER. The* `@localid_implementation_set` *value will appear, but any unsaved changes will be lost.*
 
 ### Other
 - `xml:lang` attribute values: lang tags will be pulled from sinopia implementation_set as-is to RTs, so any lang tags used in `prop_set` instances should be taken from BCP-47 (for English-language text such as default literal values, use "`en`".)
