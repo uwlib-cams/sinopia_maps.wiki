@@ -7,46 +7,47 @@ For more on the design of property sets, see [below](#more-on-propery-sets). To 
 
 ## Overview of prop_set instances
 - [prop_set_rdaa_p50k.xml](https://github.com/uwlib-cams/map_storage/blob/main/prop_set_rdaa_p50k.xml)
-  - Properties with `rdfs:domain <http://rdaregistry.info/Elements/c/C10002>`
   - For use describing RDA agents
+  - Properties with `rdfs:domain <http://rdaregistry.info/Elements/c/C10002>`
   - Source is the [RDA Registry](https://www.rdaregistry.info/)
 - [prop_set_rdae_p20k.xml](https://github.com/uwlib-cams/map_storage/blob/main/prop_set_rdae_p20k.xml)
-  - Properties with `rdfs:domain <http://rdaregistry.info/Elements/c/C10006>`
   - For use describing RDA expressions
+  - Properties with `rdfs:domain <http://rdaregistry.info/Elements/c/C10006>`
   - Source is the [RDA Registry](https://www.rdaregistry.info/)
 - [prop_set_rdai_p40k.xml](https://github.com/uwlib-cams/map_storage/blob/main/prop_set_rdai_p40k.xml)
-  - Properties with `rdfs:domain <http://rdaregistry.info/Elements/c/C10003>`
   - For use describing RDA items
+  - Properties with `rdfs:domain <http://rdaregistry.info/Elements/c/C10003>`
   - Source is the [RDA Registry](https://www.rdaregistry.info/)
 - [prop_set_rdam_p30k.xml](https://github.com/uwlib-cams/map_storage/blob/main/prop_set_rdam_p30k.xml)
-  - Properties with `rdfs:domain <http://rdaregistry.info/Elements/c/C10007>`
   - For use describing RDA manifestations
+  - Properties with `rdfs:domain <http://rdaregistry.info/Elements/c/C10007>`
   - Source is the [RDA Registry](https://www.rdaregistry.info/)
 - [prop_set_rdan_p80k.xml](https://github.com/uwlib-cams/map_storage/blob/main/prop_set_rdan_p80k.xml)
-  - Properties with `rdfs:domain <http://rdaregistry.info/Elements/c/C10012>`
   - For use describing RDA nomens
+  - Properties with `rdfs:domain <http://rdaregistry.info/Elements/c/C10012>`
   - Source is the [RDA Registry](https://www.rdaregistry.info/)
 - [prop_set_rdap_p70k.xml](https://github.com/uwlib-cams/map_storage/blob/main/prop_set_rdap_p70k.xml)
-  - Properties with `rdfs:domain <http://rdaregistry.info/Elements/c/C10009>`
   - For use describing RDA places
+  - Properties with `rdfs:domain <http://rdaregistry.info/Elements/c/C10009>`
   - Source is the [RDA Registry](https://www.rdaregistry.info/)
 - [prop_set_rdat_p70k.xml](https://github.com/uwlib-cams/map_storage/blob/main/prop_set_rdat_p70k.xml)
-  - Properties with `rdfs:domain <http://rdaregistry.info/Elements/c/C10010>`
   - For use describing RDA timespans
+  - Properties with `rdfs:domain <http://rdaregistry.info/Elements/c/C10010>`
   - Source is the [RDA Registry](https://www.rdaregistry.info/)
 - [prop_set_rdaw_p10k.xml](https://github.com/uwlib-cams/map_storage/blob/main/prop_set_rdaw_p10k.xml)
-  - Properties with `rdfs:domain <http://rdaregistry.info/Elements/c/C10001>`
   - For use describing RDA works
+  - Properties with `rdfs:domain <http://rdaregistry.info/Elements/c/C10001>`
   - Source is the [RDA Registry](https://www.rdaregistry.info/)
 - [prop_set_rdax_p00k.xml](https://github.com/uwlib-cams/map_storage/blob/main/prop_set_rdax_p00k.xml)
-  - Properties with `rdfs:domain <http://rdaregistry.info/Elements/c/C10013>`
   - For use describing RDA entities
+  - Properties with `rdfs:domain <http://rdaregistry.info/Elements/c/C10013>`
   - Source is the [RDA Registry](https://www.rdaregistry.info/)
 - [prop_set_dcterms.xml](https://github.com/uwlib-cams/map_storage/blob/main/prop_set_dcterms.xml)
   - Properties with varied `rdfs:domain`s, or without a domain
   - Source is the [DCMI Metadata Terms](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/)
 - [prop_set_prov.xml](https://github.com/uwlib-cams/map_storage/blob/main/prop_set_prov.xml)
   - OWL object properties\* for use describing a variety of resources
+  - `rdfs:domain`s vary 
   - Source is the [PROV Ontology](https://www.w3.org/TR/prov-o/)
 
 ### Note
@@ -59,4 +60,4 @@ Property sets store minimal, essential information about each property which is 
 
 Most importantly, property sets are not ontologies or vocabularies, and do not reproduce the structure or semantics of the source ontologies or vocabularies from which properties are taken. Rather, they are a place to store essential information about published RDF properties, alongside the information which is needed to implement these in various metadata application profiles (MAPs). For Sinopia MAPs (resource templates), such information includes whether the property should be required or not, what kind of value should be input (literal, IRI, etc.), and so forth.
 
-Because property sets do not reproduce the semantics of source ontologies (although they do contain helpful information such as the domain and range of properties where available), it is important to note that the responsibility of correctly implementing these properties in MAPs is the responsibility of the MAP author. In the context of Sinopia resource templates, the best example of this is selecting appropriate properties for use in describing the 
+Because property sets do not reproduce the semantics of source ontologies (although they do contain helpful information such as the domain and range of properties where available), it is important to note that the responsibility of correctly implementing these properties in MAPs is the responsibility of the MAP author. In the context of Sinopia resource templates, the best example of this is selecting appropriate properties for use in describing the
