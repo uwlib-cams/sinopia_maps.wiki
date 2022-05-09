@@ -47,11 +47,26 @@ For more on the design of property sets, see [below](#more-on-propery-sets). To 
   - Source is the [DCMI Metadata Terms](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/)
 - [prop_set_prov.xml](https://github.com/uwlib-cams/map_storage/blob/main/prop_set_prov.xml)
   - OWL object properties\* for use describing a variety of resources
-  - `rdfs:domain`s vary 
+  - `rdfs:domain`s vary
   - Source is the [PROV Ontology](https://www.w3.org/TR/prov-o/)
 
 ### Note
 \* Currently only OWL object properties from the PROV Ontology are available for use
+
+## Published property information which is reproduced in `prop_set` instances
+
+```
+<prop localid_prop="uwmaps_rdam_p30km_P30276_prop_d5e43">
+     <prop_iri iri="[value]"/>
+     <prop_label xml:lang="en">[value]</prop_label>
+     <prop_domain iri="[value]"/>
+     <prop_domain_includes iri="[value]"/>
+     <prop_range iri="[value]"/>
+     <prop_range_includes iri="[value]"/>
+     <prop_related_url/>
+     [...]
+  </prop>
+```
 
 ## More on property sets
 The `prop_set` (property set) instances provide a place to store implementation information for properties from a variety of source vocabularies. At present, property set sources include the [RDA Registry](https://www.rdaregistry.info/), the [PROV Ontology](https://www.w3.org/TR/prov-o/), and the [DCMI Metadata Terms](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/).  
