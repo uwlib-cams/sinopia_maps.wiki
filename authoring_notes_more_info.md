@@ -7,10 +7,12 @@ This shortcut opens a content completion window, or in some cases simply inputs 
 
 See [Content Completion Assistant in Text Mode](https://www.oxygenxml.com/doc/versions/24.1/ug-editor/topics/streamline-with-content-completion.html) for more information about content completion\* in the Oxygen XML Editor.  
 
-![Oxygen content completion suggesting elements](images/content_completion_in_action_001.png)
+![Oxygen content completion suggesting elements](images/content_completion_in_action_001.png)  
+
 *Entering a new line and left angle bracket in the Oxygen XML editor is one way to access content-completion prompts*
 
-![Oxygen content completion suggesting textual content](images/content_completion_in_action_002.png)
+![Oxygen content completion suggesting textual content](images/content_completion_in_action_002.png)  
+
 *Entering the first few letters of element content and then pressing CTRL + SPACE is another way to access content-completion prompts*
 
 \* *UW staff: Contact [Benjamin Riesenberg](mailto:ries07@uw.edu) if you need assistance using content completion while editing*
