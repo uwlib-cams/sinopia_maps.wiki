@@ -67,25 +67,31 @@ DRAFT documentation - *please provide documentation feedback [here](https://gith
             
 
 *schema annotations currently under construction*
+*back to [top](#element-reference)*
                         
 #### resource
             
 
 *schema annotations currently under construction*
+*back to [top](#element-reference)*
                         
 #### format
             
 
 *schema annotations currently under construction*
+*back to [top](#element-reference)*
                         
 #### user 
             
 
 *schema annotations currently under construction*
+*back to [top](#element-reference)*
                         
 #### author
             
 - Provide the name and/or email address of an author (or authors, in repeating elements) for the resource template.
+*back to [top](#element-reference)*
+                                
 ## ELEMENT DETAILS - PROP_SET
 
 #### prop_set
@@ -99,11 +105,15 @@ DRAFT documentation - *please provide documentation feedback [here](https://gith
 - The 'rdax_p00k' property set includes properties for use with the class 'RDA Entity'.
 - For other property sets:
 - The 'dcterms' property set includes the Dublin Core Terms.
+*back to [top](#element-reference)*
+                                
 #### prop
             
 - The prop element is used to store information about published RDF properties, as well as information about how to implement them in a variety of application profiles.
 - The former information is provided in child elements such as prop_iri, prop_label, etc.
 - The latter information is provided in platform-specific elements and child elements, such as the sinopia element and its child elements.
+*back to [top](#element-reference)*
+                                
 ...
 ...
 ...
@@ -112,7 +122,8 @@ DRAFT documentation - *please provide documentation feedback [here](https://gith
         
 
 *schema annotations currently under construction*
-                        
+*back to [top](#element-reference)*
+                                
 #### property_selection
         
 - Enter the full, non-prefixed property IRI as the content of the 'property_iri' attribute.
