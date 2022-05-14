@@ -2,7 +2,7 @@
 🚧 DRAFT documentation - *please provide documentation feedback [here](https://github.com/uwlib-cams/sinopia_maps/issues/new?assignees=briesenberg07&labels=documentation&template=documentation.md&title=documentation+work+needed)*
 
 ## Authoring Sinopia RDF resource templates
-- [Introduction](001_author_templates_intro)
+- [Introduction](001_author_templates_intro) to authoring resource templates using map_storage + sinopia_maps
 - [Cloning and working with GitHub repositories](author_clone_repos)
 - [Selecting a property set or sets for use](author_find_prop_set)
 - [Creating or confirming your resource template ID](author_rt_ids)
