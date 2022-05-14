@@ -65,20 +65,28 @@ DRAFT documentation - *please provide documentation feedback [here](https://gith
 - `institution`, `resource`, `format`, and `user` contents are output as contents of resource template ID
 #### institution
             
+
 *schema annotations currently under construction*
+
 *back to [top](#element-reference)*
-                        
+                            
 #### resource
             
+
 *schema annotations currently under construction*
+
 *back to [top](#element-reference)*                        
 #### format
             
+
 *schema annotations currently under construction*
+
 *back to [top](#element-reference)*                        
 #### user 
             
+
 *schema annotations currently under construction*
+
 *back to [top](#element-reference)*                        
 #### author
             
@@ -116,7 +124,9 @@ DRAFT documentation - *please provide documentation feedback [here](https://gith
             
 #### multiple_prop
         
+
 *schema annotations currently under construction*
+
 *back to [top](#element-reference)*                                
 #### property_selection
         
