@@ -16,13 +16,13 @@ DRAFT documentation - *please provide documentation feedback [here](https://gith
 - [prop_set](#prop_set)
     - [prop_set_label](#prop_set_label)
     - [prop](#prop) / [\@localid_prop](#localid_prop)
-        - [prop_iri](#prop_iri)
+        - [prop_iri](#prop_iri) / [\@iri](#iri)
         - [prop_label](#prop_label)
-        - [prop_domain](#prop_domain)
-        - [prop_domain_includes](#prop_domain_includes)
-        - [prop_range](#prop_range)
-        - [prop_range_includes](#prop_range_includes)
-        - [prop_related_url](#prop_related_url)
+        - [prop_domain](#prop_domain) / [\@iri](#iri)
+        - [prop_domain_includes](#prop_domain_includes) / [\@iri](#iri)
+        - [prop_range](#prop_range) / [\@iri](#iri)
+        - [prop_range_includes](#prop_range_includes) / [\@iri](#iri)
+        - [prop_related_url](#prop_related_url) / [\@iri](#iri)
         - [sinopia](#sinopia)
             - [implementation_set](#implementation_set) / [\@localid_implementation_set](#localid_implementation_set)
                 - [resource](#resource)
@@ -236,33 +236,85 @@ DRAFT documentation - *please provide documentation feedback [here](https://gith
         
 ### repeatable
 
-- **ERROR** - NO MATCH, given schema name
-                
+- *schema annotations currently under construction*
+- *back to [top](#element-reference)*
+                            
 ### \@ordered
+- To indicate that the order of multiple values for a repeatable property should be preserved, use the `ordered` attribute with value 'true' or '1'.
+- *back to [top](#element-reference)*
+        
+### literal_pt
+
+- *schema annotations currently under construction*
+- *back to [top](#element-reference)*
+                            
+### date_default
 
 - **ERROR** - NO MATCH, given schema name
                 
-### 
+### userId_default
 
 - **ERROR** - NO MATCH, given schema name
                 
-### 
+### default_literal
+- Use this element to enter the literal value or text string which should appear in the resource template as a default value, label, etc.
+- *back to [top](#element-reference)*
+                                
+### validation_datatype
 
-- **ERROR** - NO MATCH, given schema name
-                
-### 
+- *schema annotations currently under construction*
+- *back to [top](#element-reference)*
+                            
+### validation_regex
 
-- **ERROR** - NO MATCH, given schema name
-                
-### 
+- *schema annotations currently under construction*
+- *back to [top](#element-reference)*
+                            
+### uri_pt
 
-- **ERROR** - NO MATCH, given schema name
-                
-### 
+- *schema annotations currently under construction*
+- *back to [top](#element-reference)*
+                            
+### default_uri
 
-- **ERROR** - NO MATCH, given schema name
-                
-### 
+- *schema annotations currently under construction*
+- *back to [top](#element-reference)*
+                            
+### default_uri_label
+- Use this element to enter the literal value or text string which should appear in the resource template as a default value, label, etc.
+- *back to [top](#element-reference)*
+                                
+### lookup_pt
 
-- **ERROR** - NO MATCH, given schema name
-                
+- *schema annotations currently under construction*
+- *back to [top](#element-reference)*
+                            
+### authorities
+
+- *schema annotations currently under construction*
+- *back to [top](#element-reference)*
+                            
+### authority_urn
+
+- *schema annotations currently under construction*
+- *back to [top](#element-reference)*
+                            
+### lookup_default_iri
+
+- *schema annotations currently under construction*
+- *back to [top](#element-reference)*
+                            
+### lookup_default_iri_label
+- Use this element to enter the literal value or text string which should appear in the resource template as a default value, label, etc.
+- *back to [top](#element-reference)*
+                                
+### nested_resource_pt
+
+- *schema annotations currently under construction*
+- *back to [top](#element-reference)*
+                            
+### rt_id
+
+- *schema annotations currently under construction*
+- *back to [top](#element-reference)*
+                            
