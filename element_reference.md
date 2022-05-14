@@ -33,7 +33,7 @@ DRAFT documentation - *please provide documentation feedback [here](https://gith
                     - [all_subprops](#all_subprops)
                     - [property_selection](#property_selection)
                 - [remark_url](#remark_url)
-                - [remark](#remark)
+                - [remark](#remark) / [\@xml:lang](#xmllang)
                 - [language_suppressed](#language_suppressed)
                 - [required](#required)
                 - [repeatable](#repeatable)
@@ -45,12 +45,12 @@ DRAFT documentation - *please provide documentation feedback [here](https://gith
                     - [validation_regex](#validation_regex)
                 - [uri_pt](#uri_pt)
                     - [default_uri](#default_uri) / [\@iri](#iri)
-                    - [default_uri_label](#default_uri_label) / [\@xml:lang](#xml_lang)
+                    - [default_uri_label](#default_uri_label) / [\@xml:lang](#xmllang)
                 - [lookup_pt](#lookup_pt)
                     - [authorities](#authorities)
                         - [authority_urn](#authority_urn)
                     - [lookup_default_iri](#lookup_default_iri) / [\@iri](#iri)
-                    - [lookup_default_iri_label](#lookup_default_iri_label) / [\@xml:lang](#xml_lang)
+                    - [lookup_default_iri_label](#lookup_default_iri_label) / [\@xml:lang](#xmllang)
                 - [nested_resource_pt](#nested_resource_pt)
                     - [rt_id](#rt_id)
             
@@ -128,10 +128,21 @@ DRAFT documentation - *please provide documentation feedback [here](https://gith
 - *schema annotations currently under construction*
 - *back to [top](#element-reference)*
                             
-### prop_label
-- Use this element to enter the literal value or text string which should appear in the resource template as a default value, label, etc.
+### \@iri
+
+- *schema annotations currently under construction*
 - *back to [top](#element-reference)*
-                                
+                            
+### prop_label
+
+- **ERROR** - NO MATCH, given schema name
+                
+### \@xml:lang
+- `xml:lang` attribute values: RDF language tags will be pulled from prop_sets as-is, so lang tags should be taken from the IANA Language Subtag Registry.
+- For English-language text (for example, when providing) default literal values) use "en".
+- For literal values without linguistic content (for example, when providing a default date or numeric value), use "zxx", or use the language_suppressed element.
+- *back to [top](#element-reference)*
+        
 ### prop_domain
 
 - *schema annotations currently under construction*
@@ -215,26 +226,43 @@ DRAFT documentation - *please provide documentation feedback [here](https://gith
 - Use this element to enter the literal value or text string which should appear in the resource template as a default value, label, etc.
 - *back to [top](#element-reference)*
                                 
-### xml:lang
-- **ERROR** - NO MATCH, given schema URL, element type, and/or element type name
-- `$element_type` value must be either 'simple' or 'complex'
-- `$element_type_name` must be the simpleType or complexType `@name` value
-
-
-
-...
-...
-...
-            
-### multiple_prop
-        
-
-- *schema annotations currently under construction*
+### language_suppressed
+- To indicate that any value provided for a given property template will not have linguistic content, enter the `language_suppressed` element with value 'true' or '1'.
 - *back to [top](#element-reference)*
-                            
-### property_selection
         
-- Enter the full, non-prefixed property IRI as the content of the 'property_iri' attribute.
-- Enter a property label as the text content of the 'property' element.
+### required
+- To indicate that a value must be provided for a given property template, enter the `required` element with value 'true' or '1'.
 - *back to [top](#element-reference)*
-                                
+        
+### repeatable
+
+- **ERROR** - NO MATCH, given schema name
+                
+### \@ordered
+
+- **ERROR** - NO MATCH, given schema name
+                
+### 
+
+- **ERROR** - NO MATCH, given schema name
+                
+### 
+
+- **ERROR** - NO MATCH, given schema name
+                
+### 
+
+- **ERROR** - NO MATCH, given schema name
+                
+### 
+
+- **ERROR** - NO MATCH, given schema name
+                
+### 
+
+- **ERROR** - NO MATCH, given schema name
+                
+### 
+
+- **ERROR** - NO MATCH, given schema name
+                
