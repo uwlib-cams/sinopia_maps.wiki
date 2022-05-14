@@ -1,14 +1,37 @@
 
 # ELEMENT REFERENCE
-...
-            
-## multiple_prop element
-        
+DRAFT documentation - *please provide documentation feedback [here](https://github.com/uwlib-cams/sinopia_maps/issues/new?assignees=briesenberg07&labels=documentation&template=documentation.md&title=documentation+work+needed)*
+## OUTLINE - `prop_set` STRCUTURE
+- prop_set
+    - [prop_set_label](#prop_set_label)
+    - [prop](#prop)
+
+## ELEMENT DETAILS
+### prop_set
+- Root element of the instance
+### prop_set_label
+
+- For RDA property sets:
+- These options correspond to documents published at the RDA Registry detailing RDA/RDF properties for use with a given domain.
+- Most property-set labels will be self-explanatory, but note that...
+- The 'rdax_p00k' property set includes properties for use with the class 'RDA Entity'.
+- For other property sets:
+- The 'dcterms' property set includes the Dublin Core Terms.
+### prop
+
+- The prop element is used to store information about published RDF properties, as well as information about how to implement them in a variety of application profiles.
+- The former information is provided in child elements such as prop_iri, prop_label, etc.
+- The latter information is provided in platform-specific elements and child elements, such as the sinopia element and its child elements.
+### prop_set_label
+
+
+### multiple_prop
+
 - The 'multiple_prop' element is used to create a drop-down property list in the property template.
 - When using the resource template, users can select from among the drop-down properties for use.
 - To include all subproperties of the 'prop' element property in the drop-down, use the 'multiple_prop' > 'all_subprops' child element, and enter the value 'true'.
 - To select properties to include in the drop-down, use 'property' elements (as many as needed) to provide property IRIs and labels.
-## property element
-        
+### property
+
 - Enter a property label as the text content of the 'property' element.
 - Enter the full, non-prefixed property IRI as the content of the 'property_iri' attribute.
