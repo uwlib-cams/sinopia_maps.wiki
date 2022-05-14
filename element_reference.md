@@ -3,26 +3,26 @@
 DRAFT documentation - *please provide documentation feedback [here](https://github.com/uwlib-cams/sinopia_maps/issues/new?assignees=briesenberg07&labels=documentation&template=documentation.md&title=documentation+work+needed)*
 
 ## OVERVIEW: SINOPIA_MAPS STRUCTURE
-- sinopia_maps - [reference](#sinopia_maps)
-    - rts - [reference](#rts)
-        - rt - [reference](#rt)
-            - institution - [reference](#institution)
-            - resource - [reference](#resource)
-            - format - [reference](#format)
-            - author - [reference](#author)
+- [sinopia_maps](#sinopia_maps)
+    - [rts](#rts)
+        - [rt](#rt)
+            - [institution](#institution)
+            - [resource](#resource)
+            - [format](#format)
+            - [author(#author)
 
 ## OVERVIEW: PROP_SET STRUCTURE
-- prop_set
-    - prop_set_label - [reference](#prop_set_label)
-    - prop - [reference](#prop) / \@localid_prop - [reference](#localid_prop)
-        - prop_iri - [reference](#prop_iri)
-        - prop_label - [reference](#prop_label)
-        - prop_domain - [reference](#prop_domain)
-        - prop_domain_includes - [reference](#prop_domain_includes)
-        - prop_range - [reference](#prop_range)
-        - prop_range_includes - [reference](#prop_range_includes)
-        - prop_related_url - [reference](#prop_related_url)
-        - sinopia - [reference](#sinopia)
+- [prop_set](#prop_set)
+    - [prop_set_label](#prop_set_label)
+    - [prop](#prop) / [\@localid_prop](#localid_prop)
+        - [prop_iri](#prop_iri)
+        - [prop_label](#prop_label)
+        - [prop_domain](#prop_domain)
+        - [prop_domain_includes](#prop_domain_includes)
+        - [prop_range](#prop_range)
+        - [prop_range_includes](#prop_range_includes)
+        - [prop_related_url](#prop_related_url)
+        - [sinopia](#sinopia)
 
 ## ELEMENT DETAILS
 ### prop_set
@@ -40,8 +40,7 @@ DRAFT documentation - *please provide documentation feedback [here](https://gith
 - The prop element is used to store information about published RDF properties, as well as information about how to implement them in a variety of application profiles.
 - The former information is provided in child elements such as prop_iri, prop_label, etc.
 - The latter information is provided in platform-specific elements and child elements, such as the sinopia element and its child elements.
-### prop_set_label
-
+...
             
 ### multiple_prop
         
