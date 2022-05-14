@@ -1,5 +1,5 @@
 # Selecting a `prop_set` instance or instances
-🚧🚧🚧 DRAFT documentation - *please provide documentation feedback [here](https://github.com/uwlib-cams/sinopia_maps/issues/new?assignees=briesenberg07&labels=documentation&template=documentation.md&title=documentation+work+needed)* 🚧🚧🚧
+🚧 DRAFT documentation - *please provide documentation feedback [here](https://github.com/uwlib-cams/sinopia_maps/issues/new?assignees=briesenberg07&labels=documentation&template=documentation.md&title=documentation+work+needed)*
 
 In order to author a resource template, you'll need to identify a property set or sets (`prop_set` XML instances) containing the properties you wish to use in your resource template.
 
@@ -78,4 +78,4 @@ Most importantly, property sets are not ontologies or vocabularies, and do not r
 Because property sets do not reproduce the semantics of source ontologies (although they do contain helpful information such as the domain and range of properties where available), it is important to note that the responsibility of correctly implementing these properties in MAPs is the responsibility of the MAP author. In the context of Sinopia resource templates, the best example of this is selecting appropriate properties for use in describing the [...]
 
 ## *NEXT*
-... [create or confirm your resource template ID](authoring_rt_ids)
+...[entering top-level property information](author_top_level_prop_details)

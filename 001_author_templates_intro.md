@@ -1,5 +1,5 @@
 # XML authoring to create Sinopia RDF resource templates
-🚧🚧🚧 DRAFT documentation - *please provide documentation feedback [here](https://github.com/uwlib-cams/sinopia_maps/issues/new?assignees=briesenberg07&labels=documentation&template=documentation.md&title=documentation+work+needed)* 🚧🚧🚧
+🚧 DRAFT documentation - *please provide documentation feedback [here](https://github.com/uwlib-cams/sinopia_maps/issues/new?assignees=briesenberg07&labels=documentation&template=documentation.md&title=documentation+work+needed)*
 
 ## Before beginning - GitHub
 Before you can author Sinopia resource templates using this workflow, you'll need to be added as a contributor to two repositories:

@@ -1,5 +1,5 @@
 # Clone required repositories
-🚧🚧🚧 DRAFT documentation - *please provide documentation feedback [here](https://github.com/uwlib-cams/sinopia_maps/issues/new?assignees=briesenberg07&labels=documentation&template=documentation.md&title=documentation+work+needed)* 🚧🚧🚧
+🚧 DRAFT documentation - *please provide documentation feedback [here](https://github.com/uwlib-cams/sinopia_maps/issues/new?assignees=briesenberg07&labels=documentation&template=documentation.md&title=documentation+work+needed)*
 
 ## Required repositories
 You'll need to clone the following repositories to author Sinopia
@@ -35,4 +35,4 @@ You'll need to work with files in both of these repositories as you create resou
   - Properties from multiple `prop_set` instances may also be combined in a single resource template. See [authoring_top_level_prop_details](authoring_top_level_prop_details) for more information.
 
 ## *NEXT*
-... [create or confirm your resource template ID](authoring_rt_ids)
+... [create or confirm an ID for your resource template](author_rt_ids)

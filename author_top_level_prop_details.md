@@ -1,16 +1,11 @@
 # Entering top-level information for the property in your resource template
-
-...
-add localids for props - see notes for more details  
-combining props from multiple sets  
-entering a remark for your PT
-
+🚧 DRAFT documentation - *please provide documentation feedback [here](https://github.com/uwlib-cams/sinopia_maps/issues/new?assignees=briesenberg07&labels=documentation&template=documentation.md&title=documentation+work+needed)*
 
 ```
-<prop localid_prop="uwmaps_rdam_p30km_P30276_prop_d5e43">
-   <prop_iri iri="http://rdaregistry.info/Elements/m/P30276"/>
-   <prop_label xml:lang="en">has access point for manifestation</prop_label>
-   <prop_domain iri="http://rdaregistry.info/Elements/c/C10007"/>
+<prop localid_prop="[value]">
+   <prop_iri iri="[value]"/>
+   <prop_label xml:lang="en">[value]</prop_label>
+   <prop_domain iri="[value]"/>
    <sinopia>
       <uwsinopia:implementation_set localid_implementation_set="">
          <uwsinopia:resource>[value]</uwsinopia:resource>
@@ -28,5 +23,15 @@ entering a remark for your PT
    </sinopia>
 </prop>
 ```
+
+...
+add localids for props - see notes for more details  
+combining props from multiple sets  
+entering a remark for your PT
+
 ## *NEXT*
-... []()
+...entering information specific to the property-template type, one of the four following options:
+- [Literal property templates](author_literal_pt)
+- [URI property templates](author_uri_pt)
+- [Lookup property templates](author_lookup_pt)
+- [Nested-resource property templates](author_nested_resource_pt)
