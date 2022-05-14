@@ -12,6 +12,7 @@
   - [URI property templates](author_uri_pt)
   - [Lookup property templates](author_lookup_pt)
   - [Nested-resource property templates](author_nested_resource_pt)
+- [Complete XML element reference](element_reference) for authoring Sinopia resource templates using map_storage + sinopia_maps
 - [Notes and more information](author_notes_more_info)
 
 ## Managing sinopia_maps
