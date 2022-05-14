@@ -56,50 +56,54 @@ DRAFT documentation - *please provide documentation feedback [here](https://gith
             
 ## ELEMENT DETAILS - SINOPIA_MAPS
 
-#### sinopia_maps
+### sinopia_maps
 - Root element of the `sinopia_maps.xml` instance
-#### rts
+
+### rts
 - No text content; contains multiple `rt` elements
-#### rt
+
+### rt
 - No text content; contains resource template information
+
 - `institution`, `resource`, `format`, and `user` contents are output as contents of resource template ID
-#### institution
+### institution
             
 
 *schema annotations currently under construction*
 
 *back to [top](#element-reference)*
                             
-#### resource
+### resource
             
 
 *schema annotations currently under construction*
 
 *back to [top](#element-reference)*                        
-#### format
+### format
             
 
 *schema annotations currently under construction*
 
 *back to [top](#element-reference)*                        
-#### user 
+### user 
             
 
 *schema annotations currently under construction*
 
 *back to [top](#element-reference)*                        
-#### author
+### author
             
 - Provide the name and/or email address of an author (or authors, in repeating elements) for the resource template.
 
 *back to [top](#element-reference)*
                                 
+
 ## ELEMENT DETAILS - PROP_SET
 
-#### prop_set
+### prop_set
 - Root element of the `prop_set_[...].xml` instance
 
-#### prop_set_label
+### prop_set_label
             
 - For RDA property sets:
 - These options correspond to documents published at the RDA Registry detailing RDA/RDF properties for use with a given domain.
@@ -110,25 +114,81 @@ DRAFT documentation - *please provide documentation feedback [here](https://gith
 
 *back to [top](#element-reference)*
                                 
-#### prop
+### prop_iri
             
-- The prop element is used to store information about published RDF properties, as well as information about how to implement them in a variety of application profiles.
-- The former information is provided in child elements such as prop_iri, prop_label, etc.
-- The latter information is provided in platform-specific elements and child elements, such as the sinopia element and its child elements.
+
+*schema annotations currently under construction*
+
+*back to [top](#element-reference)*                                
+### prop_label
+            
+- Use this element to enter the literal value or text string which should appear in the resource template as a default value, label, etc.
 
 *back to [top](#element-reference)*
                                 
+### prop_domain
+            
+
+*schema annotations currently under construction*
+
+*back to [top](#element-reference)*                                
+### prop_domain_includes
+            
+
+*schema annotations currently under construction*
+
+*back to [top](#element-reference)*                                
+### prop_range
+            
+
+*schema annotations currently under construction*
+
+*back to [top](#element-reference)*                                
+### prop_range_includes
+            
+
+*schema annotations currently under construction*
+
+*back to [top](#element-reference)*                                
+### prop_related_url
+            
+- Use the prop_related_url element to provide a web address where information related to the property may be found.
+- This should be information which is relevant to and supports correct usage of the property.
+
+*back to [top](#element-reference)*
+                                
+### sinopia
+            
+
+*schema annotations currently under construction*
+
+*back to [top](#element-reference)*                        
+### 
+            
+### 
+            
+### 
+            
+### 
+            
+### 
+            
+
+
 ...
 ...
 ...
             
-#### multiple_prop
+### multiple_prop
         
 
 *schema annotations currently under construction*
 
 *back to [top](#element-reference)*                                
-#### property_selection
+### property_selection
         
 - Enter the full, non-prefixed property IRI as the content of the 'property_iri' attribute.
 - Enter a property label as the text content of the 'property' element.
+
+*back to [top](#element-reference)*
+                                
