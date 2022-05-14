@@ -70,35 +70,30 @@ DRAFT documentation - *please provide documentation feedback [here](https://gith
             
 
 - *schema annotations currently under construction*
-
 - *back to [top](#element-reference)*
                             
 ### resource
             
 
 - *schema annotations currently under construction*
-
 - *back to [top](#element-reference)*
                             
 ### format
             
 
 - *schema annotations currently under construction*
-
 - *back to [top](#element-reference)*
                             
 ### user 
             
 
 - *schema annotations currently under construction*
-
 - *back to [top](#element-reference)*
                             
 ### author
             
 
 - *schema annotations currently under construction*
-
 - *back to [top](#element-reference)*
                             
 
@@ -115,62 +110,53 @@ DRAFT documentation - *please provide documentation feedback [here](https://gith
 - The 'rdax_p00k' property set includes properties for use with the class 'RDA Entity'.
 - For other property sets:
 - The 'dcterms' property set includes the Dublin Core Terms.
-
 - *back to [top](#element-reference)*
                                 
 ### prop_iri
             
 
 - *schema annotations currently under construction*
-
 - *back to [top](#element-reference)*
                             
 ### prop_label
             
 - Use this element to enter the literal value or text string which should appear in the resource template as a default value, label, etc.
-
 - *back to [top](#element-reference)*
                                 
 ### prop_domain
             
 
 - *schema annotations currently under construction*
-
 - *back to [top](#element-reference)*
                             
 ### prop_domain_includes
             
 
 - *schema annotations currently under construction*
-
 - *back to [top](#element-reference)*
                             
 ### prop_range
             
 
 - *schema annotations currently under construction*
-
 - *back to [top](#element-reference)*
                             
 ### prop_range_includes
             
 
 - *schema annotations currently under construction*
-
 - *back to [top](#element-reference)*
                             
 ### prop_related_url
             
 - Use the prop_related_url element to provide a web address where information related to the property may be found.
 - This should be information which is relevant to and supports correct usage of the property.
-
 - *back to [top](#element-reference)*
                                 
 ### sinopia
             
 
 - *schema annotations currently under construction*
-
 - *back to [top](#element-reference)*
                             
 ### 
@@ -208,13 +194,11 @@ DRAFT documentation - *please provide documentation feedback [here](https://gith
         
 
 - *schema annotations currently under construction*
-
 - *back to [top](#element-reference)*
                             
 ### property_selection
         
 - Enter the full, non-prefixed property IRI as the content of the 'property_iri' attribute.
 - Enter a property label as the text content of the 'property' element.
-
 - *back to [top](#element-reference)*
                                 
