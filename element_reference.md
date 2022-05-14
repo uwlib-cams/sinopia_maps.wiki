@@ -9,7 +9,8 @@ DRAFT documentation - *please provide documentation feedback [here](https://gith
             - [institution](#institution)
             - [resource](#resource)
             - [format](#format)
-            - [author(#author)
+            - [user](#user)
+            - [author](#author)
 
 ## OVERVIEW: PROP_SET STRUCTURE
 - [prop_set](#prop_set)
@@ -53,12 +54,44 @@ DRAFT documentation - *please provide documentation feedback [here](https://gith
                 - [nested_resource_pt](#nested_resource_pt)
                     - [rt_id](#rt_id)
             
-## ELEMENT DETAILS
+## ELEMENT DETAILS - SINOPIA_MAPS
 
-### prop_set
-- Root element of the instance
+#### sinopia_maps
+- Root element of the `sinopia_maps.xml` instance
+#### rts
+- No text content; contains multiple `rt` elements
+#### rt
+- No text content; contains resource template information
+- `institution`, `resource`, `format`, and `user` contents are output as contents of resource template ID
+#### institution
+            
 
-### prop_set_label
+*schema annotations currently under construction*
+                        
+#### resource
+            
+
+*schema annotations currently under construction*
+                        
+#### format
+            
+
+*schema annotations currently under construction*
+                        
+#### user 
+            
+
+*schema annotations currently under construction*
+                        
+#### author
+            
+- Provide the name and/or email address of an author (or authors, in repeating elements) for the resource template.
+## ELEMENT DETAILS - PROP_SET
+
+#### prop_set
+- Root element of the `prop_set_[...].xml` instance
+
+#### prop_set_label
             
 - For RDA property sets:
 - These options correspond to documents published at the RDA Registry detailing RDA/RDF properties for use with a given domain.
@@ -66,7 +99,7 @@ DRAFT documentation - *please provide documentation feedback [here](https://gith
 - The 'rdax_p00k' property set includes properties for use with the class 'RDA Entity'.
 - For other property sets:
 - The 'dcterms' property set includes the Dublin Core Terms.
-### prop
+#### prop
             
 - The prop element is used to store information about published RDF properties, as well as information about how to implement them in a variety of application profiles.
 - The former information is provided in child elements such as prop_iri, prop_label, etc.
@@ -75,13 +108,12 @@ DRAFT documentation - *please provide documentation feedback [here](https://gith
 ...
 ...
             
-### multiple_prop
+#### multiple_prop
         
-- The 'multiple_prop' element is used to create a drop-down property list in the property template.
-- When using the resource template, users can select from among the drop-down properties for use.
-- To include all subproperties of the 'prop' element property in the drop-down, use the 'multiple_prop' > 'all_subprops' child element, and enter the value 'true'.
-- To select properties to include in the drop-down, use 'property' elements (as many as needed) to provide property IRIs and labels.
-### property_selection
+
+*schema annotations currently under construction*
+                        
+#### property_selection
         
 - Enter the full, non-prefixed property IRI as the content of the 'property_iri' attribute.
 - Enter a property label as the text content of the 'property' element.
