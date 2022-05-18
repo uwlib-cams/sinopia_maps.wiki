@@ -8,6 +8,8 @@ DRAFT documentation - *please provide documentation feedback [here](https://gith
         - [rt](#rt)
             - [institution](#institution)
             - [resource](#resource)
+            - [suppressible](#suppressible)
+            - [optional_class](#optional_class)
             - [format](#format)
             - [user](#user)
             - [author](#author)
@@ -75,20 +77,26 @@ DRAFT documentation - *please provide documentation feedback [here](https://gith
 - *back to [top](#element-reference)*
                             
 ### resource
-
-- *schema annotations currently under construction*
+- Elements with this type are used in multiple places in both `prop_set` instances and in brief resource-template descriptions in `sinopia_maps.xml`.
+- When creating a new resource-template description in `sinopia_maps.xml`, enter the resource which your template should be used to describe.
+- When entering an `implementation_set` > `resource` value in `prop_set` instances to output properties to your template, enter the same resource.
+- Note that resource value options are human-readable labels for a variety of instances of rdfs:Class, not the IRIs for these.
 - *back to [top](#element-reference)*
-                            
+                                
+### optional_class
+- To provide catalogers the option to assign an optional class the the resource which the template will describe, enter a class IRI as text content for the `optional_class` element.
+- *optional*
+                
+*back to [top](#element-reference)*
+        
 ### format
-
-- *schema annotations currently under construction*
+-
 - *back to [top](#element-reference)*
-                            
+                                
 ### user
-
-- *schema annotations currently under construction*
+-
 - *back to [top](#element-reference)*
-                            
+                                
 ### author
 
 - *schema annotations currently under construction*
@@ -181,30 +189,33 @@ DRAFT documentation - *please provide documentation feedback [here](https://gith
 - *back to [top](#element-reference)*
                                 
 ### resource
-
-- *schema annotations currently under construction*
+- Elements with this type are used in multiple places in both `prop_set` instances and in brief resource-template descriptions in `sinopia_maps.xml`.
+- When creating a new resource-template description in `sinopia_maps.xml`, enter the resource which your template should be used to describe.
+- When entering an `implementation_set` > `resource` value in `prop_set` instances to output properties to your template, enter the same resource.
+- Note that resource value options are human-readable labels for a variety of instances of rdfs:Class, not the IRIs for these.
 - *back to [top](#element-reference)*
-                            
+                                
 ### format
-
-- *schema annotations currently under construction*
+-
 - *back to [top](#element-reference)*
-                            
+                                
 ### user
-
-- *schema annotations currently under construction*
+-
 - *back to [top](#element-reference)*
-                            
+                                
 ### form_order
-
-- *schema annotations currently under construction*
+- The form_order type value determines where this property template will appear in the resource template.
+- Enter a decimal value between 0.0 and 1.0--any number of decimal places may be used.
+- Property templates with *lower* form_order values will appear before those with *higher* values.
+- For example, property templates (by form_order value) would appear in the following order: 0.001, 0.01, 0.5.
 - *back to [top](#element-reference)*
-                            
+                                
 ### multiple_prop
-- The 'multiple_prop' element is used to create a drop-down property list in the property template.
-- When using the resource template, users can select from among the drop-down properties for use.
-- To include all subproperties of the 'prop' element property in the drop-down, use the 'multiple_prop' > 'all_subprops' child element, and enter the value 'true'.
-- To select properties to include in the drop-down, use 'property' elements (as many as needed) to provide property IRIs and labels.
+- Enter the 'multiple_prop' element to create a drop-down property selection in the property template.
+- When using the resource template for description, this will allow users to select from among the drop-down properties for use.
+- Do not enter any text content in this element; use *either* the `all_subprops` subelement, or one or more `property_selection` subelements to specify which properties should be made available in the property template.
+- To include all subproperties of the 'prop' element property in the drop-down, enter the `multiple_prop` > 'all_subprops' child element with text content 'true'.
+- To select specific properties to include in the drop-down, use one or more 'property_selection' elements (as many as needed) to provide property IRIs and labels.
 - *back to [top](#element-reference)*
                                 
 ### all_subprops
@@ -235,10 +246,9 @@ DRAFT documentation - *please provide documentation feedback [here](https://gith
 - *back to [top](#element-reference)*
         
 ### repeatable
-
-- *schema annotations currently under construction*
+- To indicate that a multiple values may be entered for a given property template, enter the `repeatable` element with value 'true' or '1'.
 - *back to [top](#element-reference)*
-                            
+                                
 ### \@ordered
 - To indicate that the order of multiple values for a repeatable property should be preserved, use the `ordered` attribute with value 'true' or '1'.
 - *back to [top](#element-reference)*
