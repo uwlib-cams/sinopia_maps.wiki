@@ -61,15 +61,7 @@ DRAFT documentation - *please provide documentation feedback [here](https://gith
 ### sinopia_maps
 ### rts
 ### rt
-### institution
-- ***REQUIRED***
-                
-- ***NOT REPEATABLE***
-                
-- *schema documentation under construction*
-                
-- **ENUMERATIONS**
-                - WAU
+### institutionREQUIREDNOT REPEATABLEschema documentation under constructionENUMERATIONS:WAU
 ### resource
 ### optional_class
 ### format
