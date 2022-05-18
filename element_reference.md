@@ -55,27 +55,21 @@ DRAFT documentation - *please provide documentation feedback [here](https://gith
                     - [lookup_default_iri_label](#lookup_default_iri_label) / [\@xml:lang](#xmllang)
                 - [nested_resource_pt](#nested_resource_pt)
                     - [rt_id](#rt_id)
-            
+
 ## ELEMENT DETAILS - SINOPIA_MAPS
 
 ### sinopia_maps
-- Root element of the `sinopia_maps.xml` instance
-*back to [top](#element-reference)*
-        
 ### rts
-- No text content; contains multiple `rt` elements
-*back to [top](#element-reference)*
-        
 ### rt
-- No text content; contains resource template information
-- `institution`, `resource`, `format`, and `user` contents are output as contents of resource template ID
-*back to [top](#element-reference)*
-        
 ### institution
 - ***REQUIRED***
-                
+
 - ***NOT REPEATABLE***
-                
+
+- *schema documentation under construction*
+
+- **ENUMERATIONS**
+                   - WAU
 ### resource
 ### optional_class
 ### format
@@ -88,11 +82,11 @@ DRAFT documentation - *please provide documentation feedback [here](https://gith
 - Root element of the `prop_set_[...].xml` instance
 - No text content; contains multiple `prop` elements
 *back to [top](#element-reference)*
-        
+
 ### prop
 - No text content
 *back to [top](#element-reference)*
-        
+
 ### \@localid_prop
 ### prop_set_label
 ### prop_iri
@@ -103,7 +97,7 @@ DRAFT documentation - *please provide documentation feedback [here](https://gith
 - For English-language text (for example, when providing) default literal values) use "en".
 - For literal values without linguistic content (for example, when providing a default date or numeric value), use "zxx", or use the language_suppressed element.
 *back to [top](#element-reference)*
-        
+
 ### prop_domain
 ### prop_domain_includes
 ### prop_range
@@ -120,23 +114,23 @@ DRAFT documentation - *please provide documentation feedback [here](https://gith
 - When the `multiple_prop` > `all_subprops` element is entered, all properties existing the source document which are subproperties of the `prop` element's property will be output as options in the property template.
 - [! NOTE 2022-05-13] Tthe `all_subprops` element may only be used in RDA Registry prop_set instances.
 *back to [top](#element-reference)*
-        
+
 ### property_selection
 ### remark_url
 ### remark
 ### language_suppressed
 - To indicate that any value provided for a given property template will not have linguistic content, enter the `language_suppressed` element with value 'true' or '1'.
 *back to [top](#element-reference)*
-        
+
 ### required
 - To indicate that a value must be provided for a given property template, enter the `required` element with value 'true' or '1'.
 *back to [top](#element-reference)*
-        
+
 ### repeatable
 ### \@ordered
 - To indicate that the order of multiple values for a repeatable property should be preserved, use the `ordered` attribute with value 'true' or '1'.
 *back to [top](#element-reference)*
-        
+
 ### literal_pt
 ### date_default
 ### userId_default
