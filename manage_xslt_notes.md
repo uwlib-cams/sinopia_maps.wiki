@@ -1,32 +1,16 @@
 # `sinopia_maps` XSLT notes
 🚧🚧🚧 DRAFT documentation - *please provide documentation feedback [here](https://github.com/uwlib-cams/sinopia_maps/issues/new?assignees=briesenberg07&labels=documentation&template=documentation.md&title=documentation+work+needed)* 🚧🚧🚧
 
-## Resource Template ID components
 
-### Institution
-- See schema element NEED LINK
 
-### Resource
-- See schema element NEED LINK
-- These strings are local labels for instances of `rdf:Type`
-- construct as follows:
 
-```
-[preferred prefix - all lowercase][rdfs:label (en) for class - capitalize]
-```
-- For example:
-  - rdaWork
-  - rdaNomen
-  - provBundle
+
+
 - Prefix lookup available at [prefix.cc](http://prefix.cc/)
 
-### Format
-- See schema element NEED LINK
-
-### User
-- See schema element NEED LINK
 
 ## Creating blank-node IDs and local identifiers for properties and property implementations
+*See also information about the structure and semantics of [resource template IDs](author_rt_ids)*
 
 ### `@rdf:nodeID` values in output RDF/XML templates
 These identifiers are constructed the same way in different templates to create blank nodes which order/connect the property templates in a given resource template. Stylesheets use an attribute value template for the `rdf:nodeID` having the same basic pattern:
