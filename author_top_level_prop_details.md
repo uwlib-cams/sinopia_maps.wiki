@@ -25,6 +25,8 @@
 ```
 
 ...
+default is optional and not repeatable
+you can use 'true'/'false' *or* '1'/'0'
 add localids for props - see notes for more details  
 combining props from multiple sets  
 entering a remark for your PT
