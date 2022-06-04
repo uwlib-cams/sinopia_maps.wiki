@@ -1,5 +1,5 @@
 # Resource template IDs
-🚧 DRAFT documentation - *please provide documentation feedback [here](https://github.com/uwlib-cams/sinopia_maps/issues/new?assignees=briesenberg07&labels=documentation&template=documentation.md&title=documentation+work+needed)*
+> 🚧 DRAFT documentation - *please provide documentation feedback [here](https://github.com/uwlib-cams/sinopia_maps/issues/new?assignees=briesenberg07&labels=documentation&template=documentation.md&title=documentation+work+needed)*
 
 Each Sinopia resource template has an ID. Because Sinopia resource templates are RDF resources (`rdf:type <http://sinopia.io/vocabulary/ResourceTemplate>`), this ID is part of the resource IRI for the resource.
 
