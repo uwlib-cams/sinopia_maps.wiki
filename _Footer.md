@@ -1,1 +1,1 @@
-[sinopia_maps](https://github.com/uwlib-cams/sinopia_maps)
+[sinopia_maps](https://github.com/uwlib-cams/sinopia_maps) | [map_storage](https://github.com/uwlib-cams/map_storage)
