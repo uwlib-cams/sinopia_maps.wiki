@@ -4,7 +4,7 @@
 ## Implementation info which is not dependent on property template type (expected value type)
 - Many configurations for property templates (PTs) in Sinopia are made independently of whether the PT will be set up for input of a literal, or for input of a URI manually, with a lookup, or with use of a nested resource template
 - Such configurations include whether the given property will be required or repeatable, where in the resource template (RT) it should appear (in `prop_set` instances, this is specified relatively, not absolutely), what the PT remark text and remark URI should be, and so on
-- The `prop_set` elements used to configure these settings are shown below, and further information about these is provided below in the [element details](#element-details) section
+- The `prop_set` elements used to configure these settings are shown below, and further information about these is provided below in the section below
 ```
 <prop localid_prop="[value]">
    <prop_iri iri="[value]"/>
@@ -91,14 +91,6 @@ Entering a value of 'true' or '1' here...
 <uwsinopia:repeatable ordered="1">true</uwsinopia:repeatable>
 ```
 ...will output an RDF description in which multiple values retain the order in which they were entered.
-
-## Element details
-...
-default is optional and not repeatable
-you can use 'true'/'false' *or* '1'/'0'
-add localids for props - see notes for more details  
-combining props from multiple sets  
-entering a remark for your PT
 
 ## *NEXT*
 ...entering information specific to the property-template type, one of the four following options:
