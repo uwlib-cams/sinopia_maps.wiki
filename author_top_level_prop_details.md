@@ -71,7 +71,7 @@ Entering a value of 'true' or '1' here...
 ...will prevent a language tag from being added to literal values entered when using the RT to create a description.
 
 ### Enter `required` if applicable
-**NOTE:** that the default for property templates is not required; that is, if the `required` element is not included in an `implementation_set`, users will not be required to enter a value for the property when using the RT to create a description.  
+**NOTE:** that the default for property templates is not required; that is, *if the `required` element is not included in an `implementation_set`, users will not be required to enter a value for the property when using the RT to create a description.*  
 
 Entering a value of 'true' or '1' here...
 ```
@@ -80,7 +80,7 @@ Entering a value of 'true' or '1' here...
 ...will require users to enter a value for the property when using the RT to create a description.
 
 ### Enter `repeabable` / `@ordered` if applicable
-**NOTE:** that the default for property templates is not repeatable; that is, if the `repeatable` element is not included in an `implementation_set`, users will not be able to enter multiple values for the property when using the RT to create a description.  
+**NOTE:** that the default for property templates is not repeatable; that is, *if the `repeatable` element is not included in an `implementation_set`, users will not be able to enter multiple values for the property when using the RT to create a description.*
 
 Entering a value of 'true' or '1' here...
 ```
