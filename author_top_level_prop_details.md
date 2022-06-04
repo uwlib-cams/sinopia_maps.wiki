@@ -28,6 +28,7 @@
    </sinopia>
 </prop>
 ```
+**NOTE:** This XML snippet includes all possible child elements of `implementation_set` aside from those dependent on property template (PT) type; *configurations may not include all elements shown here*
 
 ## Entering configuration info
 ### Enter information needed to output the `prop` > `implementation_set` to your RT
@@ -39,6 +40,7 @@
 ```
 - `implementation_set` elements may be reused in more than one RT, for example when there is little need to customize settings for use in describing different resources and formats
 - When reusing an `implementation_set` confirm that each component of your [resource template ID](author_rt_ids) is present, adding any missing components
+
 ### Enter a `form_order` value
 ```
 <uwsinopia:form_order>[value]</uwsinopia:form_order>
@@ -54,22 +56,41 @@
 - Do not enter a remark URL
 - Links to the property as it appears in the RDA Toolkit will be added as remark URLs
 
-### Remark
+### Enter a remark
 - Enter guidance text or other remark on the property template
 - Enter a language tag taken from the IANA subtag registry; for English use `en`
-- Remarks can be viewed by template users in the Linked Data Editor
+- Remarks can be viewed by template users in the Linked Data Editor  
+
 ![A property template remark in Sinopia](images/pt_remark_001.png)
 
-### `language_suppressed`
-- Entering a value of 'true' or '1' here...
+### Enter `language_suppressed` if applicable
+Entering a value of 'true' or '1' here...
 ```
-<uwsinopia:language_suppressed>[value]</uwsinopia:language_suppressed>
+<uwsinopia:language_suppressed>true</uwsinopia:language_suppressed>
 ```
-...will add the following triple to the PT:
+...will prevent a language tag from being added to literal values entered when using the RT to create a description.
+
+### Enter `required` if applicable
+**NOTE:** that the default for property templates is not required; that is, if the `required` element is not included in an `implementation_set`, users will not be required to enter a value for the property when using the RT to create a description.  
+
+Entering a value of 'true' or '1' here...
 ```
-<pt_top_level_definition_node> sinopia:hasPropertyAttribute sinopia:languageSuppressed .
+<uwsinopia:required>1</uwsinopia:required>
 ```
-- This will prevent a language tag from being added to any literal values provided for the PT by a user.
+...will require users to enter a value for the property when using the RT to create a description.
+
+### Enter `repeabable` / `@ordered` if applicable
+**NOTE:** that the default for property templates is not repeatable; that is, if the `repeatable` element is not included in an `implementation_set`, users will not be able to enter multiple values for the property when using the RT to create a description.  
+
+Entering a value of 'true' or '1' here...
+```
+<uwsinopia:repeatable>true</uwsinopia:repeatable>
+```
+...will allow users to enter multiple values for the property when using the RT to create a description, and entering `@ordered="true"` or `@ordered="1"`...
+```
+<uwsinopia:repeatable ordered="1">true</uwsinopia:repeatable>
+```
+...will output an RDF description in which multiple values retain the order in which they were entered.
 
 ## Element details
 ...
