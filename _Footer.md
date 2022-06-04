@@ -1,2 +1,2 @@
-[sinopia_maps](https://github.com/uwlib-cams/sinopia_maps) | [map_storage](https://github.com/uwlib-cams/map_storage)
+[sinopia_maps](https://github.com/uwlib-cams/sinopia_maps) | [map_storage](https://github.com/uwlib-cams/map_storage)  
 🚧 DRAFT documentation - *please provide documentation feedback [here](https://github.com/uwlib-cams/sinopia_maps/issues/new?assignees=briesenberg07&labels=documentation&template=documentation.md&title=documentation+work+needed)*
