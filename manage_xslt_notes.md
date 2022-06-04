@@ -14,12 +14,13 @@ rdf:nodeID="{concat(uwmaps:prop_iri/@iri =>
     translate('/.#', '') => substring-after('http:'), '_suffix')}"
 ```
 The suffix used (`_suffix` above) will vary depending on position of a node ID in the output RT:
-    - `_define`
-    - `_order`
-    - `_literal_attributes`
-    - `_uri_attributes`
-    - `_lookup_attributes`
-    - `_resource_attributes`
+
+- `_define`
+- `_order`
+- `_literal_attributes`
+- `_uri_attributes`
+- `_lookup_attributes`
+- `_resource_attributes`
 
 The attribute value template differs slightly in the [stylesheet outputting resource-template metadata](https://github.com/uwlib-cams/sinopia_maps/blob/main/xsl/001_02_rt_metadata.xsl). The first or top property to appear in the RT must be selected here:
 ```
