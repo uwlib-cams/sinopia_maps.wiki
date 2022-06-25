@@ -31,6 +31,7 @@
 **NOTE:** This XML snippet includes all possible child elements of `implementation_set` aside from those dependent on property template (PT) type; *configurations may not include all elements shown here*
 
 ## Entering configuration info
+⚠️ *`institution`, `resource`, `format`, and `user` values are required*
 ### Enter information needed to output the `prop` > `implementation_set` to your RT
 ```
 <uwsinopia:institution>[value]</uwsinopia:institution>
@@ -42,6 +43,8 @@
 - When reusing an `implementation_set` confirm that each component of your [resource template ID](author_rt_ids) is present, adding any missing components
 
 ### Enter a `form_order` value
+⚠️ *`form_order` values are required*
+
 ```
 <uwsinopia:form_order>[value]</uwsinopia:form_order>
 ```
@@ -50,10 +53,11 @@
 - You may use as many decimal places as needed; this allows some granularity in ordering properties in an RT
 
 ### Enter multiple-property information if applicable
+*The `multiple_prop` element and child elements are optional*
 You can either:
 
-- Select properties to make available for use in the property template (PT), providing an IRI and label for each (OPTION 1 below), or 
-- *For RDA Registry properties*, select to make all subproperties of the given property available for use in the PT (OPTION 2 below)
+- Select additional properties to make available for use in the property template (PT), providing an IRI and label for each (OPTION 1 below), or 
+- *For RDA Registry properties*, make all subproperties of the given property (the property identified by the `prop` > `prop_iri` and `prop_label` elements) available for use in the PT (OPTION 2 below)
 
 The `multiple_prop` element and child elements are not needed for a single-property PT.
 
@@ -73,17 +77,25 @@ OPTION 2
 ```
 
 ### Remark URL
-- Do not enter a remark URL
-- Links to the property as it appears in the RDA Toolkit will be added as remark URLs
+⚠️ *Do not enter a `remark_url` value*
+- Remark URLs will be added for all properties output to a given resource template
+- These values will be links to the property as it appears in the RDA Toolkit
 
 ### Enter a remark
+*`remark` values are optional*
 - Enter guidance text or other remark on the property template
 - Enter a language tag taken from the IANA subtag registry; for English use `en`
 - Remarks can be viewed by template users in the Linked Data Editor  
 
+```
+<uwsinopia:remark xml:lang="en">Provide a title here</uwsinopia:remark>
+```
+
 ![A property template remark in Sinopia](images/pt_remark_001.png)
 
 ### Enter `language_suppressed` if applicable
+*The `language_suppressed` element is optional*
+
 Entering a value of 'true' or '1' here...
 ```
 <uwsinopia:language_suppressed>true</uwsinopia:language_suppressed>
@@ -91,6 +103,8 @@ Entering a value of 'true' or '1' here...
 ...will prevent a language tag from being added to literal values entered when using the RT to create a description.
 
 ### Enter `required` if applicable
+*The `required` element is optional*  
+
 **NOTE:** that the default for property templates is not required; that is, *if the `required` element is not included in an `implementation_set`, users will not be required to enter a value for the property when using the RT to create a description.*  
 
 Entering a value of 'true' or '1' here...
@@ -100,6 +114,8 @@ Entering a value of 'true' or '1' here...
 ...will require users to enter a value for the property when using the RT to create a description.
 
 ### Enter `repeabable` / `@ordered` if applicable
+*The `repeatable` element and `@ordered` attribute are optional*  
+
 **NOTE:** that the default for property templates is not repeatable; that is, *if the `repeatable` element is not included in an `implementation_set`, users will not be able to enter multiple values for the property when using the RT to create a description.*
 
 Entering a value of 'true' or '1' here...
