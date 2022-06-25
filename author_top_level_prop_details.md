@@ -50,7 +50,27 @@
 - You may use as many decimal places as needed; this allows some granularity in ordering properties in an RT
 
 ### Enter multiple-property information if applicable
-🚧
+You can either:
+
+- Select properties to make available for use in the property template (PT), providing an IRI and label for each (OPTION 1 below), or 
+- *For RDA Registry properties*, select to make all subproperties of the given property available for use in the PT (OPTION 2 below)
+
+The `multiple_prop` element and child elements are not needed for a single-property PT.
+
+OPTION 1
+```
+<uwsinopia:multiple_prop>
+    <uwsinopia:property_selection property_iri="http://rdaregistry.info/Elements/w/p10058" xml:lang="en">artist agent</uwsinopia:property_selection>
+    <uwsinopia:property_selection property_iri="http://rdaregistry.info/Elements/w/P10305" xml:lang="en">casting director agent</uwsinopia:property_selection>
+</uwsinopia:multiple_prop>
+```
+
+OPTION 2
+```
+<uwsinopia:multiple_prop>
+    <uwsinopia:all_subprops>true</uwsinopia:all_subprops>
+</uwsinopia:multiple_prop>
+```
 
 ### Remark URL
 - Do not enter a remark URL
