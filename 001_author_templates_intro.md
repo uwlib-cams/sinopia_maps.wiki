@@ -11,6 +11,7 @@ Contact Benjamin Riesenberg (they/them) via [email](mailto:ries07@uw.edu) to inq
 
 ## Before beginning - Oxygen XML editor
 [Oxygen XML editor](https://www.oxygenxml.com/) is highly recommended for authoring Sinopia resource templates using this workflow, and this wiki includes information about Oxygen features which make editing templates much easier.  
+
 For University of Washington Libraries employees:
 - To obtain a license key for academic use of this software, contact [Theodore Gerontakos](mailto:tgis@uw.edu)
 - For assistance installing this software, please contact [Benjamin Riesenberg](mailto:ries07@uw.edu)
