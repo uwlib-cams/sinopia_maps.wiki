@@ -22,9 +22,7 @@ Other files may also exist in the same folder.
 ## GitHub details
 You'll need to know how to effectively sync your work with a remote repository in order to author RTs using this workflow. Additionally, whichever tool(s) you use to interact with GitHub will need to be configured so that you can push changes to the uwlib-cams repositories, which are secured using single-sign on / UW NetID authentication.  
 
-☝️ *MORE INFORMATION ON THE WAY*  
-
-University of Washington Libraries RT authors will have the opportunity to participate in hands-on work sessions where everyone can get up and running with contributing to SSO-secured repositories. Contact [Benjamin Riesenberg](mailto:ries07@uw.edu) for more information. Links to more information about contributing to these repositories will be posted here as available.
+Contact [Benjamin Riesenberg](mailto:ries07@uw.edu) for assistance with contributing to [uwlib-cams](https://github.com/uwlib-cams) repositories
 
 ## Workspaces
 You'll need to work with files in both of these repositories as you create resource templates:
