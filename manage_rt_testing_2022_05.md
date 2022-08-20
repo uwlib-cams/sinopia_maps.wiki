@@ -2,7 +2,6 @@
 > 🚧 DRAFT documentation - *please provide documentation feedback [here](https://github.com/uwlib-cams/sinopia_maps/issues/new?assignees=briesenberg07&labels=documentation&template=documentation.md&title=documentation+work+needed)*
 
 ## To test (author, output, load, test for description)
-*Load for testing in the [Sinopia development environment](https://development.sinopia.io/)*
 - [] Resource template (RT) features:
   - [] RT with multiple optional classes
 - [] Property template (PT) features:
