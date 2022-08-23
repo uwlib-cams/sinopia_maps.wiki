@@ -1,0 +1,172 @@
+# Entering information for property templates
+> 🚧 DRAFT documentation - *please provide documentation feedback [here](https://github.com/uwlib-cams/sinopia_maps/issues/new?assignees=briesenberg07&labels=documentation&template=documentation.md&title=documentation+work+needed)*
+> 
+## `literal_pt`
+
+```
+<uwsinopia:literal_pt>
+    <uwsinopia:date_default>[value]</uwsinopia:date_default>
+    <uwsinopia:userId_default>[value]</uwsinopia:userId_default>
+    <uwsinopia:default_literal xml:lang="[value]">[value]</uwsinopia:default_literal>
+    <uwsinopia:validation_datatype>
+        <uwsinopia:validation_datatype>[value]</uwsinopia:validation_datatype>
+    </uwsinopia:validation_datatype>
+    <uwsinopia:validation_regex>[value]</uwsinopia:validation_regex>
+</uwsinopia:literal_pt>
+```
+**NOTE:** This XML snippet includes all possible child elements of `literal_pt`, *property template (PT) configurations will not include all elements shown here*
+
+### Enter `date_default` if applicable
+
+_The `date_default` element is optional; cannot be used with `userId_default`_
+
+Entering a value of 'true' here...
+
+```
+<uwsinopia:date_default>true</uwsinopia:date_default>
+```
+
+...will set the default value for this property to the current date at time of cataloging in Sinopia.
+
+### Enter `userId_default` if applicable
+
+_The `userId_default` element is optional; cannot be used with `date_default`_
+
+Entering a value of 'true' here...
+
+```
+<uwsinopia:userId_default>[value]</uwsinopia:userId_default>
+```
+
+... will set the default value for this property template to the current cataloger's Sinopia user ID at time of cataloging in Sinopia.
+
+### Enter `default_literal` if applicable
+
+_The `default_literal` element is optional_
+
+- Enter desired default value for this property as a string
+- Enter a language tag taken from the IANA subtag registry; for English use `en`
+
+```
+<uwsinopia:default_literal xml:lang="en">Latin</uwsinopia:default_literal>
+```
+
+### Enter `validation_datatype` information if applicable
+
+_The `validation_datatype` element and child elements are optional; cannot be used with `validation_regex`_
+
+Enter a datatype that the property value must conform to.
+
+```
+<uwsinopia:validation_datatype>
+    <uwsinopia:validation_datatype>[value]</uwsinopia:validation_datatype>
+</uwsinopia:validation_datatype>
+```
+
+### Enter `validation_regex` information if applicable
+
+_The `validation_regex` element and child elements are optional; cannot be used with `validation_datatype`_
+
+Enter a regular expression that the property value must conform to.
+
+```
+<uwsinopia:validation_regex>[value]</uwsinopia:validation_regex>
+```
+
+## `lookup_pt`
+
+```
+<uwsinopia:lookup_pt>
+    <uwsinopia:authorities>
+        <uwsinopia:authority_urn>[value]</uwsinopia:authority_urn>
+    </uwsinopia:authorities>
+    <uwsinopia:lookup_default_iri iri="[value]"/>
+    <uwsinopia:lookup_default_iri_label xml:lang="[value]">[value]</uwsinopia:lookup_default_iri_label>
+</uwsinopia:lookup_pt>
+```
+**NOTE:** This XML snippet includes all possible child elements of `lookup_pt`, *property template (PT) configurations may not include all elements shown here*
+
+### Enter `authorities` information
+
+⚠️ _Required for lookup property templates_
+
+Requires at least one instance of the `authority_urn` element.
+
+Value of `authority_urn` will be a URN referring to an authority made available through Sinopia's Questioning Authority (QA) service. [Click here for a list of all currently available authorities.](https://github.com/LD4P/sinopia_editor/blob/main/static/authorityConfig.json)
+
+```
+<uwsinopia:authorities>
+    <uwsinopia:authority_urn>LOC all names (QA)</uwsinopia:rt_id>
+    <uwsinopia:authority_urn>LOC all subjects (QA)</uwsinopia:rt_id>
+</uwsinopia:authorities>
+```
+
+### Enter default IRI information if applicable
+
+_The `lookup_default_iri` and `lookup_default_iri_label` elements are optional_
+
+#### `lookup_default_iri`
+
+Enter the default IRI as a value of attribute `@iri`.
+
+```
+<uwsinopia:lookup_default_iri iri="http://id.loc.gov/vocabulary/mscript/a"/>
+```
+
+#### `lookup_default_iri_label`
+
+- Enter the appropraite label for the default IRI
+- Enter a language tag taken from the IANA subtag registry; for English use `en`
+
+```
+<uwsinopia:lookup_default_iri_label xml:lang="en">Latin</uwsinopia:lookup_default_iri_label>
+```
+
+## `nested_resource_pt`
+
+```
+<uwsinopia:nested_resource_pt>
+    <uwsinopia:rt_id>[value]</uwsinopia:rt_id>
+</uwsinopia:nested_resource_pt>
+```
+
+### Enter nested resource information
+
+⚠️ _Requires at least one instance of the `rt_id` element._
+
+Value of `rt_id` will be the ID for another Sinopia resource template.
+
+```
+<uwsinopia:nested_resource_pt>
+    <uwsinopia:rt_id>UWSINOPIA:WAU:rdaAgent:na:CAMS</uwsinopia:rt_id>
+</uwsinopia:nested_resource_pt>
+```
+
+⚠️ Note: when loading resource templates into Sinopia, a referenced RT must be loaded _before_ the RT that references it. For example, if RT A contains a nested resource property template that references RT B, RT B must be loaded before R A.
+
+## `uri_pt`
+
+```
+<uwsinopia:uri_pt>
+        <uwsinopia:default_uri iri="[value]"/>
+        <uwsinopia:default_uri_label xml:lang="[value]">[value]</uwsinopia:default_uri_label>
+</uwsinopia:uri_pt>
+```
+**NOTE:** This XML snippet includes all possible child elements of `uri_pt`, *property template (PT) configurations may not include all elements shown here*
+
+### Enter default IRI information if applicable
+
+_The `default_iri` and `default_iri_label` elements are optional_
+
+#### `default_uri`
+
+Enter the default IRI as a value of attribute `@iri`.
+
+<uwsinopia:default_uri iri="http://id.loc.gov/vocabulary/mscript/a"/>
+
+#### `default_uri_label`
+
+- Enter the appropraite label for the default IRI
+- Enter a language tag taken from the IANA subtag registry; for English use `en`
+
+<uwsinopia:default_uri_label xml:lang="en">Latin</uwsinopia:default_uri_label>
