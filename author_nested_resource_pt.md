@@ -9,13 +9,14 @@
 
 ## Enter nested resource information
 
-Requires at least one instance of the `rt_id` element.
+⚠️ _Requires at least one instance of the `rt_id` element._
 
-Value of `rt_id` will be a label referring to an authority made available through Sinopia's Questioning Authority (QA) service. [Click here for a list of all currently available authorities.](https://github.com/LD4P/sinopia_editor/blob/main/static/authorityConfig.json)
+Value of `rt_id` will be the ID for another Sinopia resource template.
 
 ```
 <uwsinopia:nested_resource_pt>
-    <uwsinopia:rt_id>LOC all names (QA)</uwsinopia:rt_id>
-    <uwsinopia:rt_id>LOC all subjects (QA)</uwsinopia:rt_id>
+    <uwsinopia:rt_id>UWSINOPIA:WAU:rdaAgent:na:CAMS</uwsinopia:rt_id>
 </uwsinopia:nested_resource_pt>
 ```
+
+⚠️ Note: when loading resource templates into Sinopia, a referenced RT must be loaded _before_ the RT that references it. For example, if RT A contains a nested resource property template that references RT B, RT B must be loaded before R A.
