@@ -7,3 +7,15 @@
 </uwsinopia:nested_resource_pt>
 ```
 
+## Enter nested resource information
+
+Requires at least one instance of the `rt_id` element.
+
+Value of `rt_id` will be a label referring to an authority made available through Sinopia's Questioning Authority (QA) service. [Click here for a list of all currently available authorities.](https://github.com/LD4P/sinopia_editor/blob/main/static/authorityConfig.json)
+
+```
+<uwsinopia:nested_resource_pt>
+    <uwsinopia:rt_id>LOC all names (QA)</uwsinopia:rt_id>
+    <uwsinopia:rt_id>LOC all subjects (QA)</uwsinopia:rt_id>
+</uwsinopia:nested_resource_pt>
+```
