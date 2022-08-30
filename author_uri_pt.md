@@ -18,11 +18,15 @@ _The `default_iri` and `default_iri_label` elements are optional_
 
 Enter the default IRI as a value of attribute `@iri`.
 
+```
 <uwsinopia:default_uri iri="http://id.loc.gov/vocabulary/mscript/a"/>
+```
 
 ### `default_uri_label`
 
 - Enter the appropraite label for the default IRI
 - Enter a language tag taken from the IANA subtag registry; for English use `en`
 
+```
 <uwsinopia:default_uri_label xml:lang="en">Latin</uwsinopia:default_uri_label>
+```
