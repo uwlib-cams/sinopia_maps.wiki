@@ -130,7 +130,7 @@ Entering a value of 'true' or '1' here...
 
 ## *NEXT*
 ...entering information specific to the property-template type, one of the four following options:
-- [Literal property templates](author_literal_pt)
-- [URI property templates](author_uri_pt)
-- [Lookup property templates](author_lookup_pt)
-- [Nested-resource property templates](author_nested_resource_pt)
+- [Literal property templates](https://github.com/uwlib-cams/sinopia_maps/wiki/author_pt#literal_pt)
+- [URI property templates](https://github.com/uwlib-cams/sinopia_maps/wiki/author_pt#uri_pt)
+- [Lookup property templates](https://github.com/uwlib-cams/sinopia_maps/wiki/author_pt#lookup_pt)
+- [Nested-resource property templates](https://github.com/uwlib-cams/sinopia_maps/wiki/author_pt#nested_resource_pt)
