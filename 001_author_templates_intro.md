@@ -22,11 +22,10 @@ For University of Washington Libraries employees:
 3. Find/select properties in one or more `prop_set` instances - [details](author_find_prop_set)
 4. Fill out top-level information - [details](author_top_level_prop_details)
 5. Select a property template (PT) type and provide needed information:
-    - Literal PT
-    - URI PT
-    - Lookup PT
-    - Nested-resource PT
-    - [Details](https://github.com/uwlib-cams/sinopia_maps/wiki/author_pt)
+    - Literal PT [details](https://github.com/uwlib-cams/sinopia_maps/wiki/author_pt#literal_pt)
+    - URI PT [details](https://github.com/uwlib-cams/sinopia_maps/wiki/author_pt#uri_pt)
+    - Lookup PT [details](https://github.com/uwlib-cams/sinopia_maps/wiki/author_pt#lookup_pt)
+    - Nested-resource PT [details](https://github.com/uwlib-cams/sinopia_maps/wiki/author_pt#nested_resource_pt)
 6. See [notes and more help](author_notes_more_info) for authoring RTs
 
 ## See also
