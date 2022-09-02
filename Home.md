@@ -7,10 +7,10 @@
 - [Selecting a property set or sets for use](author_find_prop_set)
 - [Creating or confirming your resource template ID](author_rt_ids)
 - [Filling in top-level property-template information](author_top_level_prop_details)
-- [Literal property templates](author_literal_pt)
-- [URI property templates](author_uri_pt)
-- [Lookup property templates](author_lookup_pt)
-- [Nested-resource property templates](author_nested_resource_pt)
+- [Literal property templates](https://github.com/uwlib-cams/sinopia_maps/wiki/author_pt#literal_pt)
+- [URI property templates](https://github.com/uwlib-cams/sinopia_maps/wiki/author_pt#uri_pt)
+- [Lookup property templates](https://github.com/uwlib-cams/sinopia_maps/wiki/author_pt#lookup_pt)
+- [Nested-resource property templates](https://github.com/uwlib-cams/sinopia_maps/wiki/author_pt#nested_resource_pt)
 - [Notes and more information](author_notes_more_info)
 
 ## Managing sinopia_maps
