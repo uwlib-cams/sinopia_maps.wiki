@@ -77,7 +77,7 @@ Each component of a resource-template ID (RT ID) also appears many times in the 
 To create a resource template, you'll find each property you want to use to describe the [given class of resource](#resource) in a map_storage > prop_set instance and set it up as a property template in your resource template (specify cardinality, value type, etc., as described in subsequent sections). The first step in this process is to create an `implementation_set` element within property's `prop` element, and mark this implementation for output to your template.
 
 #### Authoring a new implementation_set
-`prop_set` instances store a minimal amount of information about externally-published properties. A property (`prop_set` > `prop` element) which has not yet been implemented for use in *any* resource template will look something like the following:
+`prop_set` instances store [a minimal amount of information about externally-published properties](https://github.com/uwlib-cams/sinopia_maps/wiki/author_find_prop_set#published-property-information-which-is-reproduced-in-prop_set-instances). A property (`prop_set` > `prop` element) which has not yet been implemented for use in *any* resource template will look something like the following:
 ```
    <prop localid_prop="uwmaps_rdaw_p10kw_P10393_prop_d3e1766">
       <prop_iri iri="http://rdaregistry.info/Elements/w/P10393"/>
