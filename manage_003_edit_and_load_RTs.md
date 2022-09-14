@@ -92,12 +92,12 @@ This script...
   - [Example](https://github.com/uwlib-cams/sinopia_maps/blob/b437101816813d08c5e23b674e6dd8c3dd528359/UWSINOPIA_WAU_rdaWork_monograph_CAMS.rdf#L17)
   - These values are generated in [001_03](https://github.com/uwlib-cams/sinopia_maps/blob/main/xsl/001_03_create_ordering.xsl) in [lines 39-50 and 53](https://github.com/uwlib-cams/sinopia_maps/blob/b437101816813d08c5e23b674e6dd8c3dd528359/xsl/001_03_create_ordering.xsl#L39-L53).
 
-##### Detailed description of how it works
+#### Detailed description of how it works
 
 1. Create list of all resource templates in repository.
 2. For each resource template in list, run function fix_multi_props.
 
-###### `fix_multi_props` function
+##### `fix_multi_props` function
 
 1. Load resource template as an LXML tree.
 2. Iterate through each property template in resource template.
@@ -109,7 +109,7 @@ This script...
 8. If the property IRI is _not_ in hasPropertyUri_list, then this is the first instance of this property IRI within the resource template, meaning that it is either _not_ an example of case one or two, _or_ this is the first instance of the property IRI within case two. Either way, this element should remain and not be commented out. The IRI is added to hasPropertyUri_list so that if it appears again later in the resource template, it gets caught in step 7 and is then commented out.
 9. After all property templates have been iterated through, the edited resource template is written over the existing resource template file.
 
-###### `property_template_test` function
+##### `property_template_test` function
 
 1. Select value of `@rdf:nodeID` for current property template.
 2. Generate hypothetical value of the `@rdf:nodeID` for the property template for the current property IRI (see note).
