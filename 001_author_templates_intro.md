@@ -5,11 +5,11 @@
 Before you can author Sinopia resource templates using this workflow, you'll need to be added as a contributor to two repositories:
 
 - uwlib-cams/[map_storage](https://github.com/uwlib-cams/map_storage)
-- uwlib-cams/[sinopia_maps](https://github.com/uwlib-cams/sinopia_maps/wiki)
+- uwlib-cams/[sinopia_maps](https://github.com/uwlib-cams/sinopia_maps)
 
-Contact Benjamin Riesenberg (they/them) via [email](mailto:ries07@uw.edu) to inquire about becoming a contributor. Include your GitHub username.
+*Contact [Benjamin Riesenberg](mailto:ries07@uw.edu) to be added as a contributor  to the [map_storage](https://github.com/uwlib-cams/map_storage) and [sinopia_maps](https://github.com/uwlib-cams/sinopia_maps) repositories.*
 
-## Before beginning - Oxygen XML editor
+## Oxygen XML editor
 [Oxygen XML editor](https://www.oxygenxml.com/) is highly recommended for authoring Sinopia resource templates using this workflow, and this wiki includes information about Oxygen features which make editing templates much easier.  
 
 For University of Washington Libraries employees:
