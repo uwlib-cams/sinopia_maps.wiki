@@ -132,3 +132,12 @@ This script...
 - Reserializes RTs in JSON-LD and adds necessary metadata for Sinopia.
 - Loads desired RTs in JSON-LD into desired Sinopia platform.
 - Prints status code for each RT as the script attempts to load it.
+
+#### Documentation
+
+- [Datetime module](https://docs.python.org/3/library/datetime.html)
+- [JSON module](https://docs.python.org/3/library/json.html)
+- [Python OS module](https://docs.python.org/3/library/os.html)
+- [RDFLib](https://rdflib.readthedocs.io/en/stable/)
+- [Requests library](https://requests.readthedocs.io/en/latest/)
+- [Textwrap module](https://docs.python.org/3/library/textwrap.html)
