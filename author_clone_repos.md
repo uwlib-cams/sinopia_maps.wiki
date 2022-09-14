@@ -1,7 +1,7 @@
 # Clone required repositories
 > 🚧 DRAFT documentation - *please provide documentation feedback [here](https://github.com/uwlib-cams/sinopia_maps/issues/new?assignees=briesenberg07&labels=documentation&template=documentation.md&title=documentation+work+needed)*
 
-## Required repositories
+## Required repositories and file storage
 You'll need to clone the following repositories to author Sinopia
 
 - uwlib-cams/[map_storage](https://github.com/uwlib-cams/map_storage)
@@ -9,7 +9,7 @@ You'll need to clone the following repositories to author Sinopia
 
 [Cloning a repository](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository) means to create a local copy of the repository files on your computer. You'll work in this local copy and then sync between the two locations.
 
-It's very important that both of these repository files are placed side-by-side in your computers file system. That is, they must both be placed in the same folder, at the same level in the file-system hierarchy:
+Both top-level repository directories must be stored at the same location in your file system. That is, they must both be placed in the same folder, at the same level in the file-system hierarchy:
 ```
 [containing folder]
   | ...
@@ -17,15 +17,15 @@ It's very important that both of these repository files are placed side-by-side 
   | --- [sinopia_maps repository]
   | ...
 ```
-Other files may also exist in the same folder.
 
 ## GitHub details
-You'll need to know how to effectively sync your work with a remote repository in order to author RTs using this workflow. Additionally, whichever tool(s) you use to interact with GitHub will need to be configured so that you can push changes to the uwlib-cams repositories, which are secured using single-sign on / UW NetID authentication.  
+You'll need to sync your work with secure remote repositories in order to author RTs using this workflow.
 
-Contact [Benjamin Riesenberg](mailto:ries07@uw.edu) for assistance with contributing to [uwlib-cams](https://github.com/uwlib-cams) repositories
+*Contact [Benjamin Riesenberg](mailto:ries07@uw.edu) to be added as a contributor  to the [map_storage](https://github.com/uwlib-cams/map_storage) and [sinopia_maps](https://github.com/uwlib-cams/sinopia_maps) repositories, and/or for assistance contributing to remote repositories.*
 
 ## Workspaces
-You'll need to work with files in both of these repositories as you create resource templates:
+You'll need to work with files in both of these repositories as you create resource templates:  
+
 - When creating a resource template (RT) ID, you'll enter the required information in your local copy of the [sinopia_maps](https://github.com/uwlib-cams/sinopia_maps) repository's [sinopia_maps.xml](https://github.com/uwlib-cams/sinopia_maps/blob/main/xml/sinopia_maps.xml) instance. See [authoring_rt_ids](authoring_rt_ids) for more details.
 - When authoring RTs, you'll work with files in your local copy of the [map_storage](https://github.com/uwlib-cams/map_storage) repository.
   - To create most RDA/RDF templates, you'll most likely work in one `prop_set` instance.
