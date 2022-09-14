@@ -42,16 +42,8 @@ For more on the design of property sets, see [below](#more-on-propery-sets). To 
   - For use describing RDA entities
   - Properties with `rdfs:domain <http://rdaregistry.info/Elements/c/C10013>`
   - Source is the [RDA Registry](https://www.rdaregistry.info/)
-- [prop_set_dcterms.xml](https://github.com/uwlib-cams/map_storage/blob/main/prop_set_dcterms.xml)
-  - Properties with varied `rdfs:domain`s, or without a domain
-  - Source is the [DCMI Metadata Terms](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/)
-- [prop_set_prov.xml](https://github.com/uwlib-cams/map_storage/blob/main/prop_set_prov.xml)
-  - OWL object properties\* for use describing a variety of resources
-  - `rdfs:domain`s vary
-  - Source is the [PROV Ontology](https://www.w3.org/TR/prov-o/)
 
-### Note
-\* Currently only OWL object properties from the PROV Ontology are available for use
+
 
 ## Published property information which is reproduced in `prop_set` instances
 
@@ -69,13 +61,15 @@ For more on the design of property sets, see [below](#more-on-propery-sets). To 
 ```
 
 ## More on property sets
-The `prop_set` (property set) instances provide a place to store implementation information for properties from a variety of source vocabularies. At present, property set sources include the [RDA Registry](https://www.rdaregistry.info/), the [PROV Ontology](https://www.w3.org/TR/prov-o/), and the [DCMI Metadata Terms](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/).  
+The `prop_set` (property set) instances provide a place to store implementation information for properties from a variety of source vocabularies. At present properties are available from the following sources:
+- The [RDA Registry](https://www.rdaregistry.info/) 
+- The [University of Washington Libraries RDA Application Profile Extension](https://doi.org/10.6069/uwlib.55.d.4)
 
 Property sets store minimal, essential information about each property which is available for use, such as the IRI and label, in `prop` elements within `prop_set` instances. A local identifier is also assigned to each. The grouping of RDF properties into `prop_set` instances is somewhat arbitrary, and has to do with the way in which properties are read from published sources online using XSLT stylesheets (see uwlib-cams / map_storage / xsl / [001_01_build_update.xsl](https://github.com/uwlib-cams/map_storage/blob/main/xsl/001_01_build_update.xsl) and [001_02_source_templates.xsl](https://github.com/uwlib-cams/map_storage/blob/main/xsl/001_02_source_templates.xsl) for details).
 
-Most importantly, property sets are not ontologies or vocabularies, and do not reproduce the structure or semantics of the source ontologies or vocabularies from which properties are taken. Rather, they are a place to store essential information about published RDF properties, alongside the information which is needed to implement these in various metadata application profiles (MAPs). For Sinopia MAPs (resource templates), such information includes whether the property should be required or not, what kind of value should be input (literal, IRI, etc.), and so forth.
+Property sets are not ontologies or vocabularies, and do not reproduce the structure or semantics of the source ontologies or vocabularies from which properties are taken. Rather, they are a place to store essential information about published RDF properties, alongside user configurations needed to implement them in Sinopia resource templates. Such information includes whether the property should be required or not, what kind of value should be input (literal, IRI, etc.), and so forth.
 
-Because property sets do not reproduce the semantics of source ontologies (although they do contain helpful information such as the domain and range of properties where available), it is important to note that the responsibility of correctly implementing these properties in MAPs is the responsibility of the MAP author. In the context of Sinopia resource templates, the best example of this is selecting appropriate properties for use in describing the [...]
+Because property sets do not reproduce the semantics of source ontologies (although they do contain helpful information such as domain and range where available), it is important to note that responsibility for correctly implementing these properties in resource templates falls on template authors.
 
 ## *NEXT*
 ...[entering top-level property information](author_top_level_prop_details)

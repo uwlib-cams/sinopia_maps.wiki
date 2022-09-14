@@ -47,11 +47,14 @@ Each component of a resource-template ID (RT ID) also appears many times in the 
 - A label in English for the type of resource which template may be used to describe
 - Examples include instances of `rdfs:Class` such as RDA Works, RDA Expressions, RDA Manifestations, and RDA Items
 - These labels are not taken from source vocabularies, rather they are intended to clearly identify the class which a given template may be used to describe
-- These are constructed as `[preferred ontology/vocabulary prefix - lowercase][rdfs:label (en) for class - capitalize]`
+- These are constructed as follows:
+```
+[preferred ontology/vocabulary prefix - lowercase][rdfs:label (en) for class - capitalize]
+```
 - For example:
-  - rdaWork
-  - rdaNomen
-  - provBundle
+  - `rdaWork`
+  - `rdaExpression`
+  - `rdaNomen`
 - For templates to describe resources other than one of the [RDA entities](https://www.rdaregistry.info/Elements/c/), [request](https://github.com/uwlib-cams/sinopia_maps/issues/new?assignees=briesenberg07&labels=xsd&template=new-rt-id.md&title=new+RT+ID+-+requesting+schema+updates) that your new value for the RT ID > resource component be added to options in the schema, ensuring that it is constructed as follows:
 ```
 [preferred ontology/vocabulary prefix - lowercase][rdfs:label (en) for class - capitalize]
@@ -59,19 +62,19 @@ Each component of a resource-template ID (RT ID) also appears many times in the 
 
 ### Format
 - A specific format which the template has been designed to describe
-- Examples include monographs (`monograph`), maps, or electronic thesis or dissertations
-- Depending on the resource that the template will be used to describe, this format information may not be applicable (`na`)
-- RT ID > format may also be used to identify `standalone` templates, which when used for description will result in the minting and assignment of a new Sinopia IRI, or `nested` templates, which when used for description will result in the creation of statements on a blank node inside the standalone template from which the nested template is referenced.
-- For templates to describe new formats, [request](https://github.com/uwlib-cams/sinopia_maps/issues/new?assignees=briesenberg07&labels=xsd&template=new-rt-id.md&title=new+RT+ID+-+requesting+schema+updates) that your new value for the RT ID > format be added to options in the schema
-
+- Examples include monographs (use `monograph`), maps, or electronic thesis or dissertations
+- RT ID > format may also be used to identify `standalone` templates, which when used for description will result in the minting and assignment of a new Sinopia IRI, or `nested` templates, which when used for description will result in the creation of statements on a blank node inside the standalone template from which the nested template is referenced
+- In some cases, this information may not be applicable (use `na`)
+- When authoring a template for a format not yet covered in [sinopia_maps.xml](https://github.com/uwlib-cams/sinopia_maps/blob/main/xml/sinopia_maps.xml), [request](https://github.com/uwlib-cams/sinopia_maps/issues/new?assignees=briesenberg07&labels=xsd&template=new-rt-id.md&title=new+RT+ID+-+requesting+schema+updates) that your new value for the RT ID > format be added to options in the schema
 
 ### User
-- Templates may be authored or customized by users, in which case a user ID will be used here
-- In other cases, RT "user" may be an institutional unit or department ("CAMS"), "default", etc.
+- The user or user group which will use the template
+- This may be a departmental or other organizational unit name
+- University of Washington Libraries Cataloging and Metadata Services staff, use `CAMS`
 - For templates authored by new users, [request](https://github.com/uwlib-cams/sinopia_maps/issues/new?assignees=briesenberg07&labels=xsd&template=new-rt-id.md&title=new+RT+ID+-+requesting+schema+updates) that your new value for the RT ID > user be added to options in the schema
 
 ### Configuring property templates for your resource template using the RT ID
-To create a resource template, you'll find each property you want to use to describe the [given class of resource](#resource) in a map_storage > prop_set instance and set it up as a property template in your resource template (specify cardinality, value type, etc., as described in subsequent sections). The first step in this process is to create an `implementation_set` element within property's `prop` element, and mark it for output to your template using the RT ID.
+To create a resource template, you'll find each property you want to use to describe the [given class of resource](#resource) in a map_storage > prop_set instance and set it up as a property template in your resource template (specify cardinality, value type, etc., as described in subsequent sections). The first step in this process is to create an `implementation_set` element within property's `prop` element, and mark this implementation for output to your template.
 
 #### Authoring a new implementation_set
 `prop_set` instances store a minimal amount of information about externally-published properties. A property (`prop_set` > `prop` element) which has not yet been implemented for use in *any* resource template will look something like the following:
@@ -99,7 +102,7 @@ The first step in implementing this property in your resource template is creati
       </sinopia>
    </prop>
 ```
-To add the property to your template first enter each component of the RT ID in the `implementation_set`:
+To use this property in your template enter each component of the RT ID in `implementation_set` child elements:
 ```
    <prop localid_prop="uwmaps_rdaw_p10kw_P10393_prop_d3e1766">
       <prop_iri iri="http://rdaregistry.info/Elements/w/P10393"/>
@@ -119,7 +122,7 @@ To add the property to your template first enter each component of the RT ID in 
 Doing this allows sinopia_maps transformation code to match on and output this property implementation for use in your resource template. 
 
 #### Using an existing implementation_set in your template
-In some cases you may wish to implement a property in your template with the same configurations (cardinality, value type, etc.) which are used in another template. In such a case, simply add the components of your RT ID to the `implementation_set`:
+In some cases you may wish to implement a property in your template with the same configuration (cardinality, value type, etc.) used in another template. In such a case, simply add the components of your RT ID to the `implementation_set`:
 ```
    <prop localid_prop="uwmaps_rdaw_p10kw_P10393_prop_d3e1766">
       <prop_iri iri="http://rdaregistry.info/Elements/w/P10393"/>
