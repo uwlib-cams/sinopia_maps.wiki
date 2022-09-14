@@ -40,9 +40,9 @@ This script...
 
 - Runs Saxon from the command line to transform property sets using [`001` stylesheets](https://github.com/uwlib-cams/sinopia_maps/tree/main/xsl).
 - Outputs test resource templates or non-test resource templates based on user input.
-- Executes [`replace_canonical_props.py`](#replace_canonical_props.py).
-- Executes [`fix_multi_props.py`](#fix_multi_props.py).
-- Executes [`batch_load_RTs.py`](#batch_load_RTs.py).
+- Executes [`replace_canonical_props.py`](#replace_canonical_propspy).
+- Executes [`fix_multi_props.py`](#fix_multi_propspy).
+- Executes [`batch_load_RTs.py`](#batch_load_RTspy).
 
 ## `functions`
 
