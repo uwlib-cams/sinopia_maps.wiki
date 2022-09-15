@@ -16,4 +16,3 @@
 ## Managing sinopia_maps
 - [Introduction](002_manage_sinopia_maps_intro)
 - [Notes on `sinopia_maps` XSLT](manage_xslt_notes)
-- [sinopia_maps testing 2022-05](manage_rt_testing_2022_05)
