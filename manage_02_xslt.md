@@ -3,7 +3,7 @@
 
 ## Creating blank-node IDs in output RDF/XML templates 
 - While blank node identifiers are not stable, and should not be expected to remain the same following loading of resource templates (RTs) in Sinopia, it is important to understand how they are constructed in output RTs so that the ordering of property templates (PTs) can function properly
-- *See also information about the structure and semantics of [resource template IDs](author_rt_ids)*
+- *See also information about the structure and semantics of [resource template IDs](author_04_rt_ids)*
 
 ### `@rdf:nodeID` values in output RDF/XML templates
 - These identifiers are constructed the same way across different stylesheet modules to link and order the PTs in a given resource template

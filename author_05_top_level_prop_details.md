@@ -40,7 +40,7 @@
 <uwsinopia:user>[value]</uwsinopia:user>
 ```
 - `implementation_set` elements may be reused in more than one RT, for example when there is little need to customize settings for use in describing different resources and formats
-- When reusing an `implementation_set` confirm that each component of your [resource template ID](author_rt_ids) is present, adding any missing components
+- When reusing an `implementation_set` confirm that each component of your [resource template ID](author_04_rt_ids) is present, adding any missing components
 
 ### Enter a `form_order` value
 ⚠️ *`form_order` values are required*
@@ -130,7 +130,7 @@ Entering a value of 'true' or '1' here...
 
 ## *NEXT*
 ...entering information specific to the property-template type, one of the four following options:
-- [Literal property templates](https://github.com/uwlib-cams/sinopia_maps/wiki/author_pt#literal_pt)
-- [URI property templates](https://github.com/uwlib-cams/sinopia_maps/wiki/author_pt#uri_pt)
-- [Lookup property templates](https://github.com/uwlib-cams/sinopia_maps/wiki/author_pt#lookup_pt)
-- [Nested-resource property templates](https://github.com/uwlib-cams/sinopia_maps/wiki/author_pt#nested_resource_pt)
+- [Literal property templates](https://github.com/uwlib-cams/sinopia_maps/wiki/author_06_property_templates#literal_pt)
+- [URI property templates](https://github.com/uwlib-cams/sinopia_maps/wiki/author_06_property_templates#uri_pt)
+- [Lookup property templates](https://github.com/uwlib-cams/sinopia_maps/wiki/author_06_property_templates#lookup_pt)
+- [Nested-resource property templates](https://github.com/uwlib-cams/sinopia_maps/wiki/author_06_property_templates#nested_resource_pt)

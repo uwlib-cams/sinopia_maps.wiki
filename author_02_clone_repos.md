@@ -33,4 +33,4 @@ You'll need to work with files in both of these repositories as you create resou
   - Properties from multiple `prop_set` instances may also be combined in a single resource template. See [authoring_top_level_prop_details](authoring_top_level_prop_details) for more information.
 
 ## *NEXT*
-... [create or confirm an ID for your resource template](author_rt_ids)
+... [create or confirm an ID for your resource template](author_04_rt_ids)

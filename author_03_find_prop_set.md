@@ -72,4 +72,4 @@ Property sets are not ontologies or vocabularies, and do not reproduce the struc
 Because property sets do not reproduce the semantics of source ontologies (although they do contain helpful information such as domain and range where available), it is important to note that responsibility for correctly implementing these properties in resource templates falls on template authors.
 
 ## *NEXT*
-...[entering top-level property information](author_top_level_prop_details)
+...[entering top-level property information](author_05_top_level_prop_details)
