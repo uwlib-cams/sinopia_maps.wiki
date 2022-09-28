@@ -15,4 +15,5 @@
 
 ## Managing sinopia_maps
 - [Introduction](manage_01_introduction)
-- [Notes on `sinopia_maps` XSLT](manage_02_xslt)
+- [Notes on XSLT stylesheets to output RDF/XML resource templates from prop_set instances](manage_02_xslt)
+- [Overview of Python for further processing templates and loading to Sinopia](manage_03_edit_and_load_RTs)
