@@ -17,6 +17,7 @@ This script...
   - `$ sudo apt install openjdk-11-jre-headless`
 - [Saxon](https://urldefense.com/v3/__https://sourceforge.net/projects/saxon/files/__;!!K-Hz7m0Vt54!hNV4NO-ubtIv9Td5e7MCCwuY_LqHZ0BbYe_KJHUm4MPNqhiBPM0ZUvLd3UeDvx_ExGbxWaARvi9yOd4$)
   - `Saxon-HE` > `11` > `Java` > `SaxonHE11.1J.zip`
+    - _Note: choose the highest version number of Saxon. SaxonJ-HE 11.1 was the highest version at time of installation (September 2022)._ 
   - Create `saxon11` folder in WSL and extract `SaxonHE11.1J.zip` to folder
     - e.g. `\\wsl$\Ubuntu\home\`[user]`\saxon11`
   - Test: `$ java -cp ~/saxon11/saxon-he-11.1.jar net.sf.saxon.Query -t -qs:"current-date()"`
@@ -64,6 +65,7 @@ This script...
 
 #### Documentation
 
+- [Getting started with SaxonJ](https://www.saxonica.com/html/documentation11/about/gettingstarted/gettingstartedjava.html)
 - [lxml XML toolkit](https://lxml.de/)
 - [The ElementTree XML API](https://docs.python.org/3/library/xml.etree.elementtree.html)
 - [Python OS module](https://docs.python.org/3/library/os.html)
