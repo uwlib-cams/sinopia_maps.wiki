@@ -54,9 +54,10 @@
 
 ### Enter multiple-property information if applicable
 *The `multiple_prop` element and child elements are optional*
+
 You can either:
 
-- Select additional properties to make available for use in the property template (PT), providing an IRI and label for each (OPTION 1 below), or 
+- Select additional properties to make available for use in the property template (PT), providing an IRI and label for each (OPTION 1 below), or
 - *For RDA Registry properties*, make all subproperties of the given property (the property identified by the `prop` > `prop_iri` and `prop_label` elements) available for use in the PT (OPTION 2 below)
 
 The `multiple_prop` element and child elements are not needed for a single-property PT.
@@ -113,7 +114,7 @@ Entering a value of 'true' or '1' here...
 ```
 ...will require users to enter a value for the property when using the RT to create a description.
 
-### Enter `repeabable` / `@ordered` if applicable
+### Enter `repeatable` / `@ordered` if applicable
 *The `repeatable` element and `@ordered` attribute are optional*  
 
 **NOTE:** that the default for property templates is not repeatable; that is, *if the `repeatable` element is not included in an `implementation_set`, users will not be able to enter multiple values for the property when using the RT to create a description.*
