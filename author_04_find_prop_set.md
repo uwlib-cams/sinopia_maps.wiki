@@ -62,7 +62,7 @@ For more on the design of property sets, see [below](#more-on-propery-sets). To 
 
 ## More on property sets
 The `prop_set` (property set) instances provide a place to store implementation information for properties from a variety of source vocabularies. At present properties are available from the following sources:
-- The [RDA Registry](https://www.rdaregistry.info/) 
+- The [RDA Registry](https://www.rdaregistry.info/)
 - The [University of Washington Libraries RDA Application Profile Extension](https://doi.org/10.6069/uwlib.55.d.4)
 
 Property sets store minimal, essential information about each property which is available for use, such as the IRI and label, in `prop` elements within `prop_set` instances. A local identifier is also assigned to each. The grouping of RDF properties into `prop_set` instances is somewhat arbitrary, and has to do with the way in which properties are read from published sources online using XSLT stylesheets (see uwlib-cams / map_storage / xsl / [001_01_build_update.xsl](https://github.com/uwlib-cams/map_storage/blob/main/xsl/001_01_build_update.xsl) and [001_02_source_templates.xsl](https://github.com/uwlib-cams/map_storage/blob/main/xsl/001_02_source_templates.xsl) for details).

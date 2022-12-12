@@ -26,11 +26,11 @@ You'll need to sync your work with secure remote repositories in order to author
 ## Workspaces
 You'll need to work with files in both of these repositories as you create resource templates:  
 
-- When creating a resource template (RT) ID, you'll enter the required information in your local copy of the [sinopia_maps](https://github.com/uwlib-cams/sinopia_maps) repository's [sinopia_maps.xml](https://github.com/uwlib-cams/sinopia_maps/blob/main/xml/sinopia_maps.xml) instance. See [author_04_rt_ids](author_04_rt_ids) for more details.
+- When creating a resource template (RT) ID, you'll enter the required information in your local copy of the [sinopia_maps](https://github.com/uwlib-cams/sinopia_maps) repository's [sinopia_maps.xml](https://github.com/uwlib-cams/sinopia_maps/blob/main/xml/sinopia_maps.xml) instance. See [author_03_rt_ids](author_03_rt_ids) for more details.
 - When authoring RTs, you'll work with files in your local copy of the [map_storage](https://github.com/uwlib-cams/map_storage) repository.
   - To create most RDA/RDF templates, you'll most likely work in one `prop_set` instance.
-  - For example, to create a resource template for describing RDA Manifestations, you'll likely do all your work in your local copy of [prop_set_rdam_p30k.xml](https://github.com/uwlib-cams/map_storage/blob/main/prop_set_rdam_p30k.xml) instance which includes the set of RDA Registry properties which have `rdfs:domain <http://rdaregistry.info/Elements/c/C10007>` (properties with domain RDA Manifestation). See [author_03_find_prop_set](author_03_find_prop_set) and [author_05_top_level_prop_details](author_05_top_level_prop_details) for more information.
+  - For example, to create a resource template for describing RDA Manifestations, you'll likely do all your work in your local copy of [prop_set_rdam_p30k.xml](https://github.com/uwlib-cams/map_storage/blob/main/prop_set_rdam_p30k.xml) instance which includes the set of RDA Registry properties which have `rdfs:domain <http://rdaregistry.info/Elements/c/C10007>` (properties with domain RDA Manifestation). See [author_04_find_prop_set](author_04_find_prop_set) and [author_05_top_level_prop_details](author_05_top_level_prop_details) for more information.
   - Properties from multiple `prop_set` instances may also be combined in a single resource template. See [author_05_top_level_prop_details](author_05_top_level_prop_details) for more information.
 
 ## *NEXT*
-... [create or confirm an ID for your resource template](author_04_rt_ids)
+... [create or confirm an ID for your resource template](author_03_rt_ids)

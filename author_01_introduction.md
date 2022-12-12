@@ -18,8 +18,8 @@ For University of Washington Libraries employees:
 
 ## Steps in authoring a resource template
 1. Clone the map_storage and sinopia_maps repositories - [details](author_02_clone_repos)
-2. Create or confirm an ID for the resource template (RT) - [details](author_04_rt_ids)
-3. Find/select properties in one or more `prop_set` instances - [details](author_03_find_prop_set)
+2. Create or confirm an ID for the resource template (RT) - [details](author_03_rt_ids)
+3. Find/select properties in one or more `prop_set` instances - [details](author_04_find_prop_set)
 4. Fill out top-level information - [details](author_05_top_level_prop_details)
 5. Select a property template (PT) type and provide needed information:
     - Literal PT - [details](https://github.com/uwlib-cams/sinopia_maps/wiki/author_06_property_templates#literal_pt)

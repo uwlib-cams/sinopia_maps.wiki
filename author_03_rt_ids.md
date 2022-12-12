@@ -77,7 +77,7 @@ Each component of a resource-template ID (RT ID) also appears many times in the 
 To create a resource template, you'll find each property you want to use to describe the [given class of resource](#resource) in a map_storage > prop_set instance and set it up as a property template in your resource template (specify cardinality, value type, etc., as described in subsequent sections). The first step in this process is to create an `implementation_set` element within property's `prop` element, and mark this implementation for output to your template.
 
 #### Authoring a new implementation_set
-`prop_set` instances store [a minimal amount of information about externally-published properties](https://github.com/uwlib-cams/sinopia_maps/wiki/author_03_find_prop_set#published-property-information-which-is-reproduced-in-prop_set-instances). A property (`prop_set` > `prop` element) which has not yet been implemented for use in *any* resource template will look something like the following:
+`prop_set` instances store [a minimal amount of information about externally-published properties](https://github.com/uwlib-cams/sinopia_maps/wiki/author_04_find_prop_set#published-property-information-which-is-reproduced-in-prop_set-instances). A property (`prop_set` > `prop` element) which has not yet been implemented for use in *any* resource template will look something like the following:
 ```
    <prop localid_prop="uwmaps_rdaw_p10kw_P10393_prop_d3e1766">
       <prop_iri iri="http://rdaregistry.info/Elements/w/P10393"/>
@@ -119,7 +119,7 @@ To use this property in your template enter each component of the RT ID in `impl
       </sinopia>
    </prop>
 ```
-Doing this allows sinopia_maps transformation code to match on and output this property implementation for use in your resource template. 
+Doing this allows sinopia_maps transformation code to match on and output this property implementation for use in your resource template.
 
 #### Using an existing implementation_set in your template
 In some cases you may wish to implement a property in your template with the same configuration (cardinality, value type, etc.) used in another template. In such a case, simply add the components of your RT ID to the `implementation_set`:
@@ -143,4 +143,4 @@ In some cases you may wish to implement a property in your template with the sam
 Note that many components of your RT ID may already be present. You do not need to enter these again to facilitate matching and output of the property to your template.
 
 ## *NEXT*
-... [find the property set or sets containing the properties you need](author_03_find_prop_set)
+... [find the property set or sets containing the properties you need](author_04_find_prop_set)

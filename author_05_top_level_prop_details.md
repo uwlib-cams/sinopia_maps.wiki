@@ -40,7 +40,7 @@
 <uwsinopia:user>[value]</uwsinopia:user>
 ```
 - `implementation_set` elements may be reused in more than one RT, for example when there is little need to customize settings for use in describing different resources and formats
-- When reusing an `implementation_set` confirm that each component of your [resource template ID](author_04_rt_ids) is present, adding any missing components
+- When reusing an `implementation_set` confirm that each component of your [resource template ID](author_03_rt_ids) is present, adding any missing components
 
 ### Enter a `form_order` value
 ⚠️ *`form_order` values are required*
