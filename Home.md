@@ -4,8 +4,8 @@
 ## Authoring Sinopia RDF resource templates
 - [Introduction](author_01_introduction)
 - [Cloning and working with GitHub repositories](author_02_clone_repos)
-- [Selecting a property set or sets for use](author_03_find_prop_set)
-- [Creating or confirming your resource template ID](author_04_rt_ids)
+- [Creating and confirming your resource template ID](author_03_rt_ids)
+- [Selecting a property set or sets for use](author_04_find_prop_set)
 - [Filling in top-level property-template information](author_05_top_level_prop_details)
 - [Literal property templates](https://github.com/uwlib-cams/sinopia_maps/wiki/author_06_property_templates#literal_pt)
 - [URI property templates](https://github.com/uwlib-cams/sinopia_maps/wiki/author_06_property_templates#uri_pt)

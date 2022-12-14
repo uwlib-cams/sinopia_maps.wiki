@@ -1,36 +1,16 @@
 # Resource template IDs
 > 🚧 DRAFT documentation - *please provide documentation feedback [here](https://github.com/uwlib-cams/sinopia_maps/issues/new?assignees=briesenberg07&labels=documentation&template=documentation.md&title=documentation+work+needed)*
 
+The first step in authoring a Sinopia resource template is to add the resource template ID to [sinopia_maps.xml](https://github.com/uwlib-cams/sinopia_maps/blob/main/xml/sinopia_maps.xml).
+
 Each Sinopia resource template has an ID (RT ID). Sinopia resource templates are RDF resources of `rdf:type` `<http://sinopia.io/vocabulary/ResourceTemplate>`, and these IDs are part of the IRI for each resource.
-
-![Resource template IDs as shown in the Sinopia Linked Data Editor](images/rt_ids_in_sinopia.png)
-
-For resource templates created using this workflow, these RT IDs provide some information about the template, and are structured as follows:
+For resource templates created using this workflow, these RT IDs provide some information about the template, and are structured in Sinopia as follows:
 
 ```
 UWSINOPIA:[institution]:[resource]:[format]:[user]
 ```
-Before it can appear in a resource template, each resource-template ID (RT ID) must be recorded in the sinopia_maps > [sinopia_maps.xml](https://github.com/uwlib-cams/sinopia_maps/blob/main/xml/sinopia_maps.xml) instance for use:
 
-```
-<sinopia_maps xmlns="https://uwlib-cams.github.io/sinopia_maps/xsd/"
-    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-    xsi:schemaLocation="https://uwlib-cams.github.io/sinopia_maps/xsd/ https://uwlib-cams.github.io/sinopia_maps/xsd/sinopia_maps.xsd">
-    <rts>
-        <rt>
-            <institution>WAU</institution>
-            <resource>rdaWork</resource>
-            <format>monograph</format>
-            <user>CAMS</user>
-            <author>UW CAMS - ries07@uw.edu</author>
-        </rt>
-        [...]
-    </rts>
-</sinopia_maps>
-```
-Each component of a resource-template ID (RT ID) also appears many times in the `prop_set` instances from which it draws properties for use (see [Configuring property templates for your resource template using the RT ID](#configuring-property-templates-for-your-resource-template-using-the-rt-id) below).  
-
-**NOTE**: *Authoring a new template will require the addition of the new RT ID to  [sinopia_maps validation schemas](https://github.com/uwlib-cams/sinopia_maps/tree/main/xsd); to request this, submit an [issue request](https://github.com/uwlib-cams/sinopia_maps/issues/new?assignees=briesenberg07&labels=xsd&template=new-rt-id.md&title=new+RT+ID+-+requesting+schema+updates) detailing the RT ID which will be used (further details just below).*
+![Resource template IDs as shown in the Sinopia Linked Data Editor](images/rt_ids_in_sinopia.png)
 
 ## Resource template ID components
 
@@ -72,6 +52,30 @@ Each component of a resource-template ID (RT ID) also appears many times in the 
 - This may be a departmental or other organizational unit name
 - University of Washington Libraries Cataloging and Metadata Services staff, use `CAMS`
 - For templates authored by new users, [request](https://github.com/uwlib-cams/sinopia_maps/issues/new?assignees=briesenberg07&labels=xsd&template=new-rt-id.md&title=new+RT+ID+-+requesting+schema+updates) that your new value for the RT ID > user be added to options in the schema
+
+##Adding the RT ID to sinopia_maps.xml
+Before it can appear in a resource template, each resource-template ID (RT ID) must be recorded in the sinopia_maps > [sinopia_maps.xml](https://github.com/uwlib-cams/sinopia_maps/blob/main/xml/sinopia_maps.xml) instance for use:
+
+```
+<sinopia_maps xmlns="https://uwlib-cams.github.io/sinopia_maps/xsd/"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="https://uwlib-cams.github.io/sinopia_maps/xsd/ https://uwlib-cams.github.io/sinopia_maps/xsd/sinopia_maps.xsd">
+    <rts>
+        <rt>
+            <institution>WAU</institution>
+            <resource>rdaWork</resource>
+            <format>monograph</format>
+            <user>CAMS</user>
+            <author>UW CAMS - ries07@uw.edu</author>
+        </rt>
+        [...]
+    </rts>
+</sinopia_maps>
+```
+
+Each component of a resource-template ID (RT ID) also appears many times in the `prop_set` instances from which it draws properties for use (see [Configuring property templates for your resource template using the RT ID](#configuring-property-templates-for-your-resource-template-using-the-rt-id) below).  
+
+**NOTE**: *Authoring a new template will require the addition of the new RT ID to  [sinopia_maps validation schemas](https://github.com/uwlib-cams/sinopia_maps/tree/main/xsd); to request this, submit an [issue request](https://github.com/uwlib-cams/sinopia_maps/issues/new?assignees=briesenberg07&labels=xsd&template=new-rt-id.md&title=new+RT+ID+-+requesting+schema+updates) detailing the RT ID which will be used (further details just below).*
 
 ### Configuring property templates for your resource template using the RT ID
 To create a resource template, you'll find each property you want to use to describe the [given class of resource](#resource) in a map_storage > prop_set instance and set it up as a property template in your resource template (specify cardinality, value type, etc., as described in subsequent sections). The first step in this process is to create an `implementation_set` element within property's `prop` element, and mark this implementation for output to your template.
