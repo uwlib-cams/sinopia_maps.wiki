@@ -19,7 +19,7 @@ Each property within a `prop_set` will contain minimal, essential information ab
   </prop>
 ```
 
-An implementation set is made up of configuration information (elements of the RT id) and additional top level details, and appears within a property's `prop` element.
+An implementation set is made up of configuration information (elements of the RT id) additional top level details, and appears within a property's `prop` element.
 
 ## Configuring property templates for your resource template using the RT ID
 
