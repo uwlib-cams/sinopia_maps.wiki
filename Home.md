@@ -8,10 +8,11 @@
 - [Selecting a property set or sets for use](author_04_find_prop_set)
 - [Filling in id information in property](author_05_adding_properties_to_RTs)
 - [Filling in top-level property-template information](author_06_top_level_prop_details)
-- [Literal property templates](https://github.com/uwlib-cams/sinopia_maps/wiki/author_07_property_templates#literal_pt)
-- [URI property templates](https://github.com/uwlib-cams/sinopia_maps/wiki/author_07_property_templates#uri_pt)
-- [Lookup property templates](https://github.com/uwlib-cams/sinopia_maps/wiki/author_07_property_templates#lookup_pt)
-- [Nested-resource property templates](https://github.com/uwlib-cams/sinopia_maps/wiki/author_06_property_templates#nested_resource_pt)
+- [Selecting a datatype for property](author_07_property_templates)
+    - [Literal property templates](https://github.com/uwlib-cams/sinopia_maps/wiki/author_07_property_templates#literal_pt)
+    - [URI property templates](https://github.com/uwlib-cams/sinopia_maps/wiki/author_07_property_templates#uri_pt)
+    - [Lookup property templates](https://github.com/uwlib-cams/sinopia_maps/wiki/author_07_property_templates#lookup_pt)
+    - [Nested-resource property templates](https://github.com/uwlib-cams/sinopia_maps/wiki/author_06_property_templates#nested_resource_pt)
 - [Notes and more information](author_07_notes_more_info)
 
 ## Managing sinopia_maps

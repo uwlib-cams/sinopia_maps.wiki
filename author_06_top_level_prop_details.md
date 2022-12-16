@@ -1,7 +1,7 @@
 # Entering top-level information for the property in your resource template
 > 🚧 DRAFT documentation - *please provide documentation feedback [here](https://github.com/uwlib-cams/sinopia_maps/issues/new?assignees=briesenberg07&labels=documentation&template=documentation.md&title=documentation+work+needed)*
 
-The configuration info in the `sinopia` element tells `sinopia_map`'s transformation code to include that property in your resource template. Other implementation info is needed to tell the Sinopia platform more details about the property you are using. 
+The configuration info in the `sinopia` element tells `sinopia_map`'s transformation code to include that property in your resource template. Other implementation info is needed to tell the Sinopia platform more details about the property you are using.
 
 ## Implementation info which is not dependent on property template type (expected value type)
 - Many configurations for property templates (PTs) in Sinopia are made independently of whether the PT will be set up for input of a literal, or for input of a URI manually, with a lookup, or with use of a nested resource template

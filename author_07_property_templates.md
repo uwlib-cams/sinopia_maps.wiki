@@ -1,6 +1,46 @@
-# Entering information for property templates
+# Entering input information for property templates
 > 🚧 DRAFT documentation - *please provide documentation feedback [here](https://github.com/uwlib-cams/sinopia_maps/issues/new?assignees=briesenberg07&labels=documentation&template=documentation.md&title=documentation+work+needed)*
 >
+
+The last thing a property needs to be used in a resource template is the datatype of the input the property requires.
+Selecting an input datatype for your RT property is required.
+
+The input element will be added within the `sinopia` element. 
+
+```
+<prop localid_prop="uwmaps_rdaa_p50ka_P50094_prop_d7e212035">
+   <prop_iri iri="http://rdaregistry.info/Elements/a/P50094"/>
+   <prop_label xml:lang="en">has identifier for person</prop_label>
+   <prop_domain iri="http://rdaregistry.info/Elements/c/C10004"/>
+   <sinopia>
+      <uwsinopia:implementation_set localid_implementation_set="uwmaps_rdaa_p50ka_P50094_prop_d7e212035_is_d1e9889">
+         <uwsinopia:institution>WAU</uwsinopia:institution>
+         <uwsinopia:resource>rdaAgent</uwsinopia:resource>
+         <uwsinopia:format>nested</uwsinopia:format>
+         <uwsinopia:user>CAMS</uwsinopia:user>
+         <uwsinopia:form_order>0.020</uwsinopia:form_order>
+         <uwsinopia:remark_url iri="https://access.rdatoolkit.org/en-US_ala-a2174ab6-43a1-3455-8fcc-36e641e9c95d"/>
+         <uwsinopia:repeatable>true</uwsinopia:repeatable>
+         <uwsinopia:lookup_pt>
+            <uwsinopia:authorities>
+               <uwsinopia:authority_urn>LOC person [names (rwo)] (QA)</uwsinopia:authority_urn>
+               <uwsinopia:authority_urn>Wikidata (QA)</uwsinopia:authority_urn>
+               <uwsinopia:authority_urn>GETTY_ULAN person (QA)</uwsinopia:authority_urn>
+               <uwsinopia:authority_urn>GETTY_AAT Agents__People (QA)</uwsinopia:authority_urn>
+            </uwsinopia:authorities>
+         </uwsinopia:lookup_pt>
+      </uwsinopia:implementation_set>
+   </sinopia>
+</prop>
+```
+
+## Types of property template inputs
+
+- [Literal property templates](#literal_pt)
+- [URI property templates](#uri_pt)
+- [Lookup property templates](#lookup_pt)
+- [Nested-resource property templates](#nested_resource_pt)
+
 ## `literal_pt`
 
 ```
@@ -20,25 +60,21 @@
 
 _The `date_default` element is optional; cannot be used with `userId_default`_
 
-Entering a value of 'true' here...
+Entering a value of 'true' here will set the default value for this property to the current date at time of cataloging in Sinopia.
 
 ```
 <uwsinopia:date_default>true</uwsinopia:date_default>
 ```
 
-...will set the default value for this property to the current date at time of cataloging in Sinopia.
-
 ### Enter `userId_default` if applicable
 
 _The `userId_default` element is optional; cannot be used with `date_default`_
 
-Entering a value of 'true' here...
+Entering a value of 'true' here will set the default value for this property template to the current cataloger's Sinopia user ID at time of cataloging in Sinopia.
 
 ```
 <uwsinopia:userId_default>[value]</uwsinopia:userId_default>
 ```
-
-... will set the default value for this property template to the current cataloger's Sinopia user ID at time of cataloging in Sinopia.
 
 ### Enter `default_literal` if applicable
 

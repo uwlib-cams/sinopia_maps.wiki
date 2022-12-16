@@ -4,7 +4,7 @@ Once you have selected a `prop_set` (or `prop_set`s) containing properties you w
 
 ## Published property information which is reproduced in `prop_set` instances
 
-Each property within a `prop_set` will contain minimal, essential information about the property (see [more on property sets]((https://github.com/uwlib-cams/sinopia_maps/wiki/author_04_find_prop_set#more-on-property-sets))
+Each property within a `prop_set` will contain minimal, essential information about the property (see [more on property sets](https://github.com/uwlib-cams/sinopia_maps/wiki/author_04_find_prop_set#more-on-property-sets) )
 
 ```
 <prop localid_prop="uwmaps_rdam_p30km_P30276_prop_d5e43">
@@ -19,9 +19,9 @@ Each property within a `prop_set` will contain minimal, essential information ab
   </prop>
 ```
 
-## Authoring Implmentation Sets
+## Authoring Implementation Sets
 
-An implementation set is made up of configuration information (elements of the RT id) and additional top level details and appears within a property's `prop` element.
+An implementation set is made up of configuration information (elements of the RT id) and additional top level details, and appears within a property's `prop` element.
 
 ### Configuring property templates for your resource template using the RT ID
 
@@ -122,6 +122,12 @@ If a property already contains an implementation set but with a different config
       </sinopia>
    </prop>
 ```
+
+### Generating the `localid_implementation_set` and `remark_url`
+
+Using Oxygen XML Editor allows you to run preset transformation scenarios to generate the local id and remark url.
+ 
+See [run transformation scenario](https://github.com/uwlib-cams/sinopia_maps/wiki/author_08_notes_more_info##ctrl--shift--t-for-windows---run-transformation-scenario) for instructions on doing this.
 
 ## *NEXT*
 ...[entering top-level property information](author_06_top_level_prop_details)
