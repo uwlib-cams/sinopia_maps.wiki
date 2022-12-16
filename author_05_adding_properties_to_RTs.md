@@ -126,8 +126,8 @@ If a property already contains an implementation set but with a different config
 ### Generating the `localid_implementation_set` and `remark_url`
 
 Using Oxygen XML Editor allows you to run preset transformation scenarios to generate the local id and remark url.
- 
-See [run transformation scenario](https://github.com/uwlib-cams/sinopia_maps/wiki/author_08_notes_more_info##ctrl--shift--t-for-windows---run-transformation-scenario) for instructions on doing this.
+
+See [run transformation scenario](https://github.com/uwlib-cams/sinopia_maps/wiki/author_08_notes_more_info#ctrl--shift--t-for-windows---run-transformation-scenario) for instructions on doing this.
 
 ## *NEXT*
 ...[entering top-level property information](author_06_top_level_prop_details)
