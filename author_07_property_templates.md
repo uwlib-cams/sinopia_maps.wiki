@@ -2,8 +2,8 @@
 > 🚧 DRAFT documentation - *please provide documentation feedback [here](https://github.com/uwlib-cams/sinopia_maps/issues/new?assignees=briesenberg07&labels=documentation&template=documentation.md&title=documentation+work+needed)*
 >
 
-The last thing a property needs to be used in a resource template is the datatype of the input the property requires.
-The input element will be added within the `sinopia` element.
+The last thing a property needs to be used in a resource template is the input type the property requires, this is the expected value of the property.
+The input type element will be added within the `sinopia` element.
 
 ```
 <prop localid_prop="uwmaps_rdaa_p50ka_P50094_prop_d7e212035">
