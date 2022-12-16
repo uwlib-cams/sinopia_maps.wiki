@@ -3,9 +3,10 @@
 >
 
 The last thing a property needs to be used in a resource template is the datatype of the input the property requires.
-Selecting an input datatype for your RT property is required.
 
-The input element will be added within the `sinopia` element. 
+⚠️ _Selecting an input type for your RT property is required_
+
+The input element will be added within the `sinopia` element.
 
 ```
 <prop localid_prop="uwmaps_rdaa_p50ka_P50094_prop_d7e212035">
@@ -109,6 +110,33 @@ Enter a regular expression that the property value must conform to.
 <uwsinopia:validation_regex>[value]</uwsinopia:validation_regex>
 ```
 
+## `uri_pt`
+
+```
+<uwsinopia:uri_pt>
+        <uwsinopia:default_uri iri="[value]"/>
+        <uwsinopia:default_uri_label xml:lang="[value]">[value]</uwsinopia:default_uri_label>
+</uwsinopia:uri_pt>
+```
+**NOTE:** This XML snippet includes all possible child elements of `uri_pt`, *property template (PT) configurations may not include all elements shown here*
+
+### Enter default IRI information if applicable
+
+_The `default_iri` and `default_iri_label` elements are optional_
+
+#### `default_uri`
+
+Enter the default IRI as a value of attribute `@iri`.
+
+<uwsinopia:default_uri iri="http://id.loc.gov/vocabulary/mscript/a"/>
+
+#### `default_uri_label`
+
+- Enter the appropraite label for the default IRI
+- Enter a language tag taken from the IANA subtag registry; for English use `en`
+
+<uwsinopia:default_uri_label xml:lang="en">Latin</uwsinopia:default_uri_label>
+
 ## `lookup_pt`
 
 ```
@@ -179,30 +207,3 @@ Value of `rt_id` will be the ID for another Sinopia resource template.
 ```
 
 ⚠️ Note: when loading resource templates into Sinopia, a referenced RT must be loaded _before_ the RT that references it. For example, if RT A contains a nested resource property template that references RT B, RT B must be loaded before R A.
-
-## `uri_pt`
-
-```
-<uwsinopia:uri_pt>
-        <uwsinopia:default_uri iri="[value]"/>
-        <uwsinopia:default_uri_label xml:lang="[value]">[value]</uwsinopia:default_uri_label>
-</uwsinopia:uri_pt>
-```
-**NOTE:** This XML snippet includes all possible child elements of `uri_pt`, *property template (PT) configurations may not include all elements shown here*
-
-### Enter default IRI information if applicable
-
-_The `default_iri` and `default_iri_label` elements are optional_
-
-#### `default_uri`
-
-Enter the default IRI as a value of attribute `@iri`.
-
-<uwsinopia:default_uri iri="http://id.loc.gov/vocabulary/mscript/a"/>
-
-#### `default_uri_label`
-
-- Enter the appropraite label for the default IRI
-- Enter a language tag taken from the IANA subtag registry; for English use `en`
-
-<uwsinopia:default_uri_label xml:lang="en">Latin</uwsinopia:default_uri_label>

@@ -130,8 +130,4 @@ and entering `@ordered="true"` or `@ordered="1"` will output an RDF description 
 ```
 
 ## *NEXT*
-...entering information specific to the property-template type, one of the four following options:
-- [Literal property templates](https://github.com/uwlib-cams/sinopia_maps/wiki/author_06_property_templates#literal_pt)
-- [URI property templates](https://github.com/uwlib-cams/sinopia_maps/wiki/author_06_property_templates#uri_pt)
-- [Lookup property templates](https://github.com/uwlib-cams/sinopia_maps/wiki/author_06_property_templates#lookup_pt)
-- [Nested-resource property templates](https://github.com/uwlib-cams/sinopia_maps/wiki/author_06_property_templates#nested_resource_pt)
+...[select an input type for property](author_07_property_templates)
