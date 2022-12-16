@@ -9,8 +9,8 @@ Before you can author Sinopia resource templates using this workflow, you'll nee
 
 *Contact [Benjamin Riesenberg](mailto:ries07@uw.edu) to be added as a contributor to the [map_storage](https://github.com/uwlib-cams/map_storage) and [sinopia_maps](https://github.com/uwlib-cams/sinopia_maps) repositories.*
 
-## Oxygen XML editor
-[Oxygen XML editor](https://www.oxygenxml.com/) is highly recommended for authoring Sinopia resource templates using this workflow, and this wiki includes information about Oxygen features which make editing templates much easier.  
+## Oxygen XML Editor
+[Oxygen XML Editor](https://www.oxygenxml.com/) is highly recommended for authoring Sinopia resource templates using this workflow, and this wiki includes information about Oxygen features which make editing templates much easier.  
 
 For University of Washington Libraries employees:
 - To obtain a license key for academic use of this software, contact [Theodore Gerontakos](mailto:tgis@uw.edu)
