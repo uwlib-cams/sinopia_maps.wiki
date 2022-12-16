@@ -16,7 +16,7 @@ For University of Washington Libraries employees:
 - To obtain a license key for academic use of this software, contact [Theodore Gerontakos](mailto:tgis@uw.edu)
 - For assistance installing this software, please contact [Benjamin Riesenberg](mailto:ries07@uw.edu)
 
-see [here](https://github.com/uwlib-cams/sinopia_maps/wiki/author_08_notes_more_info#using-oxygen-xml-editor) for information on useful Oxygen XML Editor shortcuts.
+See [here](https://github.com/uwlib-cams/sinopia_maps/wiki/author_08_notes_more_info#using-oxygen-xml-editor) for information on useful Oxygen XML Editor shortcuts.
 
 ## Steps in authoring a resource template
 1. Clone the map_storage and sinopia_maps repositories - [details](author_02_clone_repos)

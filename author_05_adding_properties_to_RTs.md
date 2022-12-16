@@ -51,7 +51,7 @@ The first step in implementing this property in your resource template is creati
       </sinopia>
    </prop>
 ```
-For details on how to use Oxygen autocomplete see [link here].
+For details on how to use Oxygen autocomplete see [here](https://github.com/uwlib-cams/sinopia_maps/wiki/author_08_notes_more_info#using-oxygen-xml-editor).
 
 
 To use this property in your template enter each component of the RT ID in `implementation_set` child elements:

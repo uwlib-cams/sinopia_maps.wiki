@@ -73,10 +73,22 @@ Before it can appear in a resource template, each resource-template ID (RT ID) m
     </rts>
 </sinopia_maps>
 ```
+For details on how to use Oxygen autocomplete see [here](https://github.com/uwlib-cams/sinopia_maps/wiki/author_08_notes_more_info#using-oxygen-xml-editor).
+To add your RT ID to sinopia_maps.xml, you will need to create and fill in a new instance of the `rt` element within the `rts` element (as shown above). Oxygen autocomplete may be used to generatethe needed elements, resulting in something like this:
 
-To add your RT ID to sinopia_maps.xml, you will need to create and fill in a new instance of the `rt` element within the `rts` element (as shown above).
+```
+<rt>
+  <institution></institution>
+  <resource></resource>
+  <format></format>
+  <user></user>
+  <author></author>
+</rt>
 
-Each component of a resource-template ID (RT ID) also appears many times in the `prop_set` instances from which it draws properties for use.  
+```
+For details on how to use Oxygen autocomplete see [here](https://github.com/uwlib-cams/sinopia_maps/wiki/author_08_notes_more_info#using-oxygen-xml-editor).
+
+Each component of a resource-template ID (RT ID) will also need to be added many times to the `prop_set` instances from which your resource template draws properties for use.  
 
 **NOTE**: *Authoring a new template will require the addition of the new RT ID to  [sinopia_maps validation schemas](https://github.com/uwlib-cams/sinopia_maps/tree/main/xsd); to request this, submit an [issue request](https://github.com/uwlib-cams/sinopia_maps/issues/new?assignees=briesenberg07&labels=xsd&template=new-rt-id.md&title=new+RT+ID+-+requesting+schema+updates) detailing the RT ID which will be used (further details just below).*
 
