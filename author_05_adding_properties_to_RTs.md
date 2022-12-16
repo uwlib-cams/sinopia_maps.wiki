@@ -19,8 +19,6 @@ Each property within a `prop_set` will contain minimal, essential information ab
   </prop>
 ```
 
-## Authoring Implementation Sets
-
 An implementation set is made up of configuration information (elements of the RT id) and additional top level details, and appears within a property's `prop` element.
 
 ### Configuring property templates for your resource template using the RT ID
@@ -126,6 +124,10 @@ If a property already contains an implementation set but with a different config
 ### Generating the `localid_implementation_set` and `remark_url`
 
 Using Oxygen XML Editor allows you to run preset transformation scenarios to generate the local id and remark url.
+
+#### Remark URL
+- Remark URLs will be added for all properties output to a given resource template
+- These values will be links to the property as it appears in the RDA Toolkit
 
 See [run transformation scenario](https://github.com/uwlib-cams/sinopia_maps/wiki/author_08_notes_more_info#ctrl--shift--t-for-windows---run-transformation-scenario) for instructions on doing this.
 

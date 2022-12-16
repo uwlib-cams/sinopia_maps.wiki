@@ -3,9 +3,6 @@
 >
 
 The last thing a property needs to be used in a resource template is the datatype of the input the property requires.
-
-⚠️ _Selecting an input type for your RT property is required_
-
 The input element will be added within the `sinopia` element.
 
 ```
@@ -36,6 +33,7 @@ The input element will be added within the `sinopia` element.
 ```
 
 ## Types of property template inputs
+⚠️ _Selecting an input type for your RT property is required_
 
 - [Literal property templates](#literal_pt)
 - [URI property templates](#uri_pt)

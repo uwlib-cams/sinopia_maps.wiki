@@ -80,11 +80,6 @@ OPTION 2
 </uwsinopia:multiple_prop>
 ```
 
-### Remark URL
-⚠️ *Do not enter a `remark_url` value*
-- Remark URLs will be added for all properties output to a given resource template
-- These values will be links to the property as it appears in the RDA Toolkit
-
 ### Enter a remark
 *`remark` values are optional*
 - Enter guidance text or other remark on the property template
