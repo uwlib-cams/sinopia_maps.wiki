@@ -26,7 +26,7 @@ For University of Washington Libraries employees:
     - Literal PT - [details](https://github.com/uwlib-cams/sinopia_maps/wiki/author_07_property_templates#literal_pt)
     - URI PT - [details](https://github.com/uwlib-cams/sinopia_maps/wiki/author_07_property_templates#uri_pt)
     - Lookup PT - [details](https://github.com/uwlib-cams/sinopia_maps/wiki/author_07_property_templates#lookup_pt)
-    - Nested-resource PT - [details](https://github.com/uwlib-cams/sinopia_maps/wiki/author_06_property_templates#nested_resource_pt)
+    - Nested-resource PT - [details](https://github.com/uwlib-cams/sinopia_maps/wiki/author_07_property_templates#nested_resource_pt)
 7. See [notes and more help](author_08_notes_more_info) for authoring RTs
 
 ## See also
