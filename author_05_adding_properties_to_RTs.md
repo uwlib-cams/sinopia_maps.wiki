@@ -1,10 +1,10 @@
 # Adding properties from a prop_set to a resource template
 
-Once you have selected a prop_set (or prop_sets) containing properties you want in your resource template, you need to add implementation sets to the properties you wish to use.
-
-An implementation set is made up of configuration information (elements of the RT id) and additional top level details.
+Once you have selected a `prop_set` (or `prop_set`s) containing properties you want in your resource template, you need to add implementation sets to the properties you wish to use.
 
 ## Published property information which is reproduced in `prop_set` instances
+
+Each property within a `prop_set` will contain minimal, essential information about the property (see [more on property sets]((https://github.com/uwlib-cams/sinopia_maps/wiki/author_04_find_prop_set#more-on-property-sets))
 
 ```
 <prop localid_prop="uwmaps_rdam_p30km_P30276_prop_d5e43">
@@ -21,11 +21,14 @@ An implementation set is made up of configuration information (elements of the R
 
 ## Authoring Implmentation Sets
 
+An implementation set is made up of configuration information (elements of the RT id) and additional top level details and appears within a property's `prop` element.
+
 ### Configuring property templates for your resource template using the RT ID
- The first step in this process is to create an `implementation_set` element within a property's `prop` element, and mark this implementation for output to your template by entering the resource template's ID information.
+
+ The first step is to create an `implementation_set` element within a property's `prop` element, and mark this implementation for output to your template by entering the resource template's ID information.
 
 #### Authoring a new implementation_set
-`prop_set` instances store [a minimal amount of information about externally-published properties](https://github.com/uwlib-cams/sinopia_maps/wiki/author_04_find_prop_set#published-property-information-which-is-reproduced-in-prop_set-instances). A property (`prop_set` > `prop` element) which has not yet been implemented for use in *any* resource template will look something like the following:
+As previously stated, `prop_set` instances store a minimal amount of information about externally-published properties. A property (`prop_set` > `prop` element) which has not yet been implemented for use in *any* resource template will look something like the following:
 ```
    <prop localid_prop="uwmaps_rdaw_p10kw_P10393_prop_d3e1766">
       <prop_iri iri="http://rdaregistry.info/Elements/w/P10393"/>
@@ -50,6 +53,9 @@ The first step in implementing this property in your resource template is creati
       </sinopia>
    </prop>
 ```
+For details on how to use Oxygen autocomplete see [link here].
+
+
 To use this property in your template enter each component of the RT ID in `implementation_set` child elements:
 ```
    <prop localid_prop="uwmaps_rdaw_p10kw_P10393_prop_d3e1766">
@@ -67,7 +73,7 @@ To use this property in your template enter each component of the RT ID in `impl
       </sinopia>
    </prop>
 ```
-Doing this allows sinopia_maps transformation code to match on and output this property implementation for use in your resource template. Any property that contains your resource ID data will be output for your resource template.
+Doing this allows `sinopia_map`'s' transformation code to match on and output this property implementation for use in your resource template. Any property that contains your resource ID data will be output for your resource template.
 
 #### Using an existing implementation_set in your template
 In some cases you may wish to implement a property in your template with the same configuration (cardinality, value type, etc.) used in another template. In such a case, simply add the components of your RT ID to the `implementation_set`:
