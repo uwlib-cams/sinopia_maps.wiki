@@ -24,7 +24,7 @@ UWSINOPIA:[institution]:[resource]:[format]:[user]
 - For templates created by staff at other institutions, [request](https://github.com/uwlib-cams/sinopia_maps/issues/new?assignees=briesenberg07&labels=xsd&template=new-rt-id.md&title=new+RT+ID+-+requesting+schema+updates) that your new value for the RT ID > institution be added to options in the schema
 
 ### Resource
-- A label in English for the type of resource which template may be used to describe
+- A label in English for the type of resource which the template may be used to describe
 - Examples include instances of `rdfs:Class` such as RDA Works, RDA Expressions, RDA Manifestations, and RDA Items
 - These labels are not taken from source vocabularies, rather they are intended to clearly identify the class which a given template may be used to describe
 - These are constructed as follows:
@@ -74,9 +74,9 @@ Before it can appear in a resource template, each resource-template ID (RT ID) m
 </sinopia_maps>
 ```
 
-To add your RT ID to sinopia_maps.xml, you will need to create and fill in a new instance of rt element within the rts element (as shown above).
+To add your RT ID to sinopia_maps.xml, you will need to create and fill in a new instance of the `rt` element within the `rts` element (as shown above).
 
-Each component of a resource-template ID (RT ID) also appears many times in the `prop_set` instances from which it draws properties for use (see [Configuring property templates for your resource template using the RT ID](#configuring-property-templates-for-your-resource-template-using-the-rt-id) below).  
+Each component of a resource-template ID (RT ID) also appears many times in the `prop_set` instances from which it draws properties for use.  
 
 **NOTE**: *Authoring a new template will require the addition of the new RT ID to  [sinopia_maps validation schemas](https://github.com/uwlib-cams/sinopia_maps/tree/main/xsd); to request this, submit an [issue request](https://github.com/uwlib-cams/sinopia_maps/issues/new?assignees=briesenberg07&labels=xsd&template=new-rt-id.md&title=new+RT+ID+-+requesting+schema+updates) detailing the RT ID which will be used (further details just below).*
 

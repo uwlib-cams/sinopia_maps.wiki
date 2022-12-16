@@ -36,3 +36,6 @@ For University of Washington Libraries employees:
   - [Template Metadata](https://github.com/LD4P/sinopia/wiki/Template-Metadata)
   - [Property Templates: Types of fields and options for each](https://github.com/LD4P/sinopia/wiki/Property-Templates:-Types-of-fields-and-options-for-each)
 - Library of Congress Catalogers Learning Workshop (CLR) > [Sinopia Training](https://www.loc.gov/catworkshop/Sinopia-Training/index.html)
+
+## *NEXT*
+... [clone required repositories](author_02_clone_repos)

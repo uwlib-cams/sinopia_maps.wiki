@@ -4,10 +4,25 @@ Once you have selected a prop_set (or prop_sets) containing properties you want 
 
 An implementation set is made up of configuration information (elements of the RT id) and additional top level details.
 
+## Published property information which is reproduced in `prop_set` instances
+
+```
+<prop localid_prop="uwmaps_rdam_p30km_P30276_prop_d5e43">
+     <prop_iri iri="[value]"/>
+     <prop_label xml:lang="en">[value]</prop_label>
+     <prop_domain iri="[value]"/>
+     <prop_domain_includes iri="[value]"/>
+     <prop_range iri="[value]"/>
+     <prop_range_includes iri="[value]"/>
+     <prop_related_url/>
+     [...]
+  </prop>
+```
+
 ## Authoring Implmentation Sets
 
 ### Configuring property templates for your resource template using the RT ID
- The first step in this process is to create an `implementation_set` element within property's `prop` element, and mark this implementation for output to your template by entering the resource template's ID information.
+ The first step in this process is to create an `implementation_set` element within a property's `prop` element, and mark this implementation for output to your template by entering the resource template's ID information.
 
 #### Authoring a new implementation_set
 `prop_set` instances store [a minimal amount of information about externally-published properties](https://github.com/uwlib-cams/sinopia_maps/wiki/author_04_find_prop_set#published-property-information-which-is-reproduced-in-prop_set-instances). A property (`prop_set` > `prop` element) which has not yet been implemented for use in *any* resource template will look something like the following:
@@ -94,7 +109,7 @@ If a property already contains an implementation set but with a different config
          <uwsinopia:implementation_set localid_implementation_set="">
             <uwsinopia:institution>WAU</uwsinopia:institution>
             <uwsinopia:resource>rdaWork</uwsinopia:resource>
-            <uwsinopia:format>monograph</uwsinopia:format>
+            <uwsinopia:format>map</uwsinopia:format>
             <uwsinopia:user>CAMS</uwsinopia:user>
             <uwsinopia:form_order></uwsinopia:form_order>
          </uwsinopia:implementation_set>

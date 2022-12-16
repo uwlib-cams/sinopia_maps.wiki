@@ -29,11 +29,11 @@ You'll need to work with files in both of these repositories as you create resou
 - When creating a resource template (RT) ID, you'll enter the required information in your local copy of the [sinopia_maps](https://github.com/uwlib-cams/sinopia_maps) repository's [sinopia_maps.xml](https://github.com/uwlib-cams/sinopia_maps/blob/main/xml/sinopia_maps.xml) instance. See [author_03_rt_ids](author_03_rt_ids) for more details.
 - When authoring RTs, you'll work on files in your local copy of the [map_storage](https://github.com/uwlib-cams/map_storage) repository.
   - To create most RDA/RDF templates, you'll most likely work in one `prop_set` instance.
-  - For example, to create a resource template for describing RDA Manifestations, you'll likely do all your work in your local copy of [prop_set_rdam_p30k.xml](https://github.com/uwlib-cams/map_storage/blob/main/prop_set_rdam_p30k.xml) instance which includes the set of RDA Registry properties which have `rdfs:domain <http://rdaregistry.info/Elements/c/C10007>` (properties with domain RDA Manifestation). See [author_04_find_prop_set](author_04_find_prop_set) and [author_05_top_level_prop_details](author_05_top_level_prop_details) for more information.
-  - Properties from multiple `prop_set` instances may also be combined in a single resource template. See [author_05_top_level_prop_details](author_05_top_level_prop_details) for more information.
+  - For example, to create a resource template for describing RDA Manifestations, you'll likely do all your work in your local copy of [prop_set_rdam_p30k.xml](https://github.com/uwlib-cams/map_storage/blob/main/prop_set_rdam_p30k.xml) instance which includes the set of RDA Registry properties which have `rdfs:domain <http://rdaregistry.info/Elements/c/C10007>` (properties with domain RDA Manifestation). See [author_04_find_prop_set](author_04_find_prop_set) for more information.
+  - Properties from multiple `prop_set` instances may also be combined in a single resource template. See [author_05_top_level_prop_details](author_05_adding_properties_to_RTs.md) for more information.
 
 ## Opening repositories in Oxygen XML Editor
-Oxygen XML Editor is highly recommended to author resource templates using this workflow. (see [Oxygen XML Editor](https://github.com/uwlib-cams/sinopia_maps/wiki/author_01_introduction#oxygen-xml-editor) for instructions on setting up Oxygen XML Editor).
+Oxygen XML Editor is highly recommended to author resource templates using this workflow. (see [Oxygen XML Editor](https://github.com/uwlib-cams/sinopia_maps/wiki/author_01_introduction#oxygen-xml-editor) for instructions on setting up).
 
 To use Oxygen XML Editor, open the project file [oxygen_rt_creators.xpr](https://github.com/uwlib-cams/map_storage/blob/main/oxygen_rt_creators.xpr), located in map_storage, in the application. This will allow you to take advantage of the preset transformation scenarios.
 
