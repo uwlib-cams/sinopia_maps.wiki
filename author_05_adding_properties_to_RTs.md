@@ -71,7 +71,7 @@ To use this property in your template enter each component of the RT ID in `impl
       </sinopia>
    </prop>
 ```
-Doing this allows `sinopia_map`'s' transformation code to match on and output this property implementation for use in your resource template. Any property that contains your resource ID data will be output for your resource template.
+Doing this allows `sinopia_map`'s transformation code to match on and output this property implementation for use in your resource template. Any property that contains your resource ID data will be output for your resource template.
 
 ### Using an existing implementation_set in your template
 In some cases you may wish to implement a property in your template with the same configuration (cardinality, value type, etc.) used in another template. In such a case, simply add the components of your RT ID to the `implementation_set`:
@@ -94,6 +94,7 @@ In some cases you may wish to implement a property in your template with the sam
 ```
 Note that many components of your RT ID may already be present. You do not need to enter these again to facilitate matching and output of the property to your template.
 
+### Adding a new implementation_set to a property that already contains an implementation_set
 If a property already contains an implementation set but with a different configuration than what you want, you can simply add a new implementation set below the first one.
 
 ```
@@ -124,10 +125,6 @@ If a property already contains an implementation set but with a different config
 ### Generating the `localid_implementation_set` and `remark_url`
 
 Using Oxygen XML Editor allows you to run preset transformation scenarios to generate the local id and remark url.
-
-#### Remark URL
-- Remark URLs will be added for all properties output to a given resource template
-- These values will be links to the property as it appears in the RDA Toolkit
 
 See [run transformation scenario](https://github.com/uwlib-cams/sinopia_maps/wiki/author_08_notes_more_info#ctrl--shift--t-for-windows---run-transformation-scenario) for instructions on doing this.
 
