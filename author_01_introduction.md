@@ -20,7 +20,7 @@ For University of Washington Libraries employees:
 1. Clone the map_storage and sinopia_maps repositories - [details](author_02_clone_repos)
 2. Create or confirm an ID for the resource template (RT) - [details](author_03_rt_ids)
 3. Find/select properties in one or more `prop_set` instances - [details](author_04_find_prop_set)
-4. Fill out ID information - [details](author_05_adding_properties_to_RTs.md)
+4. Fill out ID information - [details](author_05_adding_properties_to_RTs)
 5. Fill out top-level information - [details](author_06_top_level_prop_details)
 6. Select a property template (PT) type and provide needed information:
     - Literal PT - [details](https://github.com/uwlib-cams/sinopia_maps/wiki/author_07_property_templates#literal_pt)
