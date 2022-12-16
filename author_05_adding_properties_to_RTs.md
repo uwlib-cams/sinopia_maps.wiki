@@ -1,0 +1,106 @@
+# Adding properties from a prop_set to a resource template
+
+Once you have selected a prop_set (or prop_sets) containing properties you want in your resource template, you need to add implementation sets to the properties you wish to use.
+
+An implementation set is made up of configuration information (elements of the RT id) and additional top level details.
+
+## Authoring Implmentation Sets
+
+### Configuring property templates for your resource template using the RT ID
+ The first step in this process is to create an `implementation_set` element within property's `prop` element, and mark this implementation for output to your template by entering the resource template's ID information.
+
+#### Authoring a new implementation_set
+`prop_set` instances store [a minimal amount of information about externally-published properties](https://github.com/uwlib-cams/sinopia_maps/wiki/author_04_find_prop_set#published-property-information-which-is-reproduced-in-prop_set-instances). A property (`prop_set` > `prop` element) which has not yet been implemented for use in *any* resource template will look something like the following:
+```
+   <prop localid_prop="uwmaps_rdaw_p10kw_P10393_prop_d3e1766">
+      <prop_iri iri="http://rdaregistry.info/Elements/w/P10393"/>
+      <prop_label xml:lang="en">has aggregator agent</prop_label>
+      <prop_domain iri="http://rdaregistry.info/Elements/c/C10001"/>
+   </prop>
+```
+The first step in implementing this property in your resource template is creating a `prop` > `sinopia` element and child elements. Oxygen autocomplete may be used to generate many of the needed elements, resulting in something like this:
+```
+   <prop localid_prop="uwmaps_rdaw_p10kw_P10393_prop_d3e1766">
+      <prop_iri iri="http://rdaregistry.info/Elements/w/P10393"/>
+      <prop_label xml:lang="en">has aggregator agent</prop_label>
+      <prop_domain iri="http://rdaregistry.info/Elements/c/C10001"/>
+      <sinopia>
+         <uwsinopia:implementation_set localid_implementation_set="">
+            <uwsinopia:institution></uwsinopia:institution>
+            <uwsinopia:resource></uwsinopia:resource>
+            <uwsinopia:format></uwsinopia:format>
+            <uwsinopia:user></uwsinopia:user>
+            <uwsinopia:form_order></uwsinopia:form_order>
+         </uwsinopia:implementation_set>
+      </sinopia>
+   </prop>
+```
+To use this property in your template enter each component of the RT ID in `implementation_set` child elements:
+```
+   <prop localid_prop="uwmaps_rdaw_p10kw_P10393_prop_d3e1766">
+      <prop_iri iri="http://rdaregistry.info/Elements/w/P10393"/>
+      <prop_label xml:lang="en">has aggregator agent</prop_label>
+      <prop_domain iri="http://rdaregistry.info/Elements/c/C10001"/>
+      <sinopia>
+         <uwsinopia:implementation_set localid_implementation_set="">
+            <uwsinopia:institution>WAU</uwsinopia:institution>
+            <uwsinopia:resource>rdaWork</uwsinopia:resource>
+            <uwsinopia:format>monograph</uwsinopia:format>
+            <uwsinopia:user>CAMS</uwsinopia:user>
+            <uwsinopia:form_order></uwsinopia:form_order>
+         </uwsinopia:implementation_set>
+      </sinopia>
+   </prop>
+```
+Doing this allows sinopia_maps transformation code to match on and output this property implementation for use in your resource template. Any property that contains your resource ID data will be output for your resource template.
+
+#### Using an existing implementation_set in your template
+In some cases you may wish to implement a property in your template with the same configuration (cardinality, value type, etc.) used in another template. In such a case, simply add the components of your RT ID to the `implementation_set`:
+```
+   <prop localid_prop="uwmaps_rdaw_p10kw_P10393_prop_d3e1766">
+      <prop_iri iri="http://rdaregistry.info/Elements/w/P10393"/>
+      <prop_label xml:lang="en">has aggregator agent</prop_label>
+      <prop_domain iri="http://rdaregistry.info/Elements/c/C10001"/>
+      <sinopia>
+         <uwsinopia:implementation_set localid_implementation_set="">
+            <uwsinopia:institution>WAU</uwsinopia:institution>
+            <uwsinopia:resource>rdaWork</uwsinopia:resource>
+            <uwsinopia:format>monograph</uwsinopia:format>
+            <uwsinopia:format>graphic</uwsinopia:format>
+            <uwsinopia:user>CAMS</uwsinopia:user>
+            <uwsinopia:form_order></uwsinopia:form_order>
+         </uwsinopia:implementation_set>
+      </sinopia>
+   </prop>
+```
+Note that many components of your RT ID may already be present. You do not need to enter these again to facilitate matching and output of the property to your template.
+
+If a property already contains an implementation set but with a different configuration than what you want, you can simply add a new implementation set below the first one.
+
+```
+   <prop localid_prop="uwmaps_rdaw_p10kw_P10393_prop_d3e1766">
+      <prop_iri iri="http://rdaregistry.info/Elements/w/P10393"/>
+      <prop_label xml:lang="en">has aggregator agent</prop_label>
+      <prop_domain iri="http://rdaregistry.info/Elements/c/C10001"/>
+      <sinopia>
+         <uwsinopia:implementation_set localid_implementation_set="">
+            <uwsinopia:institution>WAU</uwsinopia:institution>
+            <uwsinopia:resource>rdaWork</uwsinopia:resource>
+            <uwsinopia:format>monograph</uwsinopia:format>
+            <uwsinopia:format>graphic</uwsinopia:format>
+            <uwsinopia:user>CAMS</uwsinopia:user>
+            <uwsinopia:form_order></uwsinopia:form_order>
+         </uwsinopia:implementation_set>
+         <uwsinopia:implementation_set localid_implementation_set="">
+            <uwsinopia:institution>WAU</uwsinopia:institution>
+            <uwsinopia:resource>rdaWork</uwsinopia:resource>
+            <uwsinopia:format>monograph</uwsinopia:format>
+            <uwsinopia:user>CAMS</uwsinopia:user>
+            <uwsinopia:form_order></uwsinopia:form_order>
+         </uwsinopia:implementation_set>
+      </sinopia>
+   </prop>
+```
+
+## *NEXT*
+...[entering top-level property information](author_06_top_level_prop_details)

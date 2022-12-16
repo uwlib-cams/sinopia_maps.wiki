@@ -74,78 +74,11 @@ Before it can appear in a resource template, each resource-template ID (RT ID) m
 </sinopia_maps>
 ```
 
+To add your RT ID to sinopia_maps.xml, you will need to create and fill in a new instance of rt element within the rts element (as shown above).
+
 Each component of a resource-template ID (RT ID) also appears many times in the `prop_set` instances from which it draws properties for use (see [Configuring property templates for your resource template using the RT ID](#configuring-property-templates-for-your-resource-template-using-the-rt-id) below).  
 
 **NOTE**: *Authoring a new template will require the addition of the new RT ID to  [sinopia_maps validation schemas](https://github.com/uwlib-cams/sinopia_maps/tree/main/xsd); to request this, submit an [issue request](https://github.com/uwlib-cams/sinopia_maps/issues/new?assignees=briesenberg07&labels=xsd&template=new-rt-id.md&title=new+RT+ID+-+requesting+schema+updates) detailing the RT ID which will be used (further details just below).*
-
-### Configuring property templates for your resource template using the RT ID
-To create a resource template, you'll find each property you want to use to describe the [given class of resource](#resource) in a map_storage > prop_set instance and set it up as a property template in your resource template (specify cardinality, value type, etc., as described in subsequent sections). The first step in this process is to create an `implementation_set` element within property's `prop` element, and mark this implementation for output to your template.
-
-#### Authoring a new implementation_set
-`prop_set` instances store [a minimal amount of information about externally-published properties](https://github.com/uwlib-cams/sinopia_maps/wiki/author_04_find_prop_set#published-property-information-which-is-reproduced-in-prop_set-instances). A property (`prop_set` > `prop` element) which has not yet been implemented for use in *any* resource template will look something like the following:
-```
-   <prop localid_prop="uwmaps_rdaw_p10kw_P10393_prop_d3e1766">
-      <prop_iri iri="http://rdaregistry.info/Elements/w/P10393"/>
-      <prop_label xml:lang="en">has aggregator agent</prop_label>
-      <prop_domain iri="http://rdaregistry.info/Elements/c/C10001"/>
-   </prop>
-```
-The first step in implementing this property in your resource template is creating a `prop` > `sinopia` element and child elements. Oxygen autocomplete may be used to generate many of the needed elements, resulting in something like this:
-```
-   <prop localid_prop="uwmaps_rdaw_p10kw_P10393_prop_d3e1766">
-      <prop_iri iri="http://rdaregistry.info/Elements/w/P10393"/>
-      <prop_label xml:lang="en">has aggregator agent</prop_label>
-      <prop_domain iri="http://rdaregistry.info/Elements/c/C10001"/>
-      <sinopia>
-         <uwsinopia:implementation_set localid_implementation_set="">
-            <uwsinopia:institution></uwsinopia:institution>
-            <uwsinopia:resource></uwsinopia:resource>
-            <uwsinopia:format></uwsinopia:format>
-            <uwsinopia:user></uwsinopia:user>
-            <uwsinopia:form_order></uwsinopia:form_order>
-         </uwsinopia:implementation_set>
-      </sinopia>
-   </prop>
-```
-To use this property in your template enter each component of the RT ID in `implementation_set` child elements:
-```
-   <prop localid_prop="uwmaps_rdaw_p10kw_P10393_prop_d3e1766">
-      <prop_iri iri="http://rdaregistry.info/Elements/w/P10393"/>
-      <prop_label xml:lang="en">has aggregator agent</prop_label>
-      <prop_domain iri="http://rdaregistry.info/Elements/c/C10001"/>
-      <sinopia>
-         <uwsinopia:implementation_set localid_implementation_set="">
-            <uwsinopia:institution>WAU</uwsinopia:institution>
-            <uwsinopia:resource>rdaWork</uwsinopia:resource>
-            <uwsinopia:format>monograph</uwsinopia:format>
-            <uwsinopia:user>CAMS</uwsinopia:user>
-            <uwsinopia:form_order></uwsinopia:form_order>
-         </uwsinopia:implementation_set>
-      </sinopia>
-   </prop>
-```
-Doing this allows sinopia_maps transformation code to match on and output this property implementation for use in your resource template.
-
-#### Using an existing implementation_set in your template
-In some cases you may wish to implement a property in your template with the same configuration (cardinality, value type, etc.) used in another template. In such a case, simply add the components of your RT ID to the `implementation_set`:
-```
-   <prop localid_prop="uwmaps_rdaw_p10kw_P10393_prop_d3e1766">
-      <prop_iri iri="http://rdaregistry.info/Elements/w/P10393"/>
-      <prop_label xml:lang="en">has aggregator agent</prop_label>
-      <prop_domain iri="http://rdaregistry.info/Elements/c/C10001"/>
-      <sinopia>
-         <uwsinopia:implementation_set localid_implementation_set="">
-            <uwsinopia:institution>WAU</uwsinopia:institution>
-            <uwsinopia:resource>rdaWork</uwsinopia:resource>
-            <uwsinopia:format>monograph</uwsinopia:format>
-            <uwsinopia:format>graphic</uwsinopia:format>
-            <uwsinopia:user>CAMS</uwsinopia:user>
-            <uwsinopia:form_order></uwsinopia:form_order>
-         </uwsinopia:implementation_set>
-      </sinopia>
-   </prop>
-```
-Note that many components of your RT ID may already be present. You do not need to enter these again to facilitate matching and output of the property to your template.
 
 ## *NEXT*
 ... [find the property set or sets containing the properties you need](author_04_find_prop_set)

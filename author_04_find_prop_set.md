@@ -1,7 +1,8 @@
 # Selecting a `prop_set` instance or instances
 > 🚧 DRAFT documentation - *please provide documentation feedback [here](https://github.com/uwlib-cams/sinopia_maps/issues/new?assignees=briesenberg07&labels=documentation&template=documentation.md&title=documentation+work+needed)*
 
-In order to author a resource template, you'll need to identify a property set or sets (`prop_set` XML instances) containing the properties you wish to use in your resource template.
+In order to author a resource template, you'll need to identify a property set or sets (`prop_set` XML instances) containing the properties you wish to use in your resource template. To create a resource template, you'll find each property you want to use to describe the [given class of resource](#resource) in a map_storage > prop_set instance.
+This property set or sets will be the file(s) that you edit as you select properties you would like to appear in your resource template.
 
 For more on the design of property sets, see [below](#more-on-propery-sets). To request that properties from additional vocabularies or ontologies be made available for output to Sinopia resource templates, submit an issue request [here](https://github.com/uwlib-cams/map_storage/issues/new?assignees=briesenberg07&labels=add+prop+set&template=add-prop-set.md&title=Requesting+additional+prop_set%28s%29).
 
@@ -72,4 +73,4 @@ Property sets are not ontologies or vocabularies, and do not reproduce the struc
 Because property sets do not reproduce the semantics of source ontologies (although they do contain helpful information such as domain and range where available), it is important to note that responsibility for correctly implementing these properties in resource templates falls on template authors.
 
 ## *NEXT*
-...[entering top-level property information](author_05_top_level_prop_details)
+...[entering top-level property information](author_05_adding_properties_to_RTs)
