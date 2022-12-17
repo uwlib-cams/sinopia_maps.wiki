@@ -43,7 +43,7 @@ The configuration info in the `sinopia` element tells `sinopia_map`'s transforma
 ```
 - `implementation_set` elements may be reused in more than one RT, for example when there is little need to customize settings for use in describing different resources and formats
 - When reusing an `implementation_set` confirm that each component of your [resource template ID](author_03_rt_ids) is present, adding any missing components.
-For details on adding configuration info, see [adding properties to RTs](author_05_adding_properties_to_RTs).
+- For details on adding configuration info, see [adding properties to RTs](author_05_adding_properties_to_RTs).
 
 ### Enter a `form_order` value
 ⚠️ *`form_order` values are required*
@@ -80,7 +80,7 @@ OPTION 2
 </uwsinopia:multiple_prop>
 ```
 ### Remark URL
-⚠️ *`remark_url` values are generated using Oxygen XML's transformation scenario, see [here](https://github.com/uwlib-cams/sinopia_maps/wiki/author_05_adding_properties_to_RTs#generating-the-localid_implementation_set-and-remark_url)*
+⚠️ *`remark_url` values are generated using Oxygen XML's transformation scenario,(see [here](https://github.com/uwlib-cams/sinopia_maps/wiki/author_05_adding_properties_to_RTs#generating-the-localid_implementation_set-and-remark_url))*
 - Remark URLs will be added for all properties output to a given resource template
 - These values will be links to the property as it appears in the RDA Toolkit
 

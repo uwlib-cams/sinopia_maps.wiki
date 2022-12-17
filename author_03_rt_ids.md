@@ -74,7 +74,7 @@ Before it can appear in a resource template, each resource-template ID (RT ID) m
 </sinopia_maps>
 ```
 
-To add your RT ID to `sinopia_maps.xml`, you will need to create and fill in a new instance of the `rt` element within the `rts` element (as shown above). Oxygen autocomplete may be used to generatethe needed elements, resulting in something like this:
+To add your RT ID to `sinopia_maps.xml`, you will need to create and fill in a new instance of the `rt` element within the `rts` element (as shown above). Oxygen autocomplete may be used to generate the needed elements, resulting in something like this:
 
 ```
 <rt>
