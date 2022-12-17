@@ -53,9 +53,9 @@ UWSINOPIA:[institution]:[resource]:[format]:[user]
 - University of Washington Libraries Cataloging and Metadata Services staff, use `CAMS`
 - For templates authored by new users, [request](https://github.com/uwlib-cams/sinopia_maps/issues/new?assignees=briesenberg07&labels=xsd&template=new-rt-id.md&title=new+RT+ID+-+requesting+schema+updates) that your new value for the RT ID > user be added to options in the schema
 
-## Adding the RT ID to sinopia_maps.xml
+## Adding the RT ID to `sinopia_maps.xml`
 
-Before it can appear in a resource template, each resource-template ID (RT ID) must be recorded in the sinopia_maps > [sinopia_maps.xml](https://github.com/uwlib-cams/sinopia_maps/blob/main/xml/sinopia_maps.xml) instance for use:
+Before it can appear in a resource template, each resource-template ID (RT ID) must be recorded in the sinopia_maps > `[sinopia_maps.xml](https://github.com/uwlib-cams/sinopia_maps/blob/main/xml/sinopia_maps.xml)` instance for use:
 
 ```
 <sinopia_maps xmlns="https://uwlib-cams.github.io/sinopia_maps/xsd/"
@@ -74,7 +74,7 @@ Before it can appear in a resource template, each resource-template ID (RT ID) m
 </sinopia_maps>
 ```
 
-To add your RT ID to sinopia_maps.xml, you will need to create and fill in a new instance of the `rt` element within the `rts` element (as shown above). Oxygen autocomplete may be used to generatethe needed elements, resulting in something like this:
+To add your RT ID to `sinopia_maps.xml`, you will need to create and fill in a new instance of the `rt` element within the `rts` element (as shown above). Oxygen autocomplete may be used to generatethe needed elements, resulting in something like this:
 
 ```
 <rt>
