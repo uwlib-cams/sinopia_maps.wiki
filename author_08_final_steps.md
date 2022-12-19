@@ -16,4 +16,4 @@ To be able to push files to the Github, you will need to be a [contributor on th
 
 ## Contact Linked Data Team
 
-Once your edited files have been synced on Github, submit an [issue request]().
+Once your edited files have been synced on Github, submit an [issue request (to be added)]().
