@@ -16,7 +16,7 @@ For University of Washington Libraries employees:
 - To obtain a license key for academic use of this software, contact [Theodore Gerontakos](mailto:tgis@uw.edu)
 - For assistance installing this software, please contact [Benjamin Riesenberg](mailto:ries07@uw.edu)
 
-See [here](https://github.com/uwlib-cams/sinopia_maps/wiki/author_08_notes_more_info#using-oxygen-xml-editor) for information on useful Oxygen XML Editor shortcuts.
+See [here](https://github.com/uwlib-cams/sinopia_maps/wiki/author_09_notes_more_info#using-oxygen-xml-editor) for information on useful Oxygen XML Editor shortcuts.
 
 ## Steps in authoring a resource template
 1. Clone the map_storage and sinopia_maps repositories - [details](author_02_clone_repos)
@@ -25,7 +25,8 @@ See [here](https://github.com/uwlib-cams/sinopia_maps/wiki/author_08_notes_more_
 4. Fill out ID information - [details](author_05_adding_properties_to_RTs)
 5. Fill out top-level information - [details](author_06_top_level_prop_details)
 6. Select a property template (PT) input type and provide needed information - [details](author_07_property_templates)
-7. See [notes and more help](author_08_notes_more_info) for authoring RTs
+7. Final steps to upload template to Sinopia - [details](author_08_final_steps)
+8. See [notes and more help](author_09_notes_more_info) for authoring RTs
 
 ## See also
 - [Sinopia help site](https://github.com/ld4p/sinopia/wiki), in particular:

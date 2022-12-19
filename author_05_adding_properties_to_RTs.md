@@ -25,7 +25,7 @@ An implementation set is made up of configuration information for including the 
 
 The first step is to create an `implementation_set` element within a property's `prop` element, and mark this implementation for output to your template by entering the resource template's ID information.
 
-If you are using properties from multiple property sets, the ID information that is added to each property will ensure that all properties used, even from different property sets, will be output for that resource template. 
+If you are using properties from multiple property sets, the ID information that is added to each property will ensure that all properties used, even from different property sets, will be output for that resource template.
 
 ### Authoring a new implementation_set
 As previously stated, `prop_set` instances store a minimal amount of information about externally-published properties. A property (`prop_set` > `prop` element) which has not yet been implemented for use in *any* resource template will look something like the following:
@@ -53,7 +53,7 @@ The first step in implementing this property in your resource template is creati
       </sinopia>
    </prop>
 ```
-For details on how to use Oxygen autocomplete see [here](https://github.com/uwlib-cams/sinopia_maps/wiki/author_08_notes_more_info#using-oxygen-xml-editor).
+For details on how to use Oxygen autocomplete see [here](https://github.com/uwlib-cams/sinopia_maps/wiki/author_09_notes_more_info#using-oxygen-xml-editor).
 
 
 To use this property in your template enter each component of the RT ID in `implementation_set` child elements:
@@ -128,7 +128,7 @@ If a property already contains an implementation set but with a different config
 
 Using Oxygen XML Editor allows you to run preset transformation scenarios to generate the local id and remark url.
 
-See [run transformation scenario](https://github.com/uwlib-cams/sinopia_maps/wiki/author_08_notes_more_info#ctrl--shift--t-for-windows---run-transformation-scenario) for instructions on doing this.
+See [run transformation scenario](https://github.com/uwlib-cams/sinopia_maps/wiki/author_09_notes_more_info#ctrl--shift--t-for-windows---run-transformation-scenario) for instructions on doing this.
 
 ## *NEXT*
 ...[entering top-level property information](author_06_top_level_prop_details)
