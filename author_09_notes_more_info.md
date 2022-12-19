@@ -6,7 +6,7 @@
   - For English-language text (for example, when providing) default literal values) use "`en`".
   - For literal values without linguistic content (for example, when providing a default date or numeric value), use "`zxx`", or use the `language_suppressed` element (see [entering top-level property information](authoring_top_level_details) for more).
 
-## Using Oxygen XML editor
+## Using Oxygen XML Editor
 
 ### Keyboard shortcuts
 Oxygen XML Editor includes [numerous shortcut keys](https://www.oxygenxml.com/doc/versions/24.0/ug-developer/topics/common-shortcut-keys.html). Two in particular are very helpful:

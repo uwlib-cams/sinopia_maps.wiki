@@ -1,6 +1,6 @@
 # Final steps to publish resource templates to Sinopia
 
-Once the `implementation_set`s are complete for each property you want in your resource template, your resource template is ready to be uploaded to Sinopia.
+Once the implementation sets are complete for each property you want in your resource template, your resource template is ready to be uploaded to Sinopia.
 
 ## Final Checks
 

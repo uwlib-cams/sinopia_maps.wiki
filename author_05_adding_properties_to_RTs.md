@@ -1,6 +1,6 @@
 # Adding properties from a prop_set to a resource template
 
-Once you have selected a `prop_set` (or `prop_set`s) containing properties you want in your resource template, you need to add implementation sets to the properties you wish to use.
+Once you have selected a property set (or sets) containing properties you want in your resource template, you need to add implementation sets to the properties you wish to use.
 
 ## Published property information which is reproduced in `prop_set` instances
 
