@@ -25,7 +25,7 @@ See [here](https://github.com/uwlib-cams/sinopia_maps/wiki/author_09_notes_more_
 4. Fill out ID information - [details](author_05_adding_properties_to_RTs)
 5. Fill out top-level information - [details](author_06_top_level_prop_details)
 6. Select a property template (PT) input type and provide needed information - [details](author_07_property_templates)
-7. Final steps to upload template to Sinopia - [details](author_08_final_steps)
+7. Final steps to publish template to Sinopia - [details](author_08_final_steps)
 8. See [notes and more help](author_09_notes_more_info) for authoring RTs
 
 ## See also

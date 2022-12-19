@@ -207,4 +207,4 @@ Value of `rt_id` will be the ID for another Sinopia resource template.
 ⚠️ Note: when loading resource templates into Sinopia, a referenced RT must be loaded _before_ the RT that references it. For example, if RT A contains a nested resource property template that references RT B, RT B must be loaded before R A.
 
 ## *NEXT*
-...[final steps to upload resource template to Sinopia](author_08_final_steps)
+...[final steps to publish resource templates to Sinopia](author_08_final_steps)
