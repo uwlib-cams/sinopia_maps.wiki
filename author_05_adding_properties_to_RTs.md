@@ -25,6 +25,8 @@ An implementation set is made up of configuration information for including the 
 
 The first step is to create an `implementation_set` element within a property's `prop` element, and mark this implementation for output to your template by entering the resource template's ID information.
 
+If you are using properties from multiple property sets, the ID information that is added to each property will ensure that all properties used, even from different property sets, will be output for that resource template. 
+
 ### Authoring a new implementation_set
 As previously stated, `prop_set` instances store a minimal amount of information about externally-published properties. A property (`prop_set` > `prop` element) which has not yet been implemented for use in *any* resource template will look something like the following:
 ```
