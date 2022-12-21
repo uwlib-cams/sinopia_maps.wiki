@@ -9,6 +9,8 @@ Before you can author Sinopia resource templates using this workflow, you'll nee
 
 *Contact [Benjamin Riesenberg](mailto:ries07@uw.edu) to be added as a contributor to the [map_storage](https://github.com/uwlib-cams/map_storage) and [sinopia_maps](https://github.com/uwlib-cams/sinopia_maps) repositories.*
 
+Installing and using [GitHub Desktop](https://desktop.github.com/) is recommended to make working with the repositories simpler. For details on using GitHub Desktop, see [notes](author_09_notes_more_info#using-github-desktop).
+
 ## Oxygen XML Editor
 [Oxygen XML Editor](https://www.oxygenxml.com/) is highly recommended for authoring Sinopia resource templates using this workflow, and this wiki includes information about Oxygen features which make editing templates much easier.  
 

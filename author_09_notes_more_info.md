@@ -6,6 +6,18 @@
   - For English-language text (for example, when providing) default literal values) use "`en`".
   - For literal values without linguistic content (for example, when providing a default date or numeric value), use "`zxx`", or use the `language_suppressed` element (see [entering configuration information for a property](authoring_top_level_details) for more).
 
+## Using GitHub Desktop
+Github Desktop makes working with repositories simpler. To use this workflow, you will be cloning repositories and eventually committing and pushing edited files back to GitHub to sync your work with the remote repositories.
+
+### Cloning repositories
+
+- [cloning a repository from Github to Github Desktop](https://docs.github.com/en/desktop/contributing-and-collaborating-using-github-desktop/adding-and-cloning-repositories/cloning-a-repository-from-github-to-github-desktop)
+
+### Committing and pushing files
+
+- [committing and reviewing changes to your project](https://docs.github.com/en/desktop/contributing-and-collaborating-using-github-desktop/making-changes-in-a-branch/committing-and-reviewing-changes-to-your-project)
+- [pushing changes to GitHub](https://docs.github.com/en/desktop/contributing-and-collaborating-using-github-desktop/making-changes-in-a-branch/pushing-changes-to-github)
+
 ## Using Oxygen XML Editor
 
 ### Keyboard shortcuts
