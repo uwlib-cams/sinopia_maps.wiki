@@ -1,8 +1,8 @@
-# Final steps to publish resource templates to Sinopia
+# Final Steps to Publish Resource Templates to Sinopia
 
 Once the implementation sets are complete for each property you want in your resource template, your resource template is ready to be uploaded to Sinopia.
 
-## Final Checks
+## Final checks
 
 1. Ensure that you have [added your resource template ID](author_03_rt_ids#adding-the-rt-id-to-sinopia_mapsxml) to [sinopia_maps.xml](https://github.com/uwlib-cams/sinopia_maps/blob/main/xml/sinopia_maps.xml).
 2. Ensure you have [contacted the Linked Data Team](author_03_rt_ids#note) to add your new RT ID to sinopia_map's validation schema.
@@ -14,6 +14,6 @@ Once the implementation sets are complete for each property you want in your res
 
 To be able to push files to the Github, you will need to be a [contributor on the repositories](author_02_clone_repos#github-details).
 
-## Contact Linked Data Team
+## Contact linked data team
 
 Once your edited files have been synced on Github, submit an [issue request (to be added)]().

@@ -1,10 +1,11 @@
-# Entering input information for property templates
+# Entering Input Information for Property Templates
 > 🚧 DRAFT documentation - *please provide documentation feedback [here](https://github.com/uwlib-cams/sinopia_maps/issues/new?assignees=briesenberg07&labels=documentation&template=documentation.md&title=documentation+work+needed)*
 >
 
-The last thing a property needs to be used in a resource template is the input type the property requires, this is the expected value of the property.
-The input type element will be added within the `sinopia` element.
+The last thing a property needs to be used in a resource template is the input type the property requires. This is the expected value of the property. The input type element will be added within the `uwsinopia:implementation_set` element.
 
+
+An example of a property set that uses a lookup input type:
 ```
 <prop localid_prop="uwmaps_rdaa_p50ka_P50094_prop_d7e212035">
    <prop_iri iri="http://rdaregistry.info/Elements/a/P50094"/>
@@ -80,7 +81,7 @@ Entering a value of 'true' here will set the default value for this property tem
 _The `default_literal` element is optional_
 
 - Enter desired default value for this property as a string
-- Enter a language tag taken from the IANA subtag registry; for English use `en`
+- Enter a language tag taken from the IANA subtag registry; for English use `en`, for other language tags see [notes](author_09_notes_and_more_info#language-tags)
 
 ```
 <uwsinopia:default_literal xml:lang="en">Latin</uwsinopia:default_literal>
@@ -126,14 +127,18 @@ _The `default_iri` and `default_iri_label` elements are optional_
 
 Enter the default IRI as a value of attribute `@iri`.
 
+```
 <uwsinopia:default_uri iri="http://id.loc.gov/vocabulary/mscript/a"/>
+```
 
 #### `default_uri_label`
 
 - Enter the appropraite label for the default IRI
 - Enter a language tag taken from the IANA subtag registry; for English use `en`
 
+```
 <uwsinopia:default_uri_label xml:lang="en">Latin</uwsinopia:default_uri_label>
+```
 
 ## `lookup_pt`
 
@@ -177,8 +182,8 @@ Enter the default IRI as a value of attribute `@iri`.
 
 #### `lookup_default_iri_label`
 
-- Enter the appropraite label for the default IRI
-- Enter a language tag taken from the IANA subtag registry; for English use `en`
+- Enter the appropriate label for the default IRI
+- Enter a language tag taken from the IANA subtag registry; for English use `en`, for other language tags see [notes](author_09_notes_and_more_info#language-tags)
 
 ```
 <uwsinopia:lookup_default_iri_label xml:lang="en">Latin</uwsinopia:lookup_default_iri_label>

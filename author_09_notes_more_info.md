@@ -2,9 +2,9 @@
 > 🚧 DRAFT documentation - *please provide documentation feedback [here](https://github.com/uwlib-cams/sinopia_maps/issues/new?assignees=briesenberg07&labels=documentation&template=documentation.md&title=documentation+work+needed)*
 
 ### Language tags
-- `xml:lang` attribute values: RDF language tags will be pulled from `prop_set`s as-is, so lang tags should be taken from the [IANA Language Subtag Registry](https://www.iana.org/assignments/language-subtag-registry/language-subtag-registry)
+- `xml:lang` attribute values: RDF language tags will be pulled from property sets as-is, so lang tags should be taken from the [IANA Language Subtag Registry](https://www.iana.org/assignments/language-subtag-registry/language-subtag-registry)
   - For English-language text (for example, when providing) default literal values) use "`en`".
-  - For literal values without linguistic content (for example, when providing a default date or numeric value), use "`zxx`", or use the `language_suppressed` element (see [entering top-level property information](authoring_top_level_details) for more).
+  - For literal values without linguistic content (for example, when providing a default date or numeric value), use "`zxx`", or use the `language_suppressed` element (see [entering configuration information for a property](authoring_top_level_details) for more).
 
 ## Using Oxygen XML Editor
 
@@ -23,6 +23,6 @@ See [Content Completion Assistant in Text Mode](https://www.oxygenxml.com/doc/ve
 \* *UW staff: Contact [Benjamin Riesenberg](mailto:ries07@uw.edu) if you need assistance using content completion while editing*
 
 #### CTRL + SHIFT + T (for Windows) - run transformation scenario
-The Oxygen XML Editor project file in the map_storage repository provides some needed settings for transforming `prop_set` instances. When editing a `prop_set`, using this shortcut will run [001_localid_implementation_set.xsl](https://github.com/uwlib-cams/map_storage/blob/main/xsl/002_localid_implementation_set.xsl) [⚠️] and generating `@localid_implementation_set` attribute values, which are required to validate the instances.  
+The Oxygen XML Editor project file in the map_storage repository provides some needed settings for transforming `prop_set` instances. When editing a `prop_set`, using this shortcut will run [001_localid_implementation_set.xsl](https://github.com/uwlib-cams/map_storage/blob/main/xsl/002_localid_implementation_set.xsl) [⚠️] and generating `@localid_implementation_set` and `remark_url` attribute values, which are required to validate the instances.  
 
-⚠️ *IMPORTANT:* **SAVE CHANGES prior** *to running this transformation. Following the transformation, Oxygen XML Editor will notify you that the file has been changed, and ask if you want to reload the file content from disk. Select 'Yes' or hit ENTER. The* `@localid_implementation_set` *value will appear, but any unsaved changes will be lost.*
+⚠️ *IMPORTANT:* **SAVE CHANGES prior** *to running this transformation. Following the transformation, Oxygen XML Editor will notify you that the file has been changed, and ask if you want to reload the file content from disk. Select 'Yes' or hit ENTER. The `@localid_implementation_set` and `remark_url` values will appear, but any unsaved changes will be lost.*

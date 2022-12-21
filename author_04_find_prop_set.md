@@ -1,4 +1,4 @@
-# Selecting a `prop_set` instance or instances
+# Selecting a `prop_set` Instance or Instances
 > 🚧 DRAFT documentation - *please provide documentation feedback [here](https://github.com/uwlib-cams/sinopia_maps/issues/new?assignees=briesenberg07&labels=documentation&template=documentation.md&title=documentation+work+needed)*
 
 In order to author a resource template, you'll need to identify a property set or sets (`prop_set` XML instances) containing the properties you wish to use in your resource template. To create a resource template, you'll find each property you want to use to describe the [given class of resource](https://github.com/uwlib-cams/sinopia_maps/wiki/author_03_rt_ids#resource) in a map_storage > prop_set instance.

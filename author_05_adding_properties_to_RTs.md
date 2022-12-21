@@ -1,10 +1,10 @@
-# Adding properties from a prop_set to a resource template
+# Adding Properties From a `prop_set` to a Resource Template
 
 Once you have selected a property set (or sets) containing properties you want in your resource template, you need to add implementation sets to the properties you wish to use.
 
 ## Published property information which is reproduced in `prop_set` instances
 
-Each property within a `prop_set` will contain minimal, essential information about the property (see [more on property sets](https://github.com/uwlib-cams/sinopia_maps/wiki/author_04_find_prop_set#more-on-property-sets) )
+Each property within a `prop_set` will contain minimal, essential information about the property (see [more on property sets](https://github.com/uwlib-cams/sinopia_maps/wiki/author_04_find_prop_set#more-on-property-sets) ).
 
 ```
 <prop localid_prop="uwmaps_rdam_p30km_P30276_prop_d5e43">
@@ -21,9 +21,9 @@ Each property within a `prop_set` will contain minimal, essential information ab
 
 ## Configuring property templates for your resource template using the RT ID
 
-An implementation set is made up of configuration information for including the property in your resource template, and appears within a property's `prop` element.
+An implementation set is made up of configuration information for including the property in your resource template and appears within a property's `prop` element.
 
-The first step is to create an `implementation_set` element within a property's `prop` element, and mark this implementation for output to your template by entering the resource template's ID information.
+The first step is to create an `implementation_set` element within a property's `prop` element and mark this implementation for output to your template by entering the resource template's ID information.
 
 If you are using properties from multiple property sets, the ID information that is added to each property will ensure that all properties used, even from different property sets, will be output for that resource template.
 
@@ -56,7 +56,7 @@ The first step in implementing this property in your resource template is creati
 For details on how to use Oxygen autocomplete see [here](https://github.com/uwlib-cams/sinopia_maps/wiki/author_09_notes_more_info#using-oxygen-xml-editor).
 
 
-To use this property in your template enter each component of the RT ID in `implementation_set` child elements:
+To use this property in your template enter each component of the RT ID in the `implementation_set` child elements:
 ```
    <prop localid_prop="uwmaps_rdaw_p10kw_P10393_prop_d3e1766">
       <prop_iri iri="http://rdaregistry.info/Elements/w/P10393"/>
@@ -109,14 +109,13 @@ If a property already contains an implementation set but with a different config
             <uwsinopia:institution>WAU</uwsinopia:institution>
             <uwsinopia:resource>rdaWork</uwsinopia:resource>
             <uwsinopia:format>monograph</uwsinopia:format>
-            <uwsinopia:format>graphic</uwsinopia:format>
             <uwsinopia:user>CAMS</uwsinopia:user>
             <uwsinopia:form_order></uwsinopia:form_order>
          </uwsinopia:implementation_set>
          <uwsinopia:implementation_set localid_implementation_set="">
             <uwsinopia:institution>WAU</uwsinopia:institution>
             <uwsinopia:resource>rdaWork</uwsinopia:resource>
-            <uwsinopia:format>map</uwsinopia:format>
+            <uwsinopia:format>graphic</uwsinopia:format>
             <uwsinopia:user>CAMS</uwsinopia:user>
             <uwsinopia:form_order></uwsinopia:form_order>
          </uwsinopia:implementation_set>
@@ -131,4 +130,4 @@ Using Oxygen XML Editor allows you to run preset transformation scenarios to gen
 See [run transformation scenario](https://github.com/uwlib-cams/sinopia_maps/wiki/author_09_notes_more_info#ctrl--shift--t-for-windows---run-transformation-scenario) for instructions on doing this.
 
 ## *NEXT*
-...[entering top-level property information](author_06_top_level_prop_details)
+...[entering configuration information](author_06_top_level_prop_details)

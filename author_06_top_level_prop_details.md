@@ -1,12 +1,12 @@
-# Entering top-level information for the property in your resource template
+# Entering Configuration Information for a Property
 > 🚧 DRAFT documentation - *please provide documentation feedback [here](https://github.com/uwlib-cams/sinopia_maps/issues/new?assignees=briesenberg07&labels=documentation&template=documentation.md&title=documentation+work+needed)*
 
-The configuration info in the `sinopia` element tells `sinopia_map`'s transformation code to include that property in your resource template and provides the Sinopia platform more details about the property you are using.
+The configuration information in the `sinopia` element tells `sinopia_map`'s transformation code to include that property in your resource template and provides the Sinopia platform more details about the property you are using.
 
 ## Implementation info
 - Many configurations for property templates (PTs) in Sinopia are made independently of whether the PT will be set up for input of a literal, or for input of a URI manually, with a lookup, or with use of a nested resource template
 - Such configurations include whether the given property will be required or repeatable, where in the resource template (RT) it should appear (in `prop_set` instances, this is specified relatively, not absolutely), what the PT remark text and remark URI should be, and so on
-- The `prop_set` elements used to configure these settings are shown below, and further information about these is provided below in the section below
+- The `prop_set` elements used to configure these settings are shown below, and further information about these is provided in the section below
 ```
 <prop localid_prop="[value]">
    <prop_iri iri="[value]"/>
@@ -30,7 +30,7 @@ The configuration info in the `sinopia` element tells `sinopia_map`'s transforma
    </sinopia>
 </prop>
 ```
-**NOTE:** This XML snippet includes all possible child elements of `implementation_set` aside from those dependent on property template (PT) type; *configurations may not include all elements shown here*
+**NOTE:** This XML snippet includes all possible child elements of `implementation_set` aside from those dependent on property template (PT) type; *configurations may not include all elements shown here.*
 
 ## Entering configuration info
 
@@ -82,14 +82,14 @@ OPTION 2
 </uwsinopia:multiple_prop>
 ```
 ### Remark URL
-⚠️ *`remark_url` values are generated using Oxygen XML's transformation scenario,(see [here](https://github.com/uwlib-cams/sinopia_maps/wiki/author_05_adding_properties_to_RTs#generating-the-localid_implementation_set-and-remark_url))*
+⚠️ *`remark_url` values are generated using Oxygen XML's transformation scenario, (see [here](https://github.com/uwlib-cams/sinopia_maps/wiki/author_05_adding_properties_to_RTs#generating-the-localid_implementation_set-and-remark_url))*
 - Remark URLs will be added for all properties output to a given resource template
 - These values will be links to the property as it appears in the RDA Toolkit
 
 ### Enter a remark
 *`remark` values are optional*
 - Enter guidance text or other remark on the property template
-- Enter a language tag taken from the IANA subtag registry; for English use `en`
+- Enter a language tag taken from the IANA subtag registry; for English use `en`, for other language tags see [notes](author_09_notes_and_more_info#language-tags)
 - Remarks can be viewed by template users in the Linked Data Editor  
 
 ```

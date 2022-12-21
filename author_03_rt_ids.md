@@ -1,7 +1,7 @@
-# Resource template IDs
+# Resource Template IDs
 > 🚧 DRAFT documentation - *please provide documentation feedback [here](https://github.com/uwlib-cams/sinopia_maps/issues/new?assignees=briesenberg07&labels=documentation&template=documentation.md&title=documentation+work+needed)*
 
-The first step in authoring a Sinopia resource template is to add the resource template ID to [sinopia_maps.xml](https://github.com/uwlib-cams/sinopia_maps/blob/main/xml/sinopia_maps.xml).
+The first step in authoring a Sinopia resource template is to add the resource template ID to your local copy of [sinopia_maps.xml](https://github.com/uwlib-cams/sinopia_maps/blob/main/xml/sinopia_maps.xml).
 
 Each Sinopia resource template has an ID (RT ID). Sinopia resource templates are RDF resources of `rdf:type` `<http://sinopia.io/vocabulary/ResourceTemplate>`, and these IDs are part of the IRI for each resource.
 For resource templates created using this workflow, these RT IDs provide some information about the template, and are structured in Sinopia as follows:
