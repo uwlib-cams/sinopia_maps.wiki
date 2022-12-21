@@ -7,9 +7,9 @@ You'll need to clone the following repositories to author Sinopia RDF resource t
 - uwlib-cams/[map_storage](https://github.com/uwlib-cams/map_storage)
 - uwlib-cams/[sinopia_maps](https://github.com/uwlib-cams/sinopia_maps)
 
-[Cloning a repository](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository) means creating a local copy of the repository files on your computer. You'll work in this local copy and then sync between the two locations.
+Cloning a repository means creating a local copy of the repository files on your computer. You'll work in this local copy and then sync between the two locations.
 
-To clone a repository using Github Desktop, see [notes](author_09_notes_more_info#cloning-repositories)
+To clone a repository using Github Desktop, see [notes](author_09_notes_more_info#cloning-repositories).
 
 Both top-level repository directories must be stored at the same location in your file system. That is, they must both be placed in the same folder, at the same level in the file-system hierarchy:
 ```
