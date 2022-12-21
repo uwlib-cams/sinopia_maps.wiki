@@ -14,7 +14,7 @@ Once the implementation sets are complete for each property you want in your res
 
 To be able to push files to the Github, you will need to be a [contributor on the repositories](author_02_clone_repos#github-details).
 
-See [notes](author_09_notes_more_info#committing-and-pushing-files) for details on pushing files using GitHub Desktop. 
+See [notes](author_09_notes_more_info#using-github-desktop) for details on pushing files using GitHub Desktop. 
 
 ## Contact linked data team
 
