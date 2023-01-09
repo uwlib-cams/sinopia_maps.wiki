@@ -3,7 +3,7 @@
 
 ### Language tags
 - `xml:lang` attribute values: RDF language tags will be pulled from property sets as-is, so lang tags should be taken from the [IANA Language Subtag Registry](https://www.iana.org/assignments/language-subtag-registry/language-subtag-registry)
-  - For English-language text (for example, when providing) default literal values) use "`en`".
+  - For English-language text (for example, when providing default literal values) use "`en`".
   - For literal values without linguistic content (for example, when providing a default date or numeric value), use "`zxx`", or use the `language_suppressed` element (see [entering configuration information for a property](authoring_top_level_details) for more).
 
 ## Using GitHub Desktop

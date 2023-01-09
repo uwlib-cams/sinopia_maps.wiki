@@ -2,7 +2,7 @@
 > 🚧 DRAFT documentation - *please provide documentation feedback [here](https://github.com/uwlib-cams/sinopia_maps/issues/new?assignees=briesenberg07&labels=documentation&template=documentation.md&title=documentation+work+needed)*
 
 ## Required repositories and file storage
-You'll need to clone the following repositories to author Sinopia RDF resource templates
+You'll need to clone the following repositories to author Sinopia RDF resource templates:
 
 - uwlib-cams/[map_storage](https://github.com/uwlib-cams/map_storage)
 - uwlib-cams/[sinopia_maps](https://github.com/uwlib-cams/sinopia_maps)

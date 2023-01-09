@@ -133,8 +133,8 @@ Enter the default IRI as a value of attribute `@iri`.
 
 #### `default_uri_label`
 
-- Enter the appropraite label for the default IRI
-- Enter a language tag taken from the IANA subtag registry; for English use `en`
+- Enter the appropriate label for the default IRI
+- Enter a language tag taken from the IANA subtag registry; for English use `en`, for other language tags see [notes](author_09_notes_and_more_info#language-tags)
 
 ```
 <uwsinopia:default_uri_label xml:lang="en">Latin</uwsinopia:default_uri_label>

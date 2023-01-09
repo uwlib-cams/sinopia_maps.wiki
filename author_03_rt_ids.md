@@ -42,7 +42,7 @@ UWSINOPIA:[institution]:[resource]:[format]:[user]
 
 ### Format
 - A specific format which the template has been designed to describe
-- Examples include monographs (use `monograph`), maps, or electronic thesis or dissertations
+- Examples include monographs (use `monograph`), maps, or electronic theses or dissertations
 - RT ID > format may also be used to identify `standalone` templates, which when used for description will result in the minting and assignment of a new Sinopia IRI, or `nested` templates, which when used for description will result in the creation of statements on a blank node inside the standalone template from which the nested template is referenced
 - In some cases, this information may not be applicable (use `na`)
 - When authoring a template for a format not yet covered in [sinopia_maps.xml](https://github.com/uwlib-cams/sinopia_maps/blob/main/xml/sinopia_maps.xml), [request](https://github.com/uwlib-cams/sinopia_maps/issues/new?assignees=briesenberg07&labels=xsd&template=new-rt-id.md&title=new+RT+ID+-+requesting+schema+updates) that your new value for the RT ID > format be added to options in the schema

@@ -4,9 +4,9 @@
 The configuration information in the `sinopia` element tells `sinopia_map`'s transformation code to include that property in your resource template and provides the Sinopia platform more details about the property you are using.
 
 ## Implementation info
-- Many configurations for property templates (PTs) in Sinopia are made independently of whether the PT will be set up for input of a literal, or for input of a URI manually, with a lookup, or with use of a nested resource template
-- Such configurations include whether the given property will be required or repeatable, where in the resource template (RT) it should appear (in `prop_set` instances, this is specified relatively, not absolutely), what the PT remark text and remark URI should be, and so on
-- The `prop_set` elements used to configure these settings are shown below, and further information about these is provided in the section below
+- Many configurations for property templates (PTs) in Sinopia are made independently of whether the PT will be set up for input of a literal, or for input of a URI manually, with a lookup, or with use of a nested resource template.
+- Such configurations include whether the given property will be required or repeatable, where in the resource template (RT) it should appear (in `prop_set` instances, this is specified relatively, not absolutely), what the PT remark text and remark URI should be, and so on.
+- The `prop_set` elements used to configure these settings are shown below, and further information about these is provided in the section below.
 ```
 <prop localid_prop="[value]">
    <prop_iri iri="[value]"/>
