@@ -5,4 +5,4 @@
 
 For information about the prop_set-to-template workflow, see:
 - [Notes on the XSLT stylesheets used to generate RDF/XML resource templates from XML prop_set instances](manage_02_xslt)
-- An [overview of Python scripting to prepare and load RDF resource templates to Sinopia](manage_03_edit_and_load_RTs)
+- An [overview of Python scripting to prepare and load RDF resource templates to Sinopia](manage_03_output_publish_load)
