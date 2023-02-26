@@ -53,12 +53,12 @@ $ python3 py/001_output_publish_load.py
 8. If the property IRI is _not_ in hasPropertyUri_list, then this is the first instance of this property IRI within the resource template, meaning that it is either _not_ an example of case one or two, _or_ this is the first instance of the property IRI within case two. Either way, this element should remain and not be commented out. The IRI is added to hasPropertyUri_list so that if it appears again later in the resource template, it gets caught in step 7 and is then commented out.
 9. After all property templates have been iterated through, the edited resource template is written over the existing resource template file.
 
-##### `property_template_test()`
+#### `property_template_test()`
 - The function depends on the consistent formulation of node ID values for each property template node.
-  - `nodeID` values are generated in [001_03](https://github.com/uwlib-cams/sinopia_maps/blob/main/xsl/001_03_create_ordering.xsl) in [lines 39-50 and 53](https://github.com/uwlib-cams/sinopia_maps/blob/b437101816813d08c5e23b674e6dd8c3dd528359/xsl/001_03_create_ordering.xsl#L39-L53).
+  - `nodeID` values are generated in [001_03](https://github.com/uwlib-cams/sinopia_maps/blob/main/xsl/001_03_create_ordering.xsl) .
 
 1. Select value of `@rdf:nodeID` for current property template.
-2. Generate hypothetical value of the `@rdf:nodeID` for the property template for the current property IRI (see note).
+2. Generate hypothetical value of the `@rdf:nodeID` for the property template for the current property IRI.
 3. If the node ID for our current property template matches the hypothetical node ID, then the current property template is _the_ property template for the current property IRI. Therefore, this property IRI will not be commented out, and the function returns a value of `False`.
 4. Otherwise, the function looks for a different property template whose node ID matches our hypothetical ID.
 5. If there is no property template whose node ID matches our hypothetical ID, then there is no specific property template for the current property IRI. This confirms that the current property IRI does not fall into case one. This property IRI will not be commented out, and the function returns a value of `False`.
