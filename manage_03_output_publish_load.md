@@ -53,7 +53,7 @@ $ python3 py/001_output_publish_load.py
 8. If the property IRI is _not_ in hasPropertyUri_list, then this is the first instance of this property IRI within the resource template, meaning that it is either _not_ an example of case one or two, _or_ this is the first instance of the property IRI within case two. Either way, this element should remain and not be commented out. The IRI is added to hasPropertyUri_list so that if it appears again later in the resource template, it gets caught in step 7 and is then commented out.
 9. After all property templates have been iterated through, the edited resource template is written over the existing resource template file.
 
-#### `property_template_test()`
+### `property_template_test()`
 - The function depends on the consistent formulation of node ID values for each property template node.
   - `nodeID` values are generated in [001_03](https://github.com/uwlib-cams/sinopia_maps/blob/main/xsl/001_03_create_ordering.xsl) .
 
