@@ -11,4 +11,4 @@ Wiki files are organized using the following naming convention:
 \**Not sections in the sense of a file hierarchy; all wiki files exist in a single directory*
 
 ## Style guide
-- Generally, all headings and subheadings use sentence case (not title case)
+- Use sentence case, not title case, for all headings and subheadings
