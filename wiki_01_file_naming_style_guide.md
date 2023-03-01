@@ -6,7 +6,7 @@ Wiki files are organized using the following naming convention:
 ```
 1. `Section name`: As of writing there are three 'sections'\* in the wiki--author, manage, and wiki
 2. `NN`: Numbering indicating page order (01, 02, 03, ...)
-3: `brief_descriptive_phrase`: Provide some indication of wiki-page content at the end of the file name; separate multiple words with an underscore
+3. `brief_descriptive_phrase`: Provide some indication of wiki-page content at the end of the file name; separate multiple words with an underscore
 
 \**Not sections in the sense of a file hierarchy; all wiki files exist in a single directory*
 
