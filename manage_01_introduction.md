@@ -1,7 +1,8 @@
 # Managing Sinopia MAPs
 
 ## Validating sinopia_maps XML data
-- sinopia_maps.xml may be validated with sinopia_maps.xsd
+### `sinopia_maps.xml` instance
+- sinopia_maps.xsd
 
 ## For information about the prop_set-to-template workflow, see:
 - [Notes on the XSLT stylesheets used to generate RDF/XML resource templates from XML prop_set instances](manage_02_xslt)
