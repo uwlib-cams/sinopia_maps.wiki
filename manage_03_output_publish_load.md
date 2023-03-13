@@ -64,7 +64,7 @@ This will open a window on the lower half of the webpage.
 - Under 'Key' find the token that ends with '.accessToken' and copy the associated string under 'Value'.
 - This is the JWT, paste it into the terminal when the script prompts you for the Java web token.
 
-![finding jwt - copy access token](images/finding_jwt_002)
+![finding jwt - copy access token](images/finding_jwt_002.png)
 
 ### `fix_multi_props()`
 - Iterates through all resource templates in the top-level folder.
