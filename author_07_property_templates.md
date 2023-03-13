@@ -205,7 +205,7 @@ Enter the default IRI as a value of attribute `@iri`.
 
 Value of `rt_id` will be the ID for another Sinopia resource template.
 
-⚠️ Note: properties included in a nested resource template cannot be required. This may cause validation errors.
+⚠️ Note: properties included in a nested resource template cannot be required.
 ```
 <uwsinopia:nested_resource_pt>
     <uwsinopia:rt_id>UWSINOPIA:WAU:rdaAgent:na:CAMS</uwsinopia:rt_id>
