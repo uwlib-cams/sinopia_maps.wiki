@@ -38,33 +38,33 @@ $ python3 py/001_output_publish_load.py
 
 The script requires a few inputs from the user when run:
 
-  First you must confirm that:
+First you must confirm that:
 
-    - The terminal is open in the sinopia_maps top-level directory
-    - The Saxon processor .jar file is located in the your home (~) directory
+- The terminal is open in the sinopia_maps top-level directory
+- The Saxon processor .jar file is located in the your home (~) directory
 
-  Once this is confirmed, you will be prompted to enter:
+Once this is confirmed, you will be prompted to enter:
 
-    1. The name of the directory in your home folder where the Saxon HE .jar file is stored
-    2. The Saxon HE version number
-    3. Which Sinopia environment to load to
-    4. Your username for that Sinopia environment
-    5. The Java web token for the Sinopia environment you will load RTs to
+1. The name of the directory in your home folder where the Saxon HE .jar file is stored
+2. The Saxon HE version number
+3. Which Sinopia environment to load to
+4. Your username for that Sinopia environment
+5. The Java web token for the Sinopia environment you will load RTs to
 
-        To find the Java web token (JWT), navigate to the Sinopia environment's home page using Firefox.
+To find the Java web token (JWT), navigate to the Sinopia environment's home page using Firefox.
 
-        Right click on the webpage and select 'inspect'.
+Right click on the webpage and select 'inspect'.
 
-        [finding jwt - inspect webpage](images/finding_jwt_001.png)
+![finding jwt - inspect webpage](images/finding_jwt_001.png)
 
-        This will open a window on the lower half of the webpage.
+This will open a window on the lower half of the webpage.
 
-        - Along the top menu of this window, navigate to 'Storage'.
-        - Along the left side menu open the dropdown 'Local Storage' and then select the website.
-        - Under 'Key' find the token that ends with '.accessToken' and copy the associated string under 'Value'.
-        - This is the JWT, paste it into the terminal when the script prompts you for the Java web token.
+- Along the top menu of this window, navigate to 'Storage'.
+- Along the left side menu open the dropdown 'Local Storage' and then select the website.
+- Under 'Key' find the token that ends with '.accessToken' and copy the associated string under 'Value'.
+- This is the JWT, paste it into the terminal when the script prompts you for the Java web token.
 
-        [finding jwt - copy access token](images/finding_jwt_002)
+![finding jwt - copy access token](images/finding_jwt_002)
 
 ### `fix_multi_props()`
 - Iterates through all resource templates in the top-level folder.
