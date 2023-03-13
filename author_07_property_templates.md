@@ -191,6 +191,8 @@ Enter the default IRI as a value of attribute `@iri`.
 
 ## `nested_resource_pt`
 
+⛔ _Nested resources are not currently being used in our resource templates. Sinopia uses blank nodes to create nested resources and it is our understanding that well-formed RDA does not support the use of blank nodes._
+
 ```
 <uwsinopia:nested_resource_pt>
     <uwsinopia:rt_id>[value]</uwsinopia:rt_id>
@@ -198,7 +200,6 @@ Enter the default IRI as a value of attribute `@iri`.
 ```
 
 ### Enter nested resource information
-⛔ _Nested resources are not currently being used in our resource templates. Sinopia uses blank nodes to create nested resources and it is our understanding that well-formed RDA does not support the use of blank nodes._
 
 ⚠️ _Requires at least one instance of the `rt_id` element._
 
