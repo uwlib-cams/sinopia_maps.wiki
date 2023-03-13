@@ -61,7 +61,7 @@ This will open a window on the lower half of the webpage.
 
 - Along the top menu of this window, navigate to 'Storage'.
 - Along the left side menu open the dropdown 'Local Storage' and then select the website.
-- Under 'Key' find the token that ends with '.accessToken' and copy the associated string under 'Value'.
+- Under 'Key' find the token that ends with '.accessToken' and copy the associated string under 'Value' (highlighted in green).
 - This is the JWT, paste it into the terminal when the script prompts you for the Java web token.
 
 ![finding jwt - copy access token](images/finding_jwt_002.png)
