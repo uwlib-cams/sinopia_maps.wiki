@@ -198,12 +198,13 @@ Enter the default IRI as a value of attribute `@iri`.
 ```
 
 ### Enter nested resource information
-⚠️ _Nested resources are not currently being used in our resource templates. Sinopia uses blank nodes to create nested resources and it is our understanding the well-formed RDA does not support the use of blank nodes._
+⛔ _Nested resources are not currently being used in our resource templates. Sinopia uses blank nodes to create nested resources and it is our understanding the well-formed RDA does not support the use of blank nodes._
 
 ⚠️ _Requires at least one instance of the `rt_id` element._
 
 Value of `rt_id` will be the ID for another Sinopia resource template.
-⚠️ _Note: properties included in a nested resource template can not be required. This may cause validation errors._
+
+⚠️ Note: properties included in a nested resource template can not be required. This may cause validation errors.
 ```
 <uwsinopia:nested_resource_pt>
     <uwsinopia:rt_id>UWSINOPIA:WAU:rdaAgent:na:CAMS</uwsinopia:rt_id>
