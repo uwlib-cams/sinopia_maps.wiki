@@ -7,7 +7,7 @@ This property set or sets will be the file(s) that you edit as you select proper
 For more on the design of property sets, see [below](#more-on-property-sets). To request that properties from additional vocabularies or ontologies be made available for output to Sinopia resource templates, submit an issue request [here](https://github.com/uwlib-cams/map_storage/issues/new?assignees=briesenberg07&labels=add+prop+set&template=add-prop-set.md&title=Requesting+additional+prop_set%28s%29).
 
 ## Overview of prop_set instances
-An overview of the RDA properties in each file is available [here](https://uwlib-cams.github.io/map_storage/html/RDA_hierarchy.html)
+> ℹ️ See [this overview](https://uwlib-cams.github.io/map_storage/html/RDA_hierarchy.html) of canonical RDA/RDF properties
 
 - [prop_set_rdaa_p50k.xml](https://github.com/uwlib-cams/map_storage/blob/main/prop_set_rdaa_p50k.xml)
   - For use describing RDA agents
