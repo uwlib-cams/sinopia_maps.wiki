@@ -1,6 +1,9 @@
 # sinopia_maps
 > 🚧 DRAFT documentation - *please provide documentation feedback [here](https://github.com/uwlib-cams/sinopia_maps/issues/new?assignees=briesenberg07&labels=documentation&template=documentation.md&title=documentation+work+needed)*
 
+## Resource Description and Access (RDA) metadata application profiles
+*Human-readable metadata application profiles are available at [uwlib-cams.github.io/sinopia_maps/](https://uwlib-cams.github.io/sinopia_maps/).*
+
 ## Authoring Sinopia RDF Resource Templates
 - [Introduction](author_01_introduction)
 - [Cloning and working with GitHub repositories](author_02_clone_repos)
