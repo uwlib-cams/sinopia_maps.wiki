@@ -65,7 +65,7 @@ Before it can appear in a resource template, each resource-template ID (RT ID) m
         <rt>
             <institution>WAU</institution>
             <resource>rdaWork</resource>
-            <format>monograph</format>
+            <format>printMonograph</format>
             <user>CAMS</user>
             <author>UW CAMS - ries07@uw.edu</author>
         </rt>
@@ -89,6 +89,28 @@ To add your RT ID to `sinopia_maps.xml`, you will need to create and fill in a n
 For details on how to use Oxygen autocomplete see [here](https://github.com/uwlib-cams/sinopia_maps/wiki/author_09_notes_more_info#using-oxygen-xml-editor).
 
 Each component of a resource-template ID (RT ID) will also need to be added many times to the `prop_set` instances from which your resource template draws properties for use.
+
+## Adding a remark on the resource template in sinopia_maps.xml
+
+Sinopia also allows for the addition of a remark on the resource template itself. This text can be used to provide a brief guiding statement on use of the template. To add a resource-template remark, use the `<rt_remark>` element as in the example below:
+
+```
+<sinopia_maps xmlns="https://uwlib-cams.github.io/sinopia_maps/xsd/"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="https://uwlib-cams.github.io/sinopia_maps/xsd/ https://uwlib-cams.github.io/sinopia_maps/xsd/sinopia_maps.xsd">
+    <rts>
+        <rt>
+            <institution>WAU</institution>
+            <resource>rdaWork</resource>
+            <format>printMonograph</format>
+            <user>CAMS</user>
+            <author>UW CAMS - ries07@uw.edu</author>
+            <rt_remark xml:lang="en">Use this template to describe work entities for the print monograph format.</rt_remark>
+        </rt>
+        [...]
+    </rts>
+</sinopia_maps>
+```
 
 <a id="user-content-note" class="anchor" href="#note"/>
 
