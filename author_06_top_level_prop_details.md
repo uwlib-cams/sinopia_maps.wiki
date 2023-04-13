@@ -19,6 +19,7 @@ The configuration information in the `sinopia` element tells `sinopia_map`'s tra
          <uwsinopia:format>[value]</uwsinopia:format>
          <uwsinopia:user>[value]</uwsinopia:user>
          <uwsinopia:form_order>[value]</uwsinopia:form_order>
+         <uwsinopia:alt_pt_label xml:lang="[lang tag]">[value]</uwsinopia:alt_pt_label>
          <uwsinopia:multiple_prop>[value]</uwsinopia:multiple_prop>
          <uwsinopia:remark_url iri="[value]"/>
          <uwsinopia:remark xml:lang="[value]">[value]</uwsinopia:remark>
@@ -56,6 +57,11 @@ The configuration information in the `sinopia` element tells `sinopia_map`'s tra
 - Enter a form order value as a decimal [between 0.0 and 1.0](https://github.com/uwlib-cams/sinopia_maps/blob/bb4770684a1326a8aac532bbb660237a6f5d4297/xsd/uwsinopia.xsd#L90-L93)
 - Smaller numbers appear closer to the top of a resource template, larger numbers closer to the bottom
 - You may use as many decimal places as needed; this allows some granularity in ordering properties in an RT
+
+### Enter an alternate property-template label if applicable
+*The `alt_pt_label` element is optional*
+
+You can enter an alternate property-template label if desired, for example, for property templates with many property options (see **multiple-property information** just below) where the `<prop_label>` value isn't sufficiently descriptive.
 
 ### Enter multiple-property information if applicable
 *The `multiple_prop` element and child elements are optional*
