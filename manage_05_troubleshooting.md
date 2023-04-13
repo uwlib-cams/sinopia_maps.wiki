@@ -20,4 +20,4 @@ First [check that you have all the correct dependencies](manage_03_output_publis
  This can have a few causes:
   - Double-check that you are [getting the JWT from the correct place](manage_03_output_publish_load#finding-the-java-web-token)
   - Check that you are getting the JWT from the correct Sinopia environment
-  - Refresh the web page and get the new JWT
+  - Refresh the web page before copying the JWT
