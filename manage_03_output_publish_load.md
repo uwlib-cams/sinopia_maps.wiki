@@ -49,9 +49,11 @@ Once this is confirmed, you will be prompted to enter:
 2. The Saxon HE version number
 3. Which Sinopia environment to load to
 4. Your username for that Sinopia environment
-5. The Java web token for the Sinopia environment you will load RTs to
+5. The Java Web Token for the Sinopia environment you will load RTs to
 
-To find the Java web token (JWT), navigate to the Sinopia environment's home page using Firefox.
+#### Finding the Java Web token
+
+Navigate to the Sinopia environment's home page using Firefox.
 
 Right click on the webpage and select 'inspect'.
 
@@ -65,6 +67,8 @@ This will open a window on the lower half of the webpage.
 - This is the JWT, paste it into the terminal when the script prompts you for the Java web token.
 
 ![finding jwt - copy access token](images/finding_jwt_002.png)
+
+## outline of script
 
 ### `fix_multi_props()`
 - Iterates through all resource templates in the top-level folder.
