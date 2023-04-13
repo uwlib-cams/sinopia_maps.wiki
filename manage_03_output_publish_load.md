@@ -112,3 +112,5 @@ This will open a window on the lower half of the webpage.
 - [RDFLib](https://rdflib.readthedocs.io/en/stable/)
 - [Requests library](https://requests.readthedocs.io/en/latest/)
 - [Textwrap module](https://docs.python.org/3/library/textwrap.html)
+
+*For common issues you may encounter running the code see [manage_05_troubleshooting](manage_05_troubleshooting)*
