@@ -6,15 +6,15 @@
 
 First [check that you have all the correct dependencies](manage_03_output_publish_load#Requirements)
 
-#### :bangbang: Error: Could not find or load main class net.sf.saxon.Transform :bangbang:
+*:warning: Error: Could not find or load main class net.sf.saxon.Transform*
 
  [Ensure that Saxon is set up correctly](manage_03_output_publish_load#Requirements)
 
-#### :bangbang: Source file does not exist :bangbang:
+*:warning: Source file does not exist*
 
  Ensure that you are running the script from the sinopia_maps top-level folder
 
-#### :bangbang: Status code 409 :bangbang:
+*:warning: Status code 409*
 
  This status code indicates an unauthorized POST request.
  This can have a few causes:
