@@ -2,15 +2,15 @@
 
 ## This is done with [001_output_publish_load.py](https://github.com/uwlib-cams/sinopia_maps/blob/main/py/001_output_publish_load.py)
 This script:
-- Uses XSLT to retrieve [prop_set information](https://github.com/uwlib-cams/map_storage) and output RDF/XML Sinopia resource templates
+- Uses XSLT to retrieve [prop_set information](https://github.com/uwlib-cams/map_storage) from [map_storage](https://uwlib-cams.github.io/map_storage/) and output RDF/XML resource templates
 - Gets rid of repeating property IRIs within each RDF/XML resource template
 - Publishes HTML versions of resource templates at [https://uwlib-cams.github.io/sinopia_maps/](https://uwlib-cams.github.io/sinopia_maps/)
 - Serializes JSON-LD versions of each RT from the RDF/XML
-- Processes RDF resource templates and loads to Sinopia, Sinopia Stage, or Sinopia Development
+- Loads resource templates to Sinopia, Sinopia Stage, or Sinopia Development
 
-For more information on how this script works, see [details on 001_output_publish_load.py](#Details-on-001_output_publish_loadpy)
+For more information on how this script works, see [details on 001_output_publish_load.py](#Details-on-001_output_publish_loadpy).
 
-### Requirements
+## Requirements
 - [`lxml.etree`](https://lxml.de/installation.html#installation)
   - `$ pip3 install lxml`
 - [RDFLib](https://rdflib.readthedocs.io/en/stable/gettingstarted.html)
@@ -33,7 +33,7 @@ Analysis time: 201.4221 milliseconds
 Memory used: 11Mb
 ```
 
-### Running the script
+## Running the script
 &#x1F6A7;&#x1F6A7;&#x1F6A7;
 Run the script from the sinopia_maps top-level folder
 ```
@@ -55,7 +55,7 @@ Once this is confirmed, you will be prompted to enter:
 4. Your username for that Sinopia environment
 5. The Java Web Token for the Sinopia environment you will load RTs to
 
-#### Finding the Java Web token
+### Finding the Java Web token
 
 Navigate to the Sinopia environment's home page using Firefox.
 
@@ -151,7 +151,7 @@ These are published at [https://uwlib-cams.github.io/sinopia_maps/](https://uwli
 - These JSON-LD files are then read as strings and Sinopia admin metadata is added to each string.
 - This JSON-LD content with Sinopia admin metadata is posted to the Sinopia environment and returns a status code.
 
-#### Status codes: 
+#### Status codes:
 https://www.rfc-editor.org/rfc/rfc9110.html#name-overview-of-status-codes
 _2xx SUCCESSFUL_
 	200 = OK, request has succeeded
