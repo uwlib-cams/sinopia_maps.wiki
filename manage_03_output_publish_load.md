@@ -2,7 +2,7 @@
 
 ## This is done with [001_output_publish_load.py](https://github.com/uwlib-cams/sinopia_maps/blob/main/py/001_output_publish_load.py)
 This script:
-- Uses XSLT to retrieve [prop_set information](https://github.com/uwlib-cams/map_storage) from [map_storage](https://uwlib-cams.github.io/map_storage/) and output RDF/XML resource templates
+- Uses XSLT to retrieve [prop_set information](https://github.com/uwlib-cams/map_storage) from [map_storage](https://github.com/uwlib-cams/sinopia_maps) and output RDF/XML resource templates
 - Gets rid of repeating property IRIs within each RDF/XML resource template
 - Publishes HTML versions of resource templates at [https://uwlib-cams.github.io/sinopia_maps/](https://uwlib-cams.github.io/sinopia_maps/)
 - Serializes JSON-LD versions of each RT from the RDF/XML
