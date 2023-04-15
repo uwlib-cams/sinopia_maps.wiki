@@ -154,9 +154,7 @@ These are published at [https://uwlib-cams.github.io/sinopia_maps/](https://uwli
 - These JSON-LD files are then read as strings and Sinopia admin metadata is added to each string.
 - This JSON-LD content with Sinopia admin metadata is posted to the Sinopia environment and returns a status code.
 
-#### *Status codes:*
-
-https://www.rfc-editor.org/rfc/rfc9110.html#name-overview-of-status-codes
+### *[Status codes:](https://www.rfc-editor.org/rfc/rfc9110.html#name-overview-of-status-codes)*
 
 _2xx SUCCESSFUL_
 
@@ -171,7 +169,7 @@ _4xx CLIENT ERROR_
   `400` = Bad Request
 
   `401` = Unauthorized
-  
+
   `404` = Not Found
 
 
