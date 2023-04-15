@@ -154,18 +154,18 @@ These are published at [https://uwlib-cams.github.io/sinopia_maps/](https://uwli
 - These JSON-LD files are then read as strings and Sinopia admin metadata is added to each string.
 - This JSON-LD content with Sinopia admin metadata is posted to the Sinopia environment and returns a status code.
 
-#### Status codes:
+#### *Status codes:*
 
 https://www.rfc-editor.org/rfc/rfc9110.html#name-overview-of-status-codes
 
 _2xx SUCCESSFUL_
-	`200` = OK, request has succeeded
-	`201` = Created, request has been fulfilled and has resulted in one or more new resources being created
-	`204` = No Content success (deleted)
+  `200` = OK, request has succeeded
+  `201` = Created, request has been fulfilled and has resulted in one or more new resources being created
+  `204` = No Content success (deleted)
 _4xx CLIENT ERROR_
-	`400` = Bad Request
-	`401` = Unauthorized
-	`404` = Not Found
+  `400` = Bad Request
+  `401` = Unauthorized
+  `404` = Not Found
 
 
 *For common issues you may encounter running the code see [manage_05_troubleshooting](manage_05_troubleshooting#001_output_publish_loadpy)*
