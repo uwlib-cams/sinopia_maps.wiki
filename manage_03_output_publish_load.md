@@ -92,7 +92,7 @@ remove it.
 
 This ensures that a property IRI only appears one time within a resource template and if it appears in other property templates, it only appears once within each property template as a comment. This is done using two functions: `fix_multi_props()` and `property_template_test()`.
 
-#### `fix_multi_props()`
+### `fix_multi_props()`
 
 Given a file, this function:
 - Iterates through all properties in the RT file
