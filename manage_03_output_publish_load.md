@@ -86,25 +86,25 @@ one time in each resource template. If a property IRI appears as value of
 `sinopia:hasPropertyUri` more than once in an RT, the post-processing needs to
 remove it.
 
-- if the value of the `sinopia:hasPropertyUri` subelement matches the `rdf:Description` element's `rdf:nodeID` attribute value, this property IRI must remain. If it appears multiple times within the same element, the other instances are deleted.
-- if the value of the `sinopia:hasPropertyUri` subelement already appears elsewhere in the RT, this subelement gets commented out.
-- if the value of `sinopia:hasPropertyUri` already appears within this `rdf:Description` element, the other instances of the subelement are deleted.
+- If the value of the `sinopia:hasPropertyUri` subelement matches the `rdf:Description` element's `rdf:nodeID` attribute value, this property IRI must remain. If it appears multiple times within the same element, the other instances are deleted
+- If the value of the `sinopia:hasPropertyUri` subelement already appears elsewhere in the RT, this subelement gets commented out
+- If the value of `sinopia:hasPropertyUri` already appears within this `rdf:Description` element, the other instances of the subelement are deleted
 
 This ensures that a property IRI only appears one time within a resource template and if it appears in other property templates, it only appears once within each property template as a comment. This is done using two functions: `fix_multi_props()` and `property_template_test()`.
 
 #### `fix_multi_props()`
 
 Given a file, this function:
-- Iterates through all properties in the RT file.
-- Finds instances where an RDA property is referenced in multiple property templates.
-  - If there is a property template specifically for that RDA property, that instance of the property will be given priority.
-  - Otherwise, the first instance of that property within the resource template will be given priority.
-- Comments out every duplicate RDA property that has not been given priority according to the above rules.
+- Iterates through all properties in the RT file
+- Finds instances where an RDA property is referenced in multiple property templates
+  - If there is a property template specifically for that RDA property, that instance of the property will be given priority
+  - Otherwise, the first instance of that property within the resource template will be given priority
+- Comments out every duplicate RDA property that has not been given priority according to the above rules
 
 This function:
-1. Loads the resource template as an LXML tree.
-2. Iterates through each property template in the resource template.
-3. Iterates through each `sinopia:hasPropertyUri` subelement in each property template.
+1. Loads the resource template as an LXML tree
+2. Iterates through each property template in the resource template
+3. Iterates through each `sinopia:hasPropertyUri` subelement in each property template
 4. If there is only one `sinopia:hasPropertyUri` subelement, this is _the_ property template for the given property IRI, and should stay as is.
 Else, if the property template has more than one `sinopia:hasPropertyUri` subelement, it passes the root element (`rdf:RDF`), current property template node (`rdf:Description`), and current property IRI to the function `property_template_test()`.
 It also passes two lists of `sinopia:hasPropertyUri` subelements.
@@ -119,14 +119,14 @@ It also passes two lists of `sinopia:hasPropertyUri` subelements.
 ### `property_template_test()`
 
 This function:
-- determines whether a `sinopia:hasPropertyUri` subelement needs to be commented out or deleted.
-- requires the root element of the LXML tree, the current property template node, the current property IRI, `used_propUri_list`, and `pt_used_propUri_list`.
+- determines whether a `sinopia:hasPropertyUri` subelement needs to be commented out or deleted
+- requires the root element of the LXML tree, the current property template node, the current property IRI, `used_propUri_list`, and `pt_used_propUri_list`
 - depends on the consistent formulation of node ID values for each property template node.
-  - `nodeID` values are generated in [001_03](https://github.com/uwlib-cams/sinopia_maps/blob/main/xsl/001_03_create_ordering.xsl).
+  - `nodeID` values are generated in [001_03](https://github.com/uwlib-cams/sinopia_maps/blob/main/xsl/001_03_create_ordering.xsl)
 
 This function:
-1. Selects the value of `rdf:nodeID` for the current property template.
-2. Generates the hypothetical value of the `rdf:nodeID` for the property template based on the current property IRI from `sinopia:hasPropertyUri`.
+1. Selects the value of `rdf:nodeID` for the current property template
+2. Generates the hypothetical value of the `rdf:nodeID` for the property template based on the current property IRI from `sinopia:hasPropertyUri`
 3. If the node ID for our current property template matches the hypothetical node ID, then the current property template is _the_ property template for the current property IRI. Therefore, this property IRI will not be commented out, and the function returns a value of `False` in `action[0]`.
 4. Otherwise, the function looks for a different property template whose node ID matches our hypothetical ID.
   - If there is no property template whose node ID matches our hypothetical ID, then there is no specific property template for the current property IRI. This confirms that the current property IRI does not match the `rdf:nodeID` of a different property template. This property IRI will not be commented out, and the function returns a value of `False` in `action[0]`.
@@ -154,13 +154,13 @@ These are published at [https://uwlib-cams.github.io/sinopia_maps/](https://uwli
 #### Status codes:
 https://www.rfc-editor.org/rfc/rfc9110.html#name-overview-of-status-codes
 _2xx SUCCESSFUL_
-	200 = OK, request has succeeded
-	201 = Created, request has been fulfilled and has resulted in one or more new resources being created
-	204 = No Content success (deleted)
+	`200` = OK, request has succeeded
+	`201` = Created, request has been fulfilled and has resulted in one or more new resources being created
+	`204` = No Content success (deleted)
 _4xx CLIENT ERROR_
-	# 400 = Bad Request
-	# 401 = Unauthorized
-	# 404 = Not Found
+	`400` = Bad Request
+	`401` = Unauthorized
+	`404` = Not Found
 
 
 *For common issues you may encounter running the code see [manage_05_troubleshooting](manage_05_troubleshooting#001_output_publish_loadpy)*
