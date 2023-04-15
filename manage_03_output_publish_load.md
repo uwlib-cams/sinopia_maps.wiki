@@ -136,7 +136,9 @@ This function:
 6. If the property IRI already exists in `used_propUri_list`, this property IRI has already appeared within this resource template. This property IRI will be commented out, and the function returns a value of `True` in `action[0]`
 
 
+
 There are also instances where duplicate `rdf:Description` elements appear that only contain an `rdfs:label` subelement. These are delete using the function `fix_duplicate_triples()`.
+
 
 
 ### Outputting RDF/XML resource templates
