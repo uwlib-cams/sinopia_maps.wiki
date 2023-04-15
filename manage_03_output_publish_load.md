@@ -159,12 +159,19 @@ These are published at [https://uwlib-cams.github.io/sinopia_maps/](https://uwli
 https://www.rfc-editor.org/rfc/rfc9110.html#name-overview-of-status-codes
 
 _2xx SUCCESSFUL_
+
   `200` = OK, request has succeeded
+
   `201` = Created, request has been fulfilled and has resulted in one or more new resources being created
+
   `204` = No Content success (deleted)
+
 _4xx CLIENT ERROR_
+
   `400` = Bad Request
+
   `401` = Unauthorized
+  
   `404` = Not Found
 
 
