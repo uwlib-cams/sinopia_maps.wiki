@@ -86,9 +86,9 @@ one time in each resource template. If a property IRI appears as value of
 `sinopia:hasPropertyUri` more than once in an RT, the post-processing needs to
 remove it.
 
-- If the value of the `sinopia:hasPropertyUri` subelement matches the `rdf:Description` element's `rdf:nodeID` attribute value, this property IRI must remain. If it appears multiple times within the same element, the other instances are deleted
-- If the value of the `sinopia:hasPropertyUri` subelement already appears elsewhere in the RT, this subelement gets commented out
-- If the value of `sinopia:hasPropertyUri` already appears within this `rdf:Description` element, the other instances of the subelement are deleted
+- If the value of the `sinopia:hasPropertyUri` subelement matches the `rdf:Description` element's `rdf:nodeID` attribute value, this property IRI must remain. If it appears multiple times within the same element, the other instances are deleted.
+- If the value of the `sinopia:hasPropertyUri` subelement already appears elsewhere in the RT, this subelement gets commented out.
+- If the value of `sinopia:hasPropertyUri` already appears within this `rdf:Description` element, the other instances of the subelement are deleted.
 
 This ensures that a property IRI only appears one time within a resource template and if it appears in other property templates, it only appears once within each property template as a comment. This is done using two functions: `fix_multi_props()` and `property_template_test()`.
 
@@ -97,8 +97,8 @@ This ensures that a property IRI only appears one time within a resource templat
 Given a file, this function:
 - Iterates through all properties in the RT file
 - Finds instances where an RDA property is referenced in multiple property templates
-  - If there is a property template specifically for that RDA property, that instance of the property will be given priority
-  - Otherwise, the first instance of that property within the resource template will be given priority
+  - If there is a property template specifically for that RDA property, that instance of the property will be given priority.
+  - Otherwise, the first instance of that property within the resource template will be given priority.
 - Comments out every duplicate RDA property that has not been given priority according to the above rules
 
 This function:
