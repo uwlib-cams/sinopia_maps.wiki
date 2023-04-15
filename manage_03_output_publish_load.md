@@ -88,7 +88,7 @@ remove it.
 
 - If the value of the `sinopia:hasPropertyUri` subelement matches the `rdf:Description` element's `rdf:nodeID` attribute value, this property IRI must remain. If it appears multiple times within the same element, the other instances are deleted.
 - If the value of the `sinopia:hasPropertyUri` subelement already appears elsewhere in the RT, this subelement gets commented out.
-- If the value of `sinopia:hasPropertyUri` already appears within this `rdf:Description` element, the other instances of the subelement are deleted.
+- If the value of `sinopia:hasPropertyUri` already appears within this `rdf:Description` element, commented or not, the other instances of the subelement are deleted.
 
 This ensures that a property IRI only appears one time within a resource template and if it appears in other property templates, it only appears once within each property template as a comment. This is done using two functions: `fix_multi_props()` and `property_template_test()`.
 
@@ -108,11 +108,11 @@ This function:
 4. If there is only one `sinopia:hasPropertyUri` subelement, this is _the_ property template for the given property IRI, and should stay as is.
 Else, if the property template has more than one `sinopia:hasPropertyUri` subelement, it passes the root element (`rdf:RDF`), current property template node (`rdf:Description`), and current property IRI to the function `property_template_test()`.
 It also passes two lists of `sinopia:hasPropertyUri` subelements.
-  - `used_propUri_list` stores all property IRIs within the resource template that were not commented out as this function iterates through every property template.
-  - `pt_used_propUri_list` stores all property IRIs, commented and uncommented, that were not deleted as this function iterates through every `sinopia:hasPropertyUri` within the current property template.
+    - `used_propUri_list` stores all property IRIs within the resource template that were not commented out as this function iterates through every property template.
+    - `pt_used_propUri_list` stores all property IRIs, commented and uncommented, that were not deleted as this function iterates through every `sinopia:hasPropertyUri` within the current property template.
 5. `property_template_test()` returns the array `action[]` with two values. `action[0]` indicates whether a property IRI should be commented out. `action[1]` indicates whether a property IRI should be deleted.
-  - if `action[1] = True`, `property_template_test()` has determined that this property IRI already appears within the property template, either as a subelement or as a comment, and therefore the current property IRI should be deleted.
-  - if `action[0] = True`, `property_template_test()` has determined that this property IRI already appears elsewhere within the resource template, and the current property IRI should therefore be commented out. An LXML comment object is created, the old element is deleted, and the comment is inserted in the same place the old element used to be.
+    - if `action[1] = True`, `property_template_test()` has determined that this property IRI already appears within the property template, either as a subelement or as a comment, and therefore the current property IRI should be deleted.
+    - if `action[0] = True`, `property_template_test()` has determined that this property IRI already appears elsewhere within the resource template, and the current property IRI should therefore be commented out. An LXML comment object is created, the old element is deleted, and the comment is inserted in the same place the old element used to be.
 6. Otherwise if `property_template_test()` returns a value of `False` for both `action[0]` and `action[1]`, it means that this is _the_ property template for the given property IRI (and therefore nothing needs to be commented out here).
 9. After all property templates have been iterated through, the edited resource template is written over the existing resource template file.
 
@@ -129,8 +129,8 @@ This function:
 2. Generates the hypothetical value of the `rdf:nodeID` for the property template based on the current property IRI from `sinopia:hasPropertyUri`
 3. If the node ID for our current property template matches the hypothetical node ID, then the current property template is _the_ property template for the current property IRI. Therefore, this property IRI will not be commented out, and the function returns a value of `False` in `action[0]`.
 4. Otherwise, the function looks for a different property template whose node ID matches our hypothetical ID.
-  - If there is no property template whose node ID matches our hypothetical ID, then there is no specific property template for the current property IRI. This confirms that the current property IRI does not match the `rdf:nodeID` of a different property template. This property IRI will not be commented out, and the function returns a value of `False` in `action[0]`.
-  - Otherwise, there _is_ a property template for the current property IRI elsewhere in the property template, meaning that the current property IRI should be commented out, and the function returns a value of `True` in `action[0]`.
+    - If there is no property template whose node ID matches our hypothetical ID, then there is no specific property template for the current property IRI. This confirms that the current property IRI does not match the `rdf:nodeID` of a different property template. This property IRI will not be commented out, and the function returns a value of `False` in `action[0]`.
+    - Otherwise, there _is_ a property template for the current property IRI elsewhere in the property template, meaning that the current property IRI should be commented out, and the function returns a value of `True` in `action[0]`.
 5. If the property IRI already exists in `pt_used_propUri_list`, this property IRI has already appeared, commented or uncommented, within this property template. This property IRI will be deleted, and the function returns a value of `True` in `action[1]`
 6. If the property IRI already exists in `used_propUri_list`, this property IRI has already appeared within this resource template. This property IRI will be commented out, and the function returns a value of `True` in `action[0]`
 
