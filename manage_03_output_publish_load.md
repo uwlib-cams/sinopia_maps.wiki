@@ -121,7 +121,7 @@ It also passes two lists of `sinopia:hasPropertyUri` subelements.
 This function:
 - determines whether a `sinopia:hasPropertyUri` subelement needs to be commented out or deleted
 - requires the root element of the LXML tree, the current property template node, the current property IRI, `used_propUri_list`, and `pt_used_propUri_list`
-- depends on the consistent formulation of node ID values for each property template node.
+- depends on the consistent formulation of node ID values for each property template node
   - `nodeID` values are generated in [001_03](https://github.com/uwlib-cams/sinopia_maps/blob/main/xsl/001_03_create_ordering.xsl)
 - returns the array `action[comment, delete]` with `True` or `False` in each value
 
@@ -134,6 +134,7 @@ This function:
     - Otherwise, there _is_ a property template for the current property IRI elsewhere in the property template, meaning that the current property IRI should be commented out, and the function returns a value of `True` in `action[0]`.
 5. If the property IRI already exists in `pt_used_propUri_list`, this property IRI has already appeared, commented or uncommented, within this property template. This property IRI will be deleted, and the function returns a value of `True` in `action[1]`
 6. If the property IRI already exists in `used_propUri_list`, this property IRI has already appeared within this resource template. This property IRI will be commented out, and the function returns a value of `True` in `action[0]`
+
 
 There are also instances where duplicate `rdf:Description` elements appear that only contain an `rdfs:label` subelement. These are delete using the function `fix_duplicate_triples()`.
 
@@ -148,12 +149,14 @@ These are published at [https://uwlib-cams.github.io/sinopia_maps/](https://uwli
 
 - The RDFLib library is used to create a graph of RDF triples from the RDF/XML RT files.
 - The IRIs within the triples are corrected to match the Sinopia platform that the RTs are being uploaded to.
-- The corrected graph is serialized as JSON-LD and saved to the top-level of [sinopia_maps](https://uwlib-cams.github.io/sinopia_maps/).
+- The corrected graph is serialized as JSON-LD and saved to the top-level of [sinopia_maps](https://github.com/uwlib-cams/sinopia_maps).
 - These JSON-LD files are then read as strings and Sinopia admin metadata is added to each string.
 - This JSON-LD content with Sinopia admin metadata is posted to the Sinopia environment and returns a status code.
 
 #### Status codes:
+
 https://www.rfc-editor.org/rfc/rfc9110.html#name-overview-of-status-codes
+
 _2xx SUCCESSFUL_
 	`200` = OK, request has succeeded
 	`201` = Created, request has been fulfilled and has resulted in one or more new resources being created
