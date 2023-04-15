@@ -123,6 +123,7 @@ This function:
 - requires the root element of the LXML tree, the current property template node, the current property IRI, `used_propUri_list`, and `pt_used_propUri_list`
 - depends on the consistent formulation of node ID values for each property template node.
   - `nodeID` values are generated in [001_03](https://github.com/uwlib-cams/sinopia_maps/blob/main/xsl/001_03_create_ordering.xsl)
+- returns the array `action[comment, delete]` with `True` or `False` in each value
 
 This function:
 1. Selects the value of `rdf:nodeID` for the current property template
