@@ -158,19 +158,15 @@ These are published at [https://uwlib-cams.github.io/sinopia_maps/](https://uwli
 
 _2xx SUCCESSFUL_
 
-  `200` = OK, request has succeeded
-
-  `201` = Created, request has been fulfilled and has resulted in one or more new resources being created
-
-  `204` = No Content success (deleted)
+    `200` = OK, request has succeeded\n
+    `201` = Created, request has been fulfilled and has resulted in one or more new resources being created\n
+    `204` = No Content success (deleted)\n
 
 _4xx CLIENT ERROR_
 
-  `400` = Bad Request
-
-  `401` = Unauthorized
-
-  `404` = Not Found
+    `400` = Bad Request\n
+    `401` = Unauthorized\n
+    `404` = Not Found\n
 
 
 *For common issues you may encounter running the code see [manage_05_troubleshooting](manage_05_troubleshooting#001_output_publish_loadpy)*
