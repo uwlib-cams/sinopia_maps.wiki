@@ -166,9 +166,9 @@ _2xx SUCCESSFUL_
 
 _4xx CLIENT ERROR_
 
-    `400` = Bad Request
+  `400` = Bad Request
 
-    `401` = Unauthorized
+  `401` = Unauthorized
 
     `404` = Not Found
 
