@@ -1,4 +1,5 @@
 # File-naming and style conventions for this wiki
+
 ## File naming
 Wiki files are organized using the following naming convention:
 ```

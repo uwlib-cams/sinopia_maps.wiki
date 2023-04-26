@@ -1,5 +1,4 @@
 # Resource Template IDs
-> 🚧 DRAFT documentation - *please provide documentation feedback [here](https://github.com/uwlib-cams/sinopia_maps/issues/new?assignees=briesenberg07&labels=documentation&template=documentation.md&title=documentation+work+needed)*
 
 The first step in authoring a Sinopia resource template is to add the resource template ID to your local copy of [sinopia_maps.xml](https://github.com/uwlib-cams/sinopia_maps/blob/main/xml/sinopia_maps.xml).
 

@@ -1,6 +1,4 @@
 # Entering Input Information for Property Templates
-> 🚧 DRAFT documentation - *please provide documentation feedback [here](https://github.com/uwlib-cams/sinopia_maps/issues/new?assignees=briesenberg07&labels=documentation&template=documentation.md&title=documentation+work+needed)*
->
 
 The last thing a property needs to be used in a resource template is the input type the property requires. This is the expected value of the property. The input type element will be added within the `uwsinopia:implementation_set` element.
 

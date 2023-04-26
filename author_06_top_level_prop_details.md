@@ -1,5 +1,4 @@
 # Entering Configuration Information for a Property
-> 🚧 DRAFT documentation - *please provide documentation feedback [here](https://github.com/uwlib-cams/sinopia_maps/issues/new?assignees=briesenberg07&labels=documentation&template=documentation.md&title=documentation+work+needed)*
 
 The configuration information in the `sinopia` element tells `sinopia_map`'s transformation code to include that property in your resource template and provides the Sinopia platform more details about the property you are using.
 

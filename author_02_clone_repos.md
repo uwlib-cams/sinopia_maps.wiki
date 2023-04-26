@@ -1,5 +1,4 @@
 # Clone Required Repositories
-> 🚧 DRAFT documentation - *please provide documentation feedback [here](https://github.com/uwlib-cams/sinopia_maps/issues/new?assignees=briesenberg07&labels=documentation&template=documentation.md&title=documentation+work+needed)*
 
 ## Required repositories and file storage
 You'll need to clone the following repositories to author Sinopia RDF resource templates:

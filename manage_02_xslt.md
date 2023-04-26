@@ -1,5 +1,4 @@
 # `sinopia_maps` XSLT notes
-> 🚧 DRAFT documentation - *please provide documentation feedback [here](https://github.com/uwlib-cams/sinopia_maps/issues/new?assignees=briesenberg07&labels=documentation&template=documentation.md&title=documentation+work+needed)*
 
 ## Creating blank-node IDs in output RDF/XML templates 
 - While blank node identifiers are not stable, and should not be expected to remain the same following loading of resource templates (RTs) in Sinopia, it is important to understand how they are constructed in output RTs so that the ordering of property templates (PTs) can function properly
