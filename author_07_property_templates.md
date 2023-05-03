@@ -108,6 +108,7 @@ Enter a regular expression that the property value must conform to.
 ```
 
 ## `uri_pt`
+\**Note that at time of writing, a URI property template will not allow input  of a literal value.* (This is in contrast to a lookup property template, which will allow it.)
 
 ```
 <uwsinopia:uri_pt>
