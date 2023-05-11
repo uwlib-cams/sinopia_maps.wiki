@@ -82,17 +82,15 @@ OPTION 1: Select specific elements to be included in the drop-down menu
 ```
 
 *Note: `uwsinopia:property_selection` elements MUST contain property label text*
-
-
+\n
 OPTION 2: Make all subproperties of the given property available in the drop-down menu
 ```
 <uwsinopia:multiple_prop>
     <uwsinopia:all_subprops>true</uwsinopia:all_subprops>
 </uwsinopia:multiple_prop>
 ```
-
-
-OPTION 3: make all subproperties and the subproperties of those properties available in teh drop-down menu
+\n
+OPTION 3: make all subproperties and the subproperties of those properties available in the drop-down menu
 ```
 <uwsinopia:multiple_prop>
     <uwsinopia:all_all_subprops>true</uwsinopia:all_all_subprops>
