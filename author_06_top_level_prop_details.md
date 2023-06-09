@@ -65,14 +65,15 @@ You can enter an alternate property-template label if desired, for example, for 
 ### Enter multiple-property information if applicable
 *The `multiple_prop` element and child elements are optional*
 
+Enter the `multiple_prop` element to create a drop-down property selection in the property template.
+
 You can either:
 
-- Select additional properties to make available for use in the property template (PT), providing an IRI and label for each (OPTION 1 below), or
-- *For RDA Registry properties*, make all subproperties of the given property (the property identified by the `prop` > `prop_iri` and `prop_label` elements) available for use in the PT (OPTION 2 below)
+- Select additional properties to make available for use in the property template (PT), providing an IRI and label for each (OPTION 1 below),
+- *For RDA Registry properties*, make all subproperties of the given property (the property identified by the `prop` > `prop_iri` and `prop_label` elements) available for use in the PT (OPTION 2 below), or
+- *For RDA Registry properties*, make all subproperties _and_ the subproperties of those properties available for use in the PT (OPTION 3 below)
 
-The `multiple_prop` element and child elements are not needed for a single-property PT.
-
-OPTION 1
+OPTION 1: Select specific elements to be included in the drop-down menu
 ```
 <uwsinopia:multiple_prop>
     <uwsinopia:property_selection property_iri="http://rdaregistry.info/Elements/w/p10058" xml:lang="en">artist agent</uwsinopia:property_selection>
@@ -80,12 +81,22 @@ OPTION 1
 </uwsinopia:multiple_prop>
 ```
 
-OPTION 2
+*Note: `uwsinopia:property_selection` elements MUST contain property label text*
+
+OPTION 2: Make all subproperties of the given property available in the drop-down menu
 ```
 <uwsinopia:multiple_prop>
     <uwsinopia:all_subprops>true</uwsinopia:all_subprops>
 </uwsinopia:multiple_prop>
 ```
+
+OPTION 3: make all subproperties and the subproperties of those properties available in the drop-down menu
+```
+<uwsinopia:multiple_prop>
+    <uwsinopia:all_all_subprops>true</uwsinopia:all_all_subprops>
+</uwsinopia:multiple_prop>
+```
+
 ### Remark URL
 ⚠️ *`remark_url` values are generated using Oxygen XML's transformation scenario, (see [here](https://github.com/uwlib-cams/sinopia_maps/wiki/author_05_adding_properties_to_RTs#generating-the-localid_implementation_set-and-remark_url))*
 - Remark URLs will be added for all properties output to a given resource template
