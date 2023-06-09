@@ -36,7 +36,7 @@ You'll need to work with files in both of these repositories as you create resou
 ## Opening repositories in Oxygen XML Editor
 Oxygen XML Editor is highly recommended to author resource templates using this workflow. (see [Oxygen XML Editor](https://github.com/uwlib-cams/sinopia_maps/wiki/author_01_introduction#oxygen-xml-editor) for instructions on setting up).
 
-To use Oxygen XML Editor, open the project file [oxygen_rt_creators.xpr](https://github.com/uwlib-cams/map_storage/blob/main/oxygen_rt_creators.xpr), located in [map_storage](https://github.com/uwlib-cams/map_storage), in the application. This will allow you to take advantage of keyboard shortcuts and preset transformation scenarios.
+To use Oxygen XML Editor, open the project file [map_storage.xpr](https://github.com/uwlib-cams/map_storage/blob/main/map_storage.xpr), located in [map_storage](https://github.com/uwlib-cams/map_storage), in the application. This will allow you to take advantage of keyboard shortcuts and preset transformation scenarios.
 
 ## *NEXT*
 ... [create or confirm an ID for your resource template](author_03_rt_ids)
