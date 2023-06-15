@@ -83,16 +83,16 @@ OPTION 1: Select specific elements to be included in the drop-down menu
 
 *Note: `uwsinopia:property_selection` elements MUST contain property label text*
 
-OPTION 2: Make all subproperties of the given property available in the drop-down menu
-*Note: only include this element if the value is TRUE*
+OPTION 2: Make all subproperties of the given property available in the drop-down menu <br/>
+*Only include this element if the value is TRUE*
 ```
 <uwsinopia:multiple_prop>
     <uwsinopia:all_subprops>true</uwsinopia:all_subprops>
 </uwsinopia:multiple_prop>
 ```
 
-OPTION 3: make all subproperties and the subproperties of those properties available in the drop-down menu
-*Note: only include this element if the value is TRUE*
+OPTION 3: make all subproperties and the subproperties of those properties available in the drop-down menu <br/>
+*Only include this element if the value is TRUE*
 ```
 <uwsinopia:multiple_prop>
     <uwsinopia:all_all_subprops>true</uwsinopia:all_all_subprops>
@@ -117,8 +117,7 @@ OPTION 3: make all subproperties and the subproperties of those properties avail
 ![A property template remark in Sinopia](images/pt_remark_001.png)
 
 ### Enter `language_suppressed` if applicable
-*The `language_suppressed` element is optional*
-*Note: only include this element if the value is TRUE*
+*The `language_suppressed` element is optional. Only include this element if the value is TRUE*
 
 Entering a value of 'true' or '1' here will prevent a language tag from being added to literal values entered when using the RT to create a description.
 ```
@@ -126,8 +125,7 @@ Entering a value of 'true' or '1' here will prevent a language tag from being ad
 ```
 
 ### Enter `required` if applicable
-*The `required` element is optional*
-*Note: only include this element if the value is TRUE*  
+*The `required` element is optional. Only include this element if the value is TRUE*  
 
 **NOTE:** that the default for property templates is not required; that is, *if the `required` element is not included in an `implementation_set`, users will not be required to enter a value for the property when using the RT to create a description.*  
 
