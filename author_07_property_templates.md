@@ -55,8 +55,8 @@ An example of a property set that uses a lookup input type:
 **NOTE:** This XML snippet includes all possible child elements of `literal_pt`, *property template (PT) configurations will not include all elements shown here*
 
 ### Enter `date_default` if applicable
-
-_The `date_default` element is optional; cannot be used with `userId_default`_
+*The `date_default` element is optional; cannot be used with `userId_default`*
+*Note: only include this element if the value is TRUE*
 
 Entering a value of 'true' here will set the default value for this property to the current date at time of cataloging in Sinopia.
 
@@ -65,8 +65,8 @@ Entering a value of 'true' here will set the default value for this property to 
 ```
 
 ### Enter `userId_default` if applicable
-
-_The `userId_default` element is optional; cannot be used with `date_default`_
+*The `userId_default` element is optional; cannot be used with `date_default`*
+*Note: only include this element if the value is TRUE*
 
 Entering a value of 'true' here will set the default value for this property template to the current cataloger's Sinopia user ID at time of cataloging in Sinopia.
 
@@ -75,8 +75,8 @@ Entering a value of 'true' here will set the default value for this property tem
 ```
 
 ### Enter `default_literal` if applicable
-
-_The `default_literal` element is optional_
+*The `default_literal` element is optional*
+*Note: only include this element if the value is TRUE*
 
 - Enter desired default value for this property as a string
 - Enter a language tag taken from the IANA subtag registry; for English use `en`, for other language tags see [notes](author_09_notes_and_more_info#language-tags)
@@ -86,8 +86,7 @@ _The `default_literal` element is optional_
 ```
 
 ### Enter `validation_datatype` information if applicable
-
-_The `validation_datatype` element and child elements are optional; cannot be used with `validation_regex`_
+*The `validation_datatype` element and child elements are optional; cannot be used with `validation_regex`*
 
 Enter a datatype that the property value must conform to.
 
@@ -98,8 +97,7 @@ Enter a datatype that the property value must conform to.
 ```
 
 ### Enter `validation_regex` information if applicable
-
-_The `validation_regex` element and child elements are optional; cannot be used with `validation_datatype`_
+*The `validation_regex` element and child elements are optional; cannot be used with `validation_datatype`*
 
 Enter a regular expression that the property value must conform to.
 
@@ -108,7 +106,7 @@ Enter a regular expression that the property value must conform to.
 ```
 
 ## `uri_pt`
-\**Note that at time of writing, a URI property template will not allow input  of a literal value.* (This is in contrast to a lookup property template, which will allow it.)
+*Note that at time of writing, a URI property template will not allow input  of a literal value.* (This is in contrast to a lookup property template, which will allow it.)
 
 ```
 <uwsinopia:uri_pt>
@@ -119,8 +117,7 @@ Enter a regular expression that the property value must conform to.
 **NOTE:** This XML snippet includes all possible child elements of `uri_pt`, *property template (PT) configurations may not include all elements shown here*
 
 ### Enter default IRI information if applicable
-
-_The `default_iri` and `default_iri_label` elements are optional_
+*The `default_uri` and `default_uri_label` elements are optional*
 
 #### `default_uri`
 
@@ -153,7 +150,6 @@ Enter the default IRI as a value of attribute `@iri`.
 **NOTE:** This XML snippet includes all possible child elements of `lookup_pt`, *property template (PT) configurations may not include all elements shown here*
 
 ### Enter `authorities` information
-
 ⚠️ _Required for lookup property templates_
 
 Requires at least one instance of the `authority_urn` element.
@@ -168,8 +164,7 @@ Value of `authority_urn` will be a URN referring to an authority made available 
 ```
 
 ### Enter default IRI information if applicable
-
-_The `lookup_default_iri` and `lookup_default_iri_label` elements are optional_
+*The `lookup_default_iri` and `lookup_default_iri_label` elements are optional*
 
 #### `lookup_default_iri`
 

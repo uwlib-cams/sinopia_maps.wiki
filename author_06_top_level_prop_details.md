@@ -84,6 +84,7 @@ OPTION 1: Select specific elements to be included in the drop-down menu
 *Note: `uwsinopia:property_selection` elements MUST contain property label text*
 
 OPTION 2: Make all subproperties of the given property available in the drop-down menu
+*Note: only include this element if the value is TRUE*
 ```
 <uwsinopia:multiple_prop>
     <uwsinopia:all_subprops>true</uwsinopia:all_subprops>
@@ -91,6 +92,7 @@ OPTION 2: Make all subproperties of the given property available in the drop-dow
 ```
 
 OPTION 3: make all subproperties and the subproperties of those properties available in the drop-down menu
+*Note: only include this element if the value is TRUE*
 ```
 <uwsinopia:multiple_prop>
     <uwsinopia:all_all_subprops>true</uwsinopia:all_all_subprops>
@@ -116,6 +118,7 @@ OPTION 3: make all subproperties and the subproperties of those properties avail
 
 ### Enter `language_suppressed` if applicable
 *The `language_suppressed` element is optional*
+*Note: only include this element if the value is TRUE*
 
 Entering a value of 'true' or '1' here will prevent a language tag from being added to literal values entered when using the RT to create a description.
 ```
@@ -123,27 +126,24 @@ Entering a value of 'true' or '1' here will prevent a language tag from being ad
 ```
 
 ### Enter `required` if applicable
-*The `required` element is optional*  
+*The `required` element is optional*
+*Note: only include this element if the value is TRUE*  
 
 **NOTE:** that the default for property templates is not required; that is, *if the `required` element is not included in an `implementation_set`, users will not be required to enter a value for the property when using the RT to create a description.*  
 
 Entering a value of 'true' or '1' here will require users to enter a value for the property when using the RT to create a description.
 ```
-<uwsinopia:required>1</uwsinopia:required>
+<uwsinopia:required>true</uwsinopia:required>
 ```
 
-### Enter `repeatable` / `@ordered` if applicable
-*The `repeatable` element and `@ordered` attribute are optional*  
+### Enter `repeatable`if applicable
+*The `repeatable` element is optional*  
 
-**NOTE:** that the default for property templates is not repeatable; that is, *if the `repeatable` element is not included in an `implementation_set`, users will not be able to enter multiple values for the property when using the RT to create a description.*
+**NOTE:** that the default for property templates is not repeatable; that is, *if the `repeatable` element is not included in an `implementation_set`, users will not be able to enter multiple values for the property when using the RT to create a description. Only include this element if the value is TRUE.*
 
 Entering a value of 'true' or '1' here will allow users to enter multiple values for the property when using the RT to create a description
 ```
 <uwsinopia:repeatable>true</uwsinopia:repeatable>
-```
-and entering `@ordered="true"` or `@ordered="1"` will output an RDF description in which multiple values retain the order in which they were entered.
-```
-<uwsinopia:repeatable ordered="1">true</uwsinopia:repeatable>
 ```
 
 ## *NEXT*
