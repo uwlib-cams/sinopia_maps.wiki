@@ -55,8 +55,7 @@ An example of a property set that uses a lookup input type:
 **NOTE:** This XML snippet includes all possible child elements of `literal_pt`, *property template (PT) configurations will not include all elements shown here*
 
 ### Enter `date_default` if applicable
-*The `date_default` element is optional; cannot be used with `userId_default`*
-*Note: only include this element if the value is TRUE*
+*The `date_default` element is optional; cannot be used with `userId_default` <br/>Only include this element if the value is TRUE.*
 
 Entering a value of 'true' here will set the default value for this property to the current date at time of cataloging in Sinopia.
 
@@ -65,8 +64,7 @@ Entering a value of 'true' here will set the default value for this property to 
 ```
 
 ### Enter `userId_default` if applicable
-*The `userId_default` element is optional; cannot be used with `date_default`*
-*Note: only include this element if the value is TRUE*
+*The `userId_default` element is optional; cannot be used with `date_default` <br/>Only include this element if the value is TRUE.*
 
 Entering a value of 'true' here will set the default value for this property template to the current cataloger's Sinopia user ID at time of cataloging in Sinopia.
 
@@ -75,8 +73,7 @@ Entering a value of 'true' here will set the default value for this property tem
 ```
 
 ### Enter `default_literal` if applicable
-*The `default_literal` element is optional*
-*Note: only include this element if the value is TRUE*
+*The `default_literal` element is optional <br/>Only include this element if the value is TRUE.*
 
 - Enter desired default value for this property as a string
 - Enter a language tag taken from the IANA subtag registry; for English use `en`, for other language tags see [notes](author_09_notes_and_more_info#language-tags)
