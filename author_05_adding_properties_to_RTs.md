@@ -97,7 +97,7 @@ In some cases you may wish to implement a property in your template with the sam
 Note that many components of your RT ID may already be present. You do not need to enter these again to facilitate matching and output of the property to your template.
 
 ### Adding a new implementation_set to a property that already contains an implementation_set
-If a property already contains an implementation set but with a different configuration than what you want, you can simply add a new implementation set below the first one.
+If a property already contains an implementation set but with a different configuration than what you want, add a new implementation set _BELOW_ the first implementation set. 
 
 ```
    <prop localid_prop="uwmaps_rdaw_p10kw_P10393_prop_d3e1766">
