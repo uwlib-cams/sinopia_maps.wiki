@@ -1,5 +1,4 @@
 # Entering Property Template Guidance
-
 The `prop_set` structure allows for recording detailed guidance on recording values in Sinopia property templates. This information may be entered in a `guidance_set` element, which contains multiple child elements to record various types of guidance information. The `guidance_set` and all of its child elements are optional.
 
 ```
@@ -68,4 +67,42 @@ The `rt_id` attribute is required for most guidance_set child elements. Use eith
 ```
 The `general` element, and it's subelements, may be used to enter general-purpose guidance text. This guidance may be entered as paragraphs (`uwsinopia:p`), and/or as ordered or unordered lists (`uwsinopia:ul/uwsinopia:li` and/or `uwsinopia:ol/uwsinopia:li`, allowing nested lists). Paragraphs and list items may include emphasized text (`uwsinopia:strong`) and hyperlinks (`uwsinopia:a/@href`).
 
+## `entity_boundary` guidance
+```
+<uwsinopia:guidance_set>
+    [...]
+    <uwsinopia:entity_boundary>true</uwsinopia:entity_boundary>
+    [...]
+</uwsinopia:guidance_set>
+```
+If a significant difference in the value of the property or properties available in the property template for which you are creating guidance may indicate an entity boundary, record the boolean value true in the `uwsinopia:entity_boundary` element. If not, the element is not needed.  
+*For additional details on entity boundaries, see RDA Toolkit [guidance on entity boundaries](https://access.rdatoolkit.org/Guidance/Index?externalId=en-US_topic_g34_ppn_ylb).*  
+The `rt_id` attribute is not required here. It is not expected that an element's relation to determining an entity boundary will change between different applications of the same element.
 
+## `recording_method` guidance
+```
+<uwsinopia:guidance_set>
+    [...]
+    <uwsinopia:recording_method rt_id="UWSINOPIA:WAU:rdaEntity:format:user">
+        <uwsinopia:recording_method_option>IRI</uwsinopia:recording_method_option>
+        <uwsinopia:recording_method_option>structured description</uwsinopia:recording_method_option>
+        <uwsinopia:recording_method_option>identifier</uwsinopia:recording_method_option>
+        <uwsinopia:recording_method_option>unstructured description</uwsinopia:recording_method_option>
+    </uwsinopia:recording_method>
+    [...]
+</uwsinopia:guidance_set>
+```
+Use the `recording_method` element to enter one or more [RDA recording methods](https://access.rdatoolkit.org/Guidance/Index?externalId=en-US_ala-a06b3aa1-d994-31b1-b961-e4ce37c1a4d3), in order of preference from highest to lowest, which may be used to record a value for a property available in this property template.
+
+## String encoding scheme (`ses`) guidance
+```
+<uwsinopia:guidance_set>
+    [...]
+    <uwsinopia:ses rt_id="default">
+        <uwsinopia:p>Provide information about a string encoding scheme.</uwsinopia:p>
+        <uwsinopia:p>Formatting options, as in <uwsinopia:strong>general</uwsinopia:strong>, are available.</uwsinopia:p>
+    </uwsinopia:ses>
+    [...]
+</uwsinopia:guidance_set>
+```
+The `ses` element may be used to provide guidance related to one or more string encoding schemes which should be used to record a value in the property template. This guidance may be presented using the same formatting options which are available for `general` guidance.
