@@ -85,7 +85,7 @@ To add your RT ID to `sinopia_maps.xml`, you will need to create and fill in a n
 </rt>
 
 ```
-For details on how to use Oxygen autocomplete see [here](https://github.com/uwlib-cams/sinopia_maps/wiki/author_09_notes_more_info#using-oxygen-xml-editor).
+For details on how to use Oxygen autocomplete see [here](https://github.com/uwlib-cams/sinopia_maps/wiki/author_10_notes_more_info#using-oxygen-xml-editor).
 
 Each component of a resource-template ID (RT ID) will also need to be added many times to the `prop_set` instances from which your resource template draws properties for use.
 

@@ -8,7 +8,7 @@ You'll need to clone the following repositories to author Sinopia RDF resource t
 
 Cloning a repository means creating a local copy of the repository files on your computer. You'll work in this local copy and then sync between the two locations.
 
-To clone a repository using Github Desktop, see [notes](author_09_notes_more_info#using-github-desktop).
+To clone a repository using Github Desktop, see [notes](author_10_notes_more_info#using-github-desktop).
 
 Both top-level repository directories must be stored at the same location in your file system. That is, they must both be placed in the same folder, at the same level in the file-system hierarchy:
 ```

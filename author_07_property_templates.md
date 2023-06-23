@@ -76,7 +76,7 @@ Entering a value of 'true' here will set the default value for this property tem
 *The `default_literal` element is optional <br/>Only include this element if the value is TRUE.*
 
 - Enter desired default value for this property as a string
-- Enter a language tag taken from the IANA subtag registry; for English use `en`, for other language tags see [notes](author_09_notes_and_more_info#language-tags)
+- Enter a language tag taken from the IANA subtag registry; for English use `en`, for other language tags see [notes](author_10_notes_and_more_info#language-tags)
 
 ```
 <uwsinopia:default_literal xml:lang="en">Latin</uwsinopia:default_literal>
@@ -127,7 +127,7 @@ Enter the default IRI as a value of attribute `@iri`.
 #### `default_uri_label`
 
 - Enter the appropriate label for the default IRI
-- Enter a language tag taken from the IANA subtag registry; for English use `en`, for other language tags see [notes](author_09_notes_and_more_info#language-tags)
+- Enter a language tag taken from the IANA subtag registry; for English use `en`, for other language tags see [notes](author_10_notes_and_more_info#language-tags)
 
 ```
 <uwsinopia:default_uri_label xml:lang="en">Latin</uwsinopia:default_uri_label>
@@ -174,7 +174,7 @@ Enter the default IRI as a value of attribute `@iri`.
 #### `lookup_default_iri_label`
 
 - Enter the appropriate label for the default IRI
-- Enter a language tag taken from the IANA subtag registry; for English use `en`, for other language tags see [notes](author_09_notes_and_more_info#language-tags)
+- Enter a language tag taken from the IANA subtag registry; for English use `en`, for other language tags see [notes](author_10_notes_and_more_info#language-tags)
 
 ```
 <uwsinopia:lookup_default_iri_label xml:lang="en">Latin</uwsinopia:lookup_default_iri_label>
@@ -206,4 +206,4 @@ Value of `rt_id` will be the ID for another Sinopia resource template.
 ⚠️ Note: when loading resource templates into Sinopia, a referenced RT must be loaded _before_ the RT that references it. For example, if RT A contains a nested resource property template that references RT B, RT B must be loaded before R A.
 
 ## *NEXT*
-...[final steps to publish resource templates to Sinopia](author_08_final_steps)
+...[final steps to publish resource templates to Sinopia](author_09_final_steps)

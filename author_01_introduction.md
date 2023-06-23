@@ -8,7 +8,7 @@ Before you can author Sinopia resource templates using this workflow, you'll nee
 
 *Contact [Benjamin Riesenberg](mailto:ries07@uw.edu) to be added as a contributor to the [map_storage](https://github.com/uwlib-cams/map_storage) and [sinopia_maps](https://github.com/uwlib-cams/sinopia_maps) repositories.*
 
-Installing and using [GitHub Desktop](https://desktop.github.com/) is recommended to make working with the repositories simpler. For details on using GitHub Desktop, see [notes](author_09_notes_more_info#using-github-desktop).
+Installing and using [GitHub Desktop](https://desktop.github.com/) is recommended to make working with the repositories simpler. For details on using GitHub Desktop, see [notes](author_10_notes_more_info#using-github-desktop).
 
 ## Oxygen XML Editor
 [Oxygen XML Editor](https://www.oxygenxml.com/) is highly recommended for authoring Sinopia resource templates using this workflow, and this wiki includes information about Oxygen features which make editing templates much easier.  
@@ -17,7 +17,7 @@ For University of Washington Libraries employees:
 - To obtain a license key for academic use of this software, contact [Theodore Gerontakos](mailto:tgis@uw.edu)
 - For assistance installing this software, please contact [Benjamin Riesenberg](mailto:ries07@uw.edu)
 
-See [here](https://github.com/uwlib-cams/sinopia_maps/wiki/author_09_notes_more_info#using-oxygen-xml-editor) for information on useful Oxygen XML Editor shortcuts.
+See [here](https://github.com/uwlib-cams/sinopia_maps/wiki/author_10_notes_more_info#using-oxygen-xml-editor) for information on useful Oxygen XML Editor shortcuts.
 
 ## Steps in authoring a resource template
 1. Clone the map_storage and sinopia_maps repositories - [details](author_02_clone_repos)
@@ -26,9 +26,9 @@ See [here](https://github.com/uwlib-cams/sinopia_maps/wiki/author_09_notes_more_
 4. Fill out ID information - [details](author_05_adding_properties_to_RTs)
 5. Fill out other configuration information - [details](author_06_top_level_prop_details)
 6. Select a property template input type and provide needed information - [details](author_07_property_templates)
-7. Final steps to publish template to Sinopia - [details](author_08_final_steps)
+7. Final steps to publish template to Sinopia - [details](author_09_final_steps)
 
-See [notes and more help](author_09_notes_more_info) for authoring RTs
+See [notes and more help](author_10_notes_more_info) for authoring RTs
 
 ## See also
 - [Sinopia help site](https://github.com/ld4p/sinopia/wiki), in particular:

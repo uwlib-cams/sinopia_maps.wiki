@@ -107,7 +107,7 @@ OPTION 3: make all subproperties and the subproperties of those properties avail
 ### Enter a remark
 *`remark` values are optional*
 - Enter guidance text or other remark on the property template
-- Enter a language tag taken from the IANA subtag registry; for English use `en`, for other language tags see [notes](author_09_notes_and_more_info#language-tags)
+- Enter a language tag taken from the IANA subtag registry; for English use `en`, for other language tags see [notes](author_10_notes_and_more_info#language-tags)
 - Remarks can be viewed by template users in the Linked Data Editor  
 
 ```

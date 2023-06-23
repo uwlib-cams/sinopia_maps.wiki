@@ -16,8 +16,8 @@
     - [URI property templates](https://github.com/uwlib-cams/sinopia_maps/wiki/author_07_property_templates#uri_pt)
     - [Lookup property templates](https://github.com/uwlib-cams/sinopia_maps/wiki/author_07_property_templates#lookup_pt)
     - [Nested-resource property templates](https://github.com/uwlib-cams/sinopia_maps/wiki/author_07_property_templates#nested_resource_pt)
-- [Final steps](author_08_final_steps)
-- [Notes and more information](author_09_notes_more_info)
+- [Final steps](author_09_final_steps)
+- [Notes and more information](author_10_notes_more_info)
 
 ## Managing sinopia_maps
 - [Introduction](manage_01_introduction)
