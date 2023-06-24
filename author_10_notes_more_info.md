@@ -9,11 +9,9 @@
 Github Desktop makes working with repositories simpler. To use this workflow, you will be cloning repositories and eventually committing and pushing edited files back to GitHub to sync your work with the remote repositories.
 
 ### Cloning repositories
-
 - [cloning a repository from Github to Github Desktop](https://docs.github.com/en/desktop/contributing-and-collaborating-using-github-desktop/adding-and-cloning-repositories/cloning-a-repository-from-github-to-github-desktop)
 
 ### Committing and pushing files
-
 - [committing and reviewing changes to your project](https://docs.github.com/en/desktop/contributing-and-collaborating-using-github-desktop/making-changes-in-a-branch/committing-and-reviewing-changes-to-your-project)
 - [pushing changes to GitHub](https://docs.github.com/en/desktop/contributing-and-collaborating-using-github-desktop/making-changes-in-a-branch/pushing-changes-to-github)
 
@@ -34,6 +32,6 @@ See [Content Completion Assistant in Text Mode](https://www.oxygenxml.com/doc/ve
 \* *UW staff: Contact [Benjamin Riesenberg](mailto:ries07@uw.edu) if you need assistance using content completion while editing*
 
 #### CTRL + SHIFT + T (for Windows) - run transformation scenario
-The Oxygen XML Editor project file in the map_storage repository provides some needed settings for transforming `prop_set` instances. When editing a `prop_set`, using this shortcut will run [001_localid_implementation_set.xsl](https://github.com/uwlib-cams/map_storage/blob/main/xsl/002_localid_implementation_set.xsl) [⚠️] and generating `@localid_implementation_set` and `remark_url` attribute values, which are required to validate the instances.  
+The Oxygen XML Editor project file in the map_storage repository provides some needed settings for transforming `prop_set` instances. When editing a `prop_set`, using this shortcut will run [001_localid_implementation_set.xsl](https://github.com/uwlib-cams/map_storage/blob/main/xsl/002_localid_implementation_set.xsl) [⚠️] generating `@localid_implementation_set` attribute values which are required to validate the instances.  
 
-⚠️ *IMPORTANT:* **SAVE CHANGES prior** *to running this transformation. Following the transformation, Oxygen XML Editor will notify you that the file has been changed, and ask if you want to reload the file content from disk. Select 'Yes' or hit ENTER. The `@localid_implementation_set` and `remark_url` values will appear, but any unsaved changes will be lost.*
+⚠️ *IMPORTANT:* **SAVE CHANGES prior** *to running this transformation. Following the transformation, Oxygen XML Editor will notify you that the file has been changed, and ask if you want to reload the file content from disk. Select 'Yes' or hit ENTER. The `@localid_implementation_set` values will appear, but any unsaved changes will be lost.*

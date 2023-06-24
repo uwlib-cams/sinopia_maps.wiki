@@ -123,9 +123,9 @@ If a property already contains an implementation set but with a different config
    </prop>
 ```
 
-### Generating the `localid_implementation_set` and `remark_url`
+### Generating the `localid_implementation_set`
 
-Using Oxygen XML Editor allows you to run preset transformation scenarios to generate the `local_id_implementation_set` and `remark_url`.
+Using Oxygen XML Editor allows you to run preset transformation scenarios to generate the `local_id_implementation_set` .
 
 See [run transformation scenario](https://github.com/uwlib-cams/sinopia_maps/wiki/author_10_notes_more_info#ctrl--shift--t-for-windows---run-transformation-scenario) for instructions on doing this.
 

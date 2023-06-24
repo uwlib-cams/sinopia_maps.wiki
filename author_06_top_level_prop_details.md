@@ -20,7 +20,6 @@ The configuration information in the `sinopia` element tells `sinopia_map`'s tra
          <uwsinopia:form_order>[value]</uwsinopia:form_order>
          <uwsinopia:alt_pt_label xml:lang="[lang tag]">[value]</uwsinopia:alt_pt_label>
          <uwsinopia:multiple_prop>[value]</uwsinopia:multiple_prop>
-         <uwsinopia:remark_url iri="[value]"/>
          <uwsinopia:remark xml:lang="[value]">[value]</uwsinopia:remark>
          <uwsinopia:language_suppressed>[value]</uwsinopia:language_suppressed>
          <uwsinopia:required>[value]</uwsinopia:required>
@@ -98,11 +97,6 @@ OPTION 3: make all subproperties and the subproperties of those properties avail
     <uwsinopia:all_all_subprops>true</uwsinopia:all_all_subprops>
 </uwsinopia:multiple_prop>
 ```
-
-### Remark URL
-⚠️ *`remark_url` values are generated using Oxygen XML's transformation scenario, (see [here](https://github.com/uwlib-cams/sinopia_maps/wiki/author_05_adding_properties_to_RTs#generating-the-localid_implementation_set-and-remark_url))*
-- Remark URLs will be added for all properties output to a given resource template
-- These values will be links to the property as it appears in the RDA Toolkit
 
 ### Enter a remark
 *`remark` values are optional*

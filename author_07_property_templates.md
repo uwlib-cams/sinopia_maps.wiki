@@ -16,7 +16,6 @@ An example of a property set that uses a lookup input type:
          <uwsinopia:format>nested</uwsinopia:format>
          <uwsinopia:user>CAMS</uwsinopia:user>
          <uwsinopia:form_order>0.020</uwsinopia:form_order>
-         <uwsinopia:remark_url iri="https://access.rdatoolkit.org/en-US_ala-a2174ab6-43a1-3455-8fcc-36e641e9c95d"/>
          <uwsinopia:repeatable>true</uwsinopia:repeatable>
          <uwsinopia:lookup_pt>
             <uwsinopia:authorities>
