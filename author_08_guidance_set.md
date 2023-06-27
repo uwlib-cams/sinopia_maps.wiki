@@ -1,7 +1,9 @@
 # Entering Property Template Guidance
+***The `guidance_set` and all of its child elements are optional.***
+
 The `prop_set` structure allows for recording detailed guidance on recording values in Sinopia property templates. This guidance will be available for catalogers to view on the resource template's HTML reference page.
 
-Guidance information may be entered in a `guidance_set` element, which contains multiple child elements to record various types of guidance information. ***The `guidance_set` and all of its child elements are optional.***
+Guidance information may be entered in a `guidance_set` element, which contains multiple child elements to record various types of guidance information.
 
 ```
    <prop localid_prop="uwmaps_rdax_p00k_xP00029">
@@ -55,6 +57,7 @@ Guidance information may be entered in a `guidance_set` element, which contains 
 The `rt_id` attribute is required for most guidance_set child elements. Use either 'default' or a specific resource template ID here. When publishing guidance to HTML reference templates, guidance specific to each resource template will be presented for the property template in that resource template. If no RT-specific guidance is available, default guidance will be presented. If neither are available no guidance will appear in reference templates.
 
 ## `general` guidance
+_Requires an rt_id value_
 ```
 <uwsinopia:guidance_set>
     <uwsinopia:general rt_id="default">
@@ -82,6 +85,7 @@ If a significant difference in the value of the property or properties available
 The `rt_id` attribute is not required here. It is not expected that an element's relation to determining an entity boundary will change between different applications of the same element.
 
 ## `recording_method` guidance
+_Requires an rt_id value_
 ```
 <uwsinopia:guidance_set>
     [...]
@@ -96,7 +100,8 @@ The `rt_id` attribute is not required here. It is not expected that an element's
 ```
 Use the `recording_method` element to enter one between one and four [RDA recording methods](https://access.rdatoolkit.org/Guidance/Index?externalId=en-US_ala-a06b3aa1-d994-31b1-b961-e4ce37c1a4d3), in order of preference from highest to lowest, which may be used to record a value for a property available in this property template.
 
-## String encoding scheme (`ses`) guidance
+## String encoding scheme (`ses`)
+_Requires an rt_id value_
 ```
 <uwsinopia:guidance_set>
     [...]
@@ -110,6 +115,7 @@ Use the `recording_method` element to enter one between one and four [RDA record
 The `ses` element may be used to provide guidance related to one or more string encoding schemes which should be used to record a value in the property template. This guidance may be presented using the same [formatting options](#general-guidance) which are available for `general` guidance.
 
 ## `transcription_standard` guidance
+_Requires an rt_id value_
 ```
 <uwsinopia:guidance_set>
     [...]
@@ -120,6 +126,7 @@ The `ses` element may be used to provide guidance related to one or more string 
 The `transcription_standard` element may be used to indicate whether `basic` or `normalized` transcription should be used. A link to Toolkit guidance for the selected transcription standard will be presented in HTML guidance.
 
 ## `options` guidance
+_Requires an rt_id value_
 ```
 <uwsinopia:guidance_set>
     [...]
@@ -147,6 +154,7 @@ The `options` element may be used to provide a set of links to selected options 
 The `uwsinopia:mgds` element and child `uwsinopia:mgd` elements may be used to list [Resource Description & Access (RDA) Metadata Guidance Documentation](https://www.loc.gov/aba/rda/mgd/) which is related to entering a value in the given property template. Select from among the available values for the `mgd` element. Links to the corresponding metadata guidance documents will be output in HTML guidance.
 
 ## Example values
+_Requires an rt_id value_
 ```
 <uwsinopia:guidance_set>
    [...]
