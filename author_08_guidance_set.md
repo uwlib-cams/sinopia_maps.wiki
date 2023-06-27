@@ -1,7 +1,7 @@
 # Entering Property Template Guidance
 The `prop_set` structure allows for recording detailed guidance on recording values in Sinopia property templates. This guidance will be available for catalogers to view on the resource template's HTML reference page.
 
-This information may be entered in a `guidance_set` element, which contains multiple child elements to record various types of guidance information. ***The `guidance_set` and all of its child elements are optional.***
+Guidance information may be entered in a `guidance_set` element, which contains multiple child elements to record various types of guidance information. ***The `guidance_set` and all of its child elements are optional.***
 
 ```
    <prop localid_prop="uwmaps_rdax_p00k_xP00029">
