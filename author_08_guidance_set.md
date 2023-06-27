@@ -1,5 +1,7 @@
 # Entering Property Template Guidance
-The `prop_set` structure allows for recording detailed guidance on recording values in Sinopia property templates. This information may be entered in a `guidance_set` element, which contains multiple child elements to record various types of guidance information. ***The `guidance_set` and all of its child elements are optional.***
+The `prop_set` structure allows for recording detailed guidance on recording values in Sinopia property templates. This guidance will be available for catalogers to view on the resource template's HTML reference page.
+
+This information may be entered in a `guidance_set` element, which contains multiple child elements to record various types of guidance information. ***The `guidance_set` and all of its child elements are optional.***
 
 ```
    <prop localid_prop="uwmaps_rdax_p00k_xP00029">
@@ -75,7 +77,7 @@ The `general` element, and it's subelements, may be used to enter general-purpos
     [...]
 </uwsinopia:guidance_set>
 ```
-If a significant difference in the value of the property or properties available in the property template for which you are creating guidance may indicate an entity boundary, record the boolean value true in the `uwsinopia:entity_boundary` element. If not, the element is not needed.  
+If a significant difference in the value of the property or properties available in the property template may indicate an entity boundary, record the boolean value true in the `uwsinopia:entity_boundary` element. If not, the element is not needed.  
 *For additional details on entity boundaries, see RDA Toolkit [guidance on entity boundaries](https://access.rdatoolkit.org/Guidance/Index?externalId=en-US_topic_g34_ppn_ylb).*  
 The `rt_id` attribute is not required here. It is not expected that an element's relation to determining an entity boundary will change between different applications of the same element.
 
@@ -105,7 +107,7 @@ Use the `recording_method` element to enter one between one and four [RDA record
     [...]
 </uwsinopia:guidance_set>
 ```
-The `ses` element may be used to provide guidance related to one or more string encoding schemes which should be used to record a value in the property template. This guidance may be presented using the same formatting options which are available for `general` guidance.
+The `ses` element may be used to provide guidance related to one or more string encoding schemes which should be used to record a value in the property template. This guidance may be presented using the same [formatting options](#general-guidance) which are available for `general` guidance.
 
 ## `transcription_standard` guidance
 ```
