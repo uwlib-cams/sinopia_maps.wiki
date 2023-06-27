@@ -1,5 +1,5 @@
 # Entering Property Template Guidance
-The `prop_set` structure allows for recording detailed guidance on recording values in Sinopia property templates. This information may be entered in a `guidance_set` element, which contains multiple child elements to record various types of guidance information. The `guidance_set` and all of its child elements are optional.
+The `prop_set` structure allows for recording detailed guidance on recording values in Sinopia property templates. This information may be entered in a `guidance_set` element, which contains multiple child elements to record various types of guidance information. ***The `guidance_set` and all of its child elements are optional.***
 
 ```
    <prop localid_prop="uwmaps_rdax_p00k_xP00029">
@@ -92,7 +92,7 @@ The `rt_id` attribute is not required here. It is not expected that an element's
     [...]
 </uwsinopia:guidance_set>
 ```
-Use the `recording_method` element to enter one or more [RDA recording methods](https://access.rdatoolkit.org/Guidance/Index?externalId=en-US_ala-a06b3aa1-d994-31b1-b961-e4ce37c1a4d3), in order of preference from highest to lowest, which may be used to record a value for a property available in this property template.
+Use the `recording_method` element to enter one between one and four [RDA recording methods](https://access.rdatoolkit.org/Guidance/Index?externalId=en-US_ala-a06b3aa1-d994-31b1-b961-e4ce37c1a4d3), in order of preference from highest to lowest, which may be used to record a value for a property available in this property template.
 
 ## String encoding scheme (`ses`) guidance
 ```
@@ -106,3 +106,53 @@ Use the `recording_method` element to enter one or more [RDA recording methods](
 </uwsinopia:guidance_set>
 ```
 The `ses` element may be used to provide guidance related to one or more string encoding schemes which should be used to record a value in the property template. This guidance may be presented using the same formatting options which are available for `general` guidance.
+
+## `transcription_standard` guidance
+```
+<uwsinopia:guidance_set>
+    [...]
+   <uwsinopia:transcription_standard rt_id="UWSINOPIA:WAU:rdaEntity:format:user">basic</uwsinopia:transcription_standard>
+    [...]
+</uwsinopia:guidance_set>
+```
+The `transcription_standard` element may be used to indicate whether `basic` or `normalized` transcription should be used. A link to Toolkit guidance for the selected transcription standard will be presented in HTML guidance.
+
+## `options` guidance
+```
+<uwsinopia:guidance_set>
+    [...]
+   <uwsinopia:options rt_id="default">
+      <uwsinopia:a href="http://link/to/option/text/in/Toolkit">Option text in Toolkit</uwsinopia:a>
+      <uwsinopia:a href="http://link/to/option2/text/in/Toolkit">Option two text in Toolkit</uwsinopia:a>
+   </uwsinopia:options>
+   [...]
+</uwsinopia:guidance_set>
+```
+The `options` element may be used to provide a set of links to selected options in the RDA Toolkit.
+
+## PCC RDA metadata guidance documents
+```
+<uwsinopia:guidance_set>
+   [...]
+   <uwsinopia:mgds>
+      <uwsinopia:mgd>MG: Basic Cataloging Decisions</uwsinopia:mgd>
+      <uwsinopia:mgd>MG: Aggregates</uwsinopia:mgd>
+      <uwsinopia:mgd>MG: Expressions</uwsinopia:mgd>
+   </uwsinopia:mgds>
+   [...]
+</uwsinopia:guidance_set>
+```
+The `uwsinopia:mgds` element and child `uwsinopia:mgd` elements may be used to list [Resource Description & Access (RDA) Metadata Guidance Documentation](https://www.loc.gov/aba/rda/mgd/) which is related to entering a value in the given property template. Select from among the available values for the `mgd` element. Links to the corresponding metadata guidance documents will be output in HTML guidance.
+
+## Example values
+```
+<uwsinopia:guidance_set>
+   [...]
+   <uwsinopia:examples rt_id="default">
+      <uwsinopia:p>An example value which might be entered in this property template</uwsinopia:p>
+      <uwsinopia:p>Another example value which might be entered</uwsinopia:p>
+   </uwsinopia:examples>
+   [...]
+</uwsinopia:guidance_set>
+```
+The `uwsinopia:examples` element and child `uwsinopia:p` elements may be used to provide examples of well-constructed values for the property template. No formatting is supported within the `uwsinopia:p` elements.
