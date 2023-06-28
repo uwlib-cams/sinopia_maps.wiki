@@ -97,7 +97,7 @@ In some cases you may wish to implement a property in your template with the sam
 Note that many components of your RT ID may already be present. You do not need to enter these again to facilitate matching and output of the property to your template.
 
 ### Adding a new implementation_set to a property that already contains an implementation_set
-If a property already contains an implementation set but with a different configuration than what you want, add a new implementation set _BELOW_ the first implementation set. 
+If a property already contains an implementation set but with a different configuration than what you want, add a new implementation set _BELOW_ the first implementation set.
 
 ```
    <prop localid_prop="uwmaps_rdaw_p10kw_P10393_prop_d3e1766">
@@ -128,6 +128,10 @@ If a property already contains an implementation set but with a different config
 Using Oxygen XML Editor allows you to run preset transformation scenarios to generate the `local_id_implementation_set` .
 
 See [run transformation scenario](https://github.com/uwlib-cams/sinopia_maps/wiki/author_10_notes_more_info#ctrl--shift--t-for-windows---run-transformation-scenario) for instructions on doing this.
+
+## Note on prop_sets
+When RDA-Vocabularies releases version updates, prop_set files are also updated.
+All sinopia elements and child elements will remain in the props, but any comments in the files will be lost.
 
 ## *NEXT*
 ...[entering configuration information](author_06_top_level_prop_details)
