@@ -132,7 +132,7 @@ See [run transformation scenario](https://github.com/uwlib-cams/sinopia_maps/wik
 ## _Note on prop_sets_
 When RDA-Vocabularies releases version updates, prop_set files are also updated.
 
-All sinopia elements and child elements will remain in the props, but any comments in the files will be lost.
+All sinopia and child elements will remain in the props, but any comments in the files will be lost.
 
 ## *NEXT*
 ...[entering configuration information](author_06_top_level_prop_details)
