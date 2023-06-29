@@ -129,8 +129,9 @@ Using Oxygen XML Editor allows you to run preset transformation scenarios to gen
 
 See [run transformation scenario](https://github.com/uwlib-cams/sinopia_maps/wiki/author_10_notes_more_info#ctrl--shift--t-for-windows---run-transformation-scenario) for instructions on doing this.
 
-## Note on prop_sets
+## _Note on prop_sets_
 When RDA-Vocabularies releases version updates, prop_set files are also updated.
+
 All sinopia elements and child elements will remain in the props, but any comments in the files will be lost.
 
 ## *NEXT*
