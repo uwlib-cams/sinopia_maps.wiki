@@ -79,7 +79,7 @@ This will open a window on the lower half of the webpage.
 RDF/XML templates are created using Saxon to run [001_01_storage_to_rdfxml.xsl](https://github.com/uwlib-cams/sinopia_maps/blob/main/xsl/001_01_storage_to_rdfxml.xsl).
 
 
-### Dealing with repeating property IRIs and duplicate triples
+### Processing RDF/XML resource templates
 
 A single property IRI can only appear as the value of `sinopia:hasPropertyUri`
 one time in each resource template. If a property IRI appears as value of
