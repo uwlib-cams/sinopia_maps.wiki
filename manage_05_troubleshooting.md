@@ -2,12 +2,12 @@
 
 ## [001_output_publish_load.py](https://github.com/uwlib-cams/sinopia_maps/blob/main/py/001_output_publish_load.py)
 
-First [check that you have all the correct dependencies](manage_03_output_publish_load#Requirements).
+First [check that you have all the correct dependencies](manage_02_output_publish_load#Requirements).
 
 
 ### *:warning: Error: Could not find or load main class net.sf.saxon.Transform*
 
- [Ensure that Saxon is set up correctly](manage_03_output_publish_load#Requirements).
+ [Ensure that Saxon is set up correctly](manage_02_output_publish_load#Requirements).
 
 
 ### *:warning: Source file does not exist*
@@ -19,6 +19,6 @@ First [check that you have all the correct dependencies](manage_03_output_publis
 
  This status code indicates an unauthorized POST request.
  This can have a few causes:
-  - Double-check that you are [getting the JWT from the correct place](manage_03_output_publish_load#finding-the-java-web-token)
+  - Double-check that you are [getting the JWT from the correct place](manage_02_output_publish_load#finding-the-java-web-token)
   - Check that you are getting the JWT from the correct Sinopia environment
   - Refresh the web page before copying the JWT
