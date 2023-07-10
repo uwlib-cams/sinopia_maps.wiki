@@ -3,7 +3,7 @@
 ## This is done with [001_output_publish_load.py](https://github.com/uwlib-cams/sinopia_maps/blob/main/py/001_output_publish_load.py)
 This script:
 - Uses XSLT to retrieve [prop_set information from map_storage](https://github.com/uwlib-cams/map_storage) and output RDF/XML resource templates
-- Processes the RDF/XML resource templates; getting rid of repeating property IRIs, duplicate triples, and 'agent' and 'collective agent' drop-down property options within each RDF/XML resource template
+- Post-processes the RDF/XML resource templates; getting rid of repeating property IRIs, duplicate triples, and 'agent' and 'collective agent' drop-down property options within each RDF/XML resource template
 - Publishes HTML versions of resource templates at [https://uwlib-cams.github.io/sinopia_maps/](https://uwlib-cams.github.io/sinopia_maps/)
 - Serializes JSON-LD versions of each RT from the RDF/XML
 - Loads resource templates to Sinopia, Sinopia Stage, or Sinopia Development
@@ -79,7 +79,7 @@ This will open a window on the lower half of the webpage.
 RDF/XML templates are created using Saxon to run [001_01_storage_to_rdfxml.xsl](https://github.com/uwlib-cams/sinopia_maps/blob/main/xsl/001_01_storage_to_rdfxml.xsl).
 
 
-### Processing RDF/XML resource templates
+### Post-Processing RDF/XML resource templates
 
 A single property IRI can only appear as the value of `sinopia:hasPropertyUri`
 one time in each resource template. If a property IRI appears as value of
