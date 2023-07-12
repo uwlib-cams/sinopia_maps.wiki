@@ -22,6 +22,8 @@ The RDF/XML, JSON, and HTML serializations of the resource template must be manu
 ### 4. Remove RT id from Validation Schemas
 Each resource template id is stored in [sinopia_maps.xml](https://github.com/uwlib-cams/sinopia_maps/blob/main/xml/sinopia_maps.xml). The rt element can be manually deleted, or the `@output_load` attribute can be removed.
 
-Removing `@output_load="true"` prevents the resource template from being processed when [001_output_publish_load](https://github.com/uwlib-cams/sinopia_maps/blob/main/py/001_output_publish_load.py) is run.
+Removing `@output_load="true"` prevents the resource template from being processed when [001_output_publish_load.py](https://github.com/uwlib-cams/sinopia_maps/blob/main/py/001_output_publish_load.py) is run.
 
-*NOTE: If the resource template still has rdf/xml files in sinopia_maps, this version of the resource template will still be uploaded during `001_output_publish_load.py`*
+*NOTE: If the resource template still has rdf/xml and JSON files in sinopia_maps, this version of the resource template will still be uploaded during `001_output_publish_load.py`*
+
+The `xs:enumeration` element with the `value` attribute matching the resource template's id should also be manually deleted from [uwsinopia.xsd](https://github.com/uwlib-cams/sinopia_maps/blob/main/xsd/uwsinopia.xsd#L401)'s `<xs:simpleType name="rt_id_type">` element.
