@@ -25,7 +25,8 @@
 - [Overview of Python for further processing templates and loading to Sinopia](manage_02_output_publish_load)
 - [Notes on XSLT stylesheets to output RDF/XML resource templates from prop_set instances](manage_03_rdf_templates)
 - [Notes on XSLT stylesheets to output HTML resource templates from prop_set instances](manage_04_html_templates)
-- [Troubleshooting](manage_05_troubleshooting)
+- [Guide for deleting resource templates](manage_05_deleting_rts)
+- [Troubleshooting](manage_06_troubleshooting)
 
 ## *NEXT*
 ...[get started](author_01_introduction)
