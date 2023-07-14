@@ -32,6 +32,9 @@ See [Content Completion Assistant in Text Mode](https://www.oxygenxml.com/doc/ve
 \* *UW staff: Contact [Benjamin Riesenberg](mailto:ries07@uw.edu) if you need assistance using content completion while editing*
 
 #### CTRL + SHIFT + T (for Windows) - run transformation scenario
-The Oxygen XML Editor project file in the map_storage repository provides some needed settings for transforming `prop_set` instances. When editing a `prop_set`, using this shortcut will run [001_localid_implementation_set.xsl](https://github.com/uwlib-cams/map_storage/blob/main/xsl/002_localid_implementation_set.xsl) [⚠️] generating `@localid_implementation_set` attribute values which are required to validate the instances.  
+The Oxygen XML Editor project file in the map_storage repository (`map_storage.xpr`) provides some needed settings for transforming `prop_set` instances. Be sure to open this project file When editing a `prop_set`. 
 
-⚠️ *IMPORTANT:* **SAVE CHANGES prior** *to running this transformation. Following the transformation, Oxygen XML Editor will notify you that the file has been changed, and ask if you want to reload the file content from disk. Select 'Yes' or hit ENTER. The `@localid_implementation_set` values will appear, but any unsaved changes will be lost.*
+Working from the project file will allow use of the CTRL+SHIFT+T keyboard shortcut to quickly run two transformation scenarios while authoring resource templates in prop_set instances:
+- [001_localid_implementation_set.xsl](https://github.com/uwlib-cams/map_storage/blob/main/xsl/002_localid_implementation_set.xsl), generating `@localid_implementation_set` attribute values which are required to validate the instances
+- [003_02_add_toolkit_URLs.xsl], adding links for the RDA Toolkit page for a given property 
+- ⚠️ *IMPORTANT:* **SAVE CHANGES prior** *to running these transformation scenarios. Following the transformation, Oxygen XML Editor will notify you that the file has been changed, and ask if you want to reload the file content from disk. Select 'Yes' or hit ENTER. `@localid_implementation_set` and `toolkit @url` values will be added to the data, but any unsaved changes will be lost.*
