@@ -43,6 +43,7 @@ The first step in implementing this property in your resource template is creati
       <prop_label xml:lang="en">has aggregator agent</prop_label>
       <prop_domain iri="http://rdaregistry.info/Elements/c/C10001"/>
       <sinopia>
+         <uwsinopia:toolkit url=""/>
          <uwsinopia:implementation_set localid_implementation_set="">
             <uwsinopia:institution></uwsinopia:institution>
             <uwsinopia:resource></uwsinopia:resource>
@@ -63,10 +64,11 @@ To use this property in your template enter each component of the RT ID in the `
       <prop_label xml:lang="en">has aggregator agent</prop_label>
       <prop_domain iri="http://rdaregistry.info/Elements/c/C10001"/>
       <sinopia>
+         <uwsinopia:toolkit url=""/>
          <uwsinopia:implementation_set localid_implementation_set="">
             <uwsinopia:institution>WAU</uwsinopia:institution>
             <uwsinopia:resource>rdaWork</uwsinopia:resource>
-            <uwsinopia:format>monograph</uwsinopia:format>
+            <uwsinopia:format>printMonograph</uwsinopia:format>
             <uwsinopia:user>CAMS</uwsinopia:user>
             <uwsinopia:form_order></uwsinopia:form_order>
          </uwsinopia:implementation_set>
@@ -83,6 +85,7 @@ In some cases you may wish to implement a property in your template with the sam
       <prop_label xml:lang="en">has aggregator agent</prop_label>
       <prop_domain iri="http://rdaregistry.info/Elements/c/C10001"/>
       <sinopia>
+         <uwsinopia:toolkit url=""/>
          <uwsinopia:implementation_set localid_implementation_set="">
             <uwsinopia:institution>WAU</uwsinopia:institution>
             <uwsinopia:resource>rdaWork</uwsinopia:resource>
@@ -105,6 +108,7 @@ If a property already contains an implementation set but with a different config
       <prop_label xml:lang="en">has aggregator agent</prop_label>
       <prop_domain iri="http://rdaregistry.info/Elements/c/C10001"/>
       <sinopia>
+         <uwsinopia:toolkit url=""/>
          <uwsinopia:implementation_set localid_implementation_set="">
             <uwsinopia:institution>WAU</uwsinopia:institution>
             <uwsinopia:resource>rdaWork</uwsinopia:resource>
@@ -125,14 +129,12 @@ If a property already contains an implementation set but with a different config
 
 ### Generating the `localid_implementation_set`
 
-Using Oxygen XML Editor allows you to run preset transformation scenarios to generate the `local_id_implementation_set` .
+Using Oxygen XML Editor allows you to run preset transformation scenarios to generate the `local_id_implementation_set`, and for prop_sets storing properties from the RDA Registry, the `toolkit_url`.
 
 See [run transformation scenario](https://github.com/uwlib-cams/sinopia_maps/wiki/author_10_notes_more_info#ctrl--shift--t-for-windows---run-transformation-scenario) for instructions on doing this.
 
 ## _Note on prop_sets_
-When RDA-Vocabularies releases version updates, prop_set files are also updated.
-
-All sinopia and child elements will remain in the props, but any comments in the files will not be conserved during updates.
+prop_set instances are updated following releases at the [RDA-Vocabularies repository](https://github.com/RDARegistry/RDA-Vocabularies). All sinopia and child elements are preserved following an update, but XML comments are not.
 
 ## *NEXT*
 ...[entering configuration information](author_06_top_level_prop_details)
