@@ -172,7 +172,7 @@ _4xx CLIENT ERROR_
     404 = Not Found
 
 
-*For common issues you may encounter running the code see [manage_05_troubleshooting](manage_05_troubleshooting#001_output_publish_loadpy)*
+*For common issues you may encounter running the code see [manage_06_troubleshooting](manage_06_troubleshooting#001_output_publish_loadpy)*
 
 
 ### Additional resources
