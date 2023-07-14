@@ -44,6 +44,9 @@ For more on the design of property sets, see [below](#more-on-property-sets). To
   - For use describing RDA entities
   - Properties with `rdfs:domain <http://rdaregistry.info/Elements/c/C10013>`
   - Source is the [RDA Registry](https://www.rdaregistry.info/)
+- [prop_set_uwRdaExtension.xml](https://github.com/uwlib-cams/map_storage/blob/main/prop_set_uwRdaExtension.xml)
+  - Properties with various `rdfs:domain` values, for describing various of the RDA entities
+  - Source is the [University of Washington Libraries RDA Application Profile Extension](https://doi.org/10.6069/uwlib.55.d.4)
 
 ## More on property sets
 The `prop_set` (property set) instances provide a place to store implementation information for properties from a variety of source vocabularies. At present properties are available from the following sources:
