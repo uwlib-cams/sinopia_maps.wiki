@@ -10,6 +10,7 @@ An example of a property set that uses a lookup input type:
    <prop_label xml:lang="en">has identifier for person</prop_label>
    <prop_domain iri="http://rdaregistry.info/Elements/c/C10004"/>
    <sinopia>
+      <uwsinopia:toolkit url="https://access.rdatoolkit.org/en-US_ala-33c2bb24-d486-3811-834a-088dc455c41f"/>
       <uwsinopia:implementation_set localid_implementation_set="uwmaps_rdaa_p50ka_P50094_prop_d7e212035_is_d1e9889">
          <uwsinopia:institution>WAU</uwsinopia:institution>
          <uwsinopia:resource>rdaAgent</uwsinopia:resource>

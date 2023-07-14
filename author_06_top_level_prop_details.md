@@ -12,6 +12,7 @@ The configuration information in the `sinopia` element tells `sinopia_map`'s tra
    <prop_label xml:lang="en">[value]</prop_label>
    <prop_domain iri="[value]"/>
    <sinopia>
+      <uwsinopia:toolkit url=""/>  
       <uwsinopia:implementation_set localid_implementation_set="">
          <uwsinopia:institution>[value]</uwsinopia:institution>
          <uwsinopia:resource>[value]</uwsinopia:resource>
