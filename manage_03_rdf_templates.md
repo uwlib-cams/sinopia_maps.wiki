@@ -3,8 +3,7 @@ RDF/XML resource templates are generated during [001_output_publish_load.py](htt
 
 ## Creating blank-node IDs in output RDF/XML templates 
 - RDF blank node identifiers are not stable, and will not remain the same following loading of resource templates (RTs) in Sinopia
-- These identifiers are constructed the same way across different stylesheet modules to link and order the PTs in a given resource template
-- *See also information about the structure and semantics of [resource template IDs](author_04_rt_ids)*
+- These identifiers are constructed the same way across different stylesheet modules to order and chain together the property templates (PTs) in a given resource template
 
 ```
 concat(uwmaps:prop_iri/@iri => 
