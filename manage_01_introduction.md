@@ -1,4 +1,18 @@
-# Managing Sinopia MAPs
+# Managing
+## Setting up local repositories for running scripts
+You'll need to clone the following repositories:
+
+- uwlib-cams/[map_storage](https://github.com/uwlib-cams/map_storage)
+- uwlib-cams/[sinopia_maps](https://github.com/uwlib-cams/sinopia_maps)
+
+Both top-level repository directories must be stored at the same location in your file system. That is, they must both be placed in the same folder, at the same level in the file-system hierarchy:
+```
+[containing folder]
+  | ...
+  | --- [map_storage repository]
+  | --- [sinopia_maps repository]
+  | ...
+```
 
 ## Validating sinopia_maps XML data
 ### `sinopia_maps.xml` instance

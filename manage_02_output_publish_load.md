@@ -11,6 +11,9 @@ This script:
 For more information on how this script works, see [details on 001_output_publish_load.py](#Details-on-001_output_publish_loadpy).
 
 ## Requirements
+[Ensure local repositories are set up correctly](manage_01_introduction#setting-up-local-repositories-for-running-scripts).
+
+### Dependencies
 - [`lxml.etree`](https://lxml.de/installation.html#installation)
   - `$ pip3 install lxml`
 - [RDFLib](https://rdflib.readthedocs.io/en/stable/gettingstarted.html)
