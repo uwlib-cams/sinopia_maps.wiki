@@ -5,7 +5,7 @@
 *Human-readable metadata application profiles are available at [uwlib-cams.github.io/sinopia_maps/](https://uwlib-cams.github.io/sinopia_maps/).*
 
 ## Authoring Sinopia RDF Resource Templates
-Creation of Sinopia RDF Resource Templates begins in [map_storage](https://github.com/uwlib-cams/map_storage).
+Creation of Sinopia RDF Resource Templates begin in [map_storage](https://github.com/uwlib-cams/map_storage).
 [See instructions on authoring RTs](https://github.com/uwlib-cams/map_storage/wiki).
 
 ## Managing sinopia_maps
