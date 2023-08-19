@@ -22,11 +22,11 @@ For more information on how this script works, see [details on 001_output_publis
   - `$ sudo apt install openjdk-11-jre-headless`
 - [Saxon](https://urldefense.com/v3/__https://sourceforge.net/projects/saxon/files/__;!!K-Hz7m0Vt54!hNV4NO-ubtIv9Td5e7MCCwuY_LqHZ0BbYe_KJHUm4MPNqhiBPM0ZUvLd3UeDvx_ExGbxWaARvi9yOd4$)
   - For further documentation: [Getting started with SaxonJ](https://www.saxonica.com/html/documentation11/about/gettingstarted/gettingstartedjava.html)
-  - `Saxon-HE` > `11` > `Java` > `SaxonHE11.1J.zip`
-    - _Note: choose the highest version number of Saxon. SaxonJ-HE 11.1 was the highest version at time of writing._
-  - Create `saxon11` folder in WSL and extract `SaxonHE11.1J.zip` to folder
-    - e.g. `\\wsl$\Ubuntu\home\`[user]`\saxon11`
-  - Test: `$ java -cp ~/saxon11/saxon-he-11.1.jar net.sf.saxon.Query -t -qs:"current-date()"` and confirm output as follows:
+  - `Saxon-HE` > `11` > `Java` > `SaxonHE11.5J.zip`
+    - _Note: choose the highest version number of Saxon. SaxonJ-HE 11.5 was the highest version at time of writing._
+  - Create `saxon11` folder in Windows or WSL and extract `SaxonHE11.5J.zip` to folder
+    - Take note of the full directory path to this `saxon11` folder
+  - Test: `$ java -cp {path_to_directory}/saxon11/saxon-he-11.1.jar net.sf.saxon.Query -t -qs:"current-date()"` and confirm output as follows:
 ```
 SaxonJ-HE 11.1 from Saxonica
 Java version 11.0.16
@@ -45,14 +45,11 @@ $ python3 py/001_output_publish_load.py
 
 The script requires a few inputs from the user when run:
 
-First you must confirm that:
-
-- The terminal is open in the sinopia_maps top-level directory
-- The Saxon processor .jar file is located in the your home (~) directory
+First you must confirm that the terminal is open in the sinopia_maps top-level directory.
 
 Once this is confirmed, you will be prompted to enter:
 
-1. The name of the directory in your home folder where the Saxon HE .jar file is stored
+1. The full directory path to where the Saxon HE .jar file is stored (e.g. `~/saxon11` or `C:/Users/cpayn/saxon11`)
 2. The Saxon HE version number
 3. Which Sinopia environment to load to
 4. Your username for that Sinopia environment
