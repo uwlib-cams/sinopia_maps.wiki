@@ -14,6 +14,7 @@ For more information on how this script works, see [details on 001_output_publis
 [Ensure local repositories are set up correctly](manage_01_introduction#setting-up-local-repositories-for-running-scripts).
 
 ### Dependencies
+- [Python](https://www.python.org/downloads/) for Windows or WSL (recommend v3.8 or above)
 - [`lxml.etree`](https://lxml.de/installation.html#installation)
   - `$ pip3 install lxml`
 - [RDFLib](https://rdflib.readthedocs.io/en/stable/gettingstarted.html)
@@ -37,7 +38,6 @@ Memory used: 11Mb
 ```
 
 ## Running the script
-&#x1F6A7;&#x1F6A7;&#x1F6A7;
 Run the script from the sinopia_maps top-level folder
 ```
 $ python3 py/001_output_publish_load.py
@@ -179,13 +179,10 @@ _4xx CLIENT ERROR_
 
 - [Getting started with SaxonJ](https://www.saxonica.com/html/documentation11/about/gettingstarted/gettingstartedjava.html)
 - [lxml XML toolkit](https://lxml.de/)
-- [The ElementTree XML API](https://docs.python.org/3/library/xml.etree.elementtree.html)
 - [Python OS module](https://docs.python.org/3/library/os.html)
 - [RDFLib](https://rdflib.readthedocs.io/en/stable/)
-- [Python regular expressions module](https://docs.python.org/3/library/re.html)
 - [Datetime module](https://docs.python.org/3/library/datetime.html)
 - [JSON module](https://docs.python.org/3/library/json.html)
 - [Python OS module](https://docs.python.org/3/library/os.html)
-- [RDFLib](https://rdflib.readthedocs.io/en/stable/)
 - [Requests library](https://requests.readthedocs.io/en/latest/)
 - [Textwrap module](https://docs.python.org/3/library/textwrap.html)
