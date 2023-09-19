@@ -14,13 +14,15 @@ For more information on how this script works, see [details on 001_output_publis
 [Ensure local repositories are set up correctly](manage_01_introduction#setting-up-local-repositories-for-running-scripts).
 
 ### Dependencies
+  *note for installation - Python 3 may use pip3 instead of pip*
 - [Python](https://www.python.org/downloads/) for Windows or WSL (recommend v3.8 or above)
 - [`lxml.etree`](https://lxml.de/installation.html#installation)
-  - `$ pip3 install lxml`
+  - `$ pip install lxml`
 - [RDFLib](https://rdflib.readthedocs.io/en/stable/gettingstarted.html)
-  - `$ pip3 install rdflib`
+  - `$ pip install rdflib`
 - Java
-  - `$ sudo apt install openjdk-11-jre-headless`
+  - Windows: [download Java](https://www.java.com/en/download/) and ensure PATH is set up correctly
+  - WSL: `$ sudo apt install openjdk-11-jre-headless`
 - [Saxon](https://urldefense.com/v3/__https://sourceforge.net/projects/saxon/files/__;!!K-Hz7m0Vt54!hNV4NO-ubtIv9Td5e7MCCwuY_LqHZ0BbYe_KJHUm4MPNqhiBPM0ZUvLd3UeDvx_ExGbxWaARvi9yOd4$)
   - For further documentation: [Getting started with SaxonJ](https://www.saxonica.com/html/documentation11/about/gettingstarted/gettingstartedjava.html)
   - `Saxon-HE` > `11` > `Java` > `SaxonHE11.5J.zip`
