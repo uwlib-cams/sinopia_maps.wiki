@@ -29,7 +29,7 @@ For more information on how this script works, see [details on 001_output_publis
   - _Note: choose the highest version number of Saxon. SaxonJ-HE 11.5 was the highest version at time of writing._
 - Create `saxon11` folder in Windows or WSL and extract `SaxonHE11.5J.zip` to folder
   - Take note of the full directory path to this `saxon11` folder
-- Test: `$ java -cp {path_to_directory}/saxon-he-{saxon_version}.jar net.sf.saxon.Query -t -qs:"current-date()"` and confirm output should appear similar to the following:
+- Test: `$ java -cp {path_to_directory}/saxon-he-{saxon_version}.jar net.sf.saxon.Query -t -qs:"current-date()"` and confirm output appears similar to the following:
 ```
 SaxonJ-HE 11.5 from Saxonica
 Java version 11.0.20.1
