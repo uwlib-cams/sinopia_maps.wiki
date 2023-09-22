@@ -14,12 +14,12 @@ For more information on how this script works, see [details on 001_output_publis
 [Ensure local repositories are set up correctly](manage_01_introduction#setting-up-local-repositories-for-running-scripts).
 
 ### Dependencies
-*[Installing Python 3 packages](https://packaging.python.org/en/latest/tutorials/installing-packages/) may require* `pip3` in place of* `pip` *for some systems*  
+*[Installing Python packages](https://packaging.python.org/en/latest/tutorials/installing-packages/) may require* `pip` in place of* `pip3` *for some systems*  
 - [Python](https://www.python.org/downloads/) for Windows or WSL (recommend v3.8 or above)
 - [`lxml.etree`](https://lxml.de/installation.html#installation)
-  - `$ pip install lxml`
+  - `$ pip3 install lxml`
 - [RDFLib](https://rdflib.readthedocs.io/en/stable/gettingstarted.html)
-  - `$ pip install rdflib`
+  - `$ pip3 install rdflib`
 - Java
   - Windows: [download Java](https://www.java.com/en/download/) and ensure PATH is set up correctly
   - WSL: `$ sudo apt install openjdk-11-jre-headless`
@@ -40,10 +40,10 @@ Memory used: 11Mb
 ```
 
 ## Running the script
-*Running scripts with Python 3 may require* `python3` *in place of* `python` *for some systems*  
+*Running scripts with certain Python versions may require* `python` *in place of* `python3` *for some systems*  
 Run the script from the sinopia_maps top-level folder
 ```
-$ python py/001_output_publish_load.py
+$ python3 py/001_output_publish_load.py
 ```
 
 The script requires a few inputs from the user when run:
