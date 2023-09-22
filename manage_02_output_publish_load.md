@@ -14,19 +14,19 @@ For more information on how this script works, see [details on 001_output_publis
 [Ensure local repositories are set up correctly](manage_01_introduction#setting-up-local-repositories-for-running-scripts).
 
 ### Dependencies
-*note for installation - Python 3 may use pip3 instead of pip*
+*[Installing Python 3 packages](https://packaging.python.org/en/latest/tutorials/installing-packages/) may require* `pip3` in place of* `pip` *for some systems*  
 - [Python](https://www.python.org/downloads/) for Windows or WSL (recommend v3.8 or above)
 - [`lxml.etree`](https://lxml.de/installation.html#installation)
-- `$ pip install lxml`
+  - `$ pip install lxml`
 - [RDFLib](https://rdflib.readthedocs.io/en/stable/gettingstarted.html)
-- `$ pip install rdflib`
+  - `$ pip install rdflib`
 - Java
   - Windows: [download Java](https://www.java.com/en/download/) and ensure PATH is set up correctly
   - WSL: `$ sudo apt install openjdk-11-jre-headless`
-- [Saxon](https://urldefense.com/v3/__https://sourceforge.net/projects/saxon/files/__;!!K-Hz7m0Vt54!hNV4NO-ubtIv9Td5e7MCCwuY_LqHZ0BbYe_KJHUm4MPNqhiBPM0ZUvLd3UeDvx_ExGbxWaARvi9yOd4$)
-- For further documentation: [Getting started with SaxonJ](https://www.saxonica.com/html/documentation11/about/gettingstarted/gettingstartedjava.html)
-- `Saxon-HE` > `11` > `Java` > `SaxonHE11.5J.zip`
-  - _Note: choose the highest version number of Saxon. SaxonJ-HE 11.5 was the highest version at time of writing._
+- Saxon processor from [Saxonica](https://www.saxonica.com/welcome/welcome.xml)
+  - For further documentation: [Getting started with SaxonJ](https://www.saxonica.com/html/documentation11/about/gettingstarted/gettingstartedjava.html)
+  - The free Saxon-HE (Home Edition) is available for download from GitHub - see Saxonica/[Saxon-HE](https://github.com/Saxonica/Saxon-HE/) > [releases](https://github.com/Saxonica/Saxon-HE/releases)
+  - The Saxon-HE repository README file provides information about current Saxon releases; we run sinopia_maps and map_storage stylesheets using version 11.5 or higher.
 - Create `saxon11` folder in Windows or WSL and extract `SaxonHE11.5J.zip` to folder
   - Take note of the full directory path to this `saxon11` folder
 - Test: `$ java -cp {path_to_directory}/saxon-he-{saxon_version}.jar net.sf.saxon.Query -t -qs:"current-date()"` and confirm output appears similar to the following:
@@ -40,9 +40,10 @@ Memory used: 11Mb
 ```
 
 ## Running the script
+*Running scripts with Python 3 may require* `python3` *in place of* `python` *for some systems*  
 Run the script from the sinopia_maps top-level folder
 ```
-$ python3 py/001_output_publish_load.py
+$ python py/001_output_publish_load.py
 ```
 
 The script requires a few inputs from the user when run:
