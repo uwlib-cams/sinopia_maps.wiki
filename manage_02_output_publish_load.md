@@ -14,7 +14,7 @@ For more information on how this script works, see [details on 001_output_publis
 [Ensure local repositories are set up correctly](manage_01_introduction#setting-up-local-repositories-for-running-scripts).
 
 ### Dependencies
-*[Installing Python packages](https://packaging.python.org/en/latest/tutorials/installing-packages/) may require* `pip` in place of* `pip3` *for some systems*  
+*[Installing Python packages](https://packaging.python.org/en/latest/tutorials/installing-packages/) may require* `pip` *in place of* `pip3` *for some systems*  
 - [Python](https://www.python.org/downloads/) for Windows or WSL (recommend v3.8 or above)
 - [`lxml.etree`](https://lxml.de/installation.html#installation)
   - `$ pip3 install lxml`
@@ -40,7 +40,7 @@ Memory used: 11Mb
 ```
 
 ## Running the script
-*Running scripts with certain Python versions may require `python` in place of `python3` for some systems*  
+*Running scripts with certain Python versions may require* `python` *in place of* `python3` *for some systems*  
 Run the script from the sinopia_maps top-level folder
 ```
 $ python3 py/001_output_publish_load.py
