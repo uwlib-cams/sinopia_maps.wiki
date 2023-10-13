@@ -26,4 +26,4 @@ Both top-level repository directories must be stored at the same location in you
 - [Troubleshooting](manage_06_troubleshooting)
 
 ## Very brief wiki documentation guidelines
-See [wiki_01_file_naming_style_guide](wiki_01_file_naming_style_guide)
+See webviews.wiki/[github-wiki-style-guide](https://github.com/uwlib-cams/webviews/wiki/github-wiki-style-guide)
